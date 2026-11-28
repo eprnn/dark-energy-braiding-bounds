@@ -2,6 +2,7 @@ Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e
 Compiled LocalEnthalpy.lean
 Compiled FableCorollary.lean
 Compiled PositiveCanonical.lean
+Compiled CubicCorollaries.lean
 'LocalEnthalpy.polynomial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LocalEnthalpy.braiding_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LocalEnthalpy.zero_braiding_unstable' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -33,5 +34,10 @@ Compiled PositiveCanonical.lean
 'PositiveCanonical.cap_004' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PositiveCanonical.cap_010' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PositiveCanonical.cap_one_amplitude_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
-Audited 31 public theorems from a fresh import.
+'CubicCorollaries.response_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicCorollaries.response_ratio_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicCorollaries.cubic_J_eq_b_mul_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicCorollaries.crossing_roll_and_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicCorollaries.capped_regular_crossing_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 36 public theorems from a fresh import.
 Three exact local examples reproduced byte-for-byte.

@@ -21,7 +21,7 @@ if [[ -z "$dependency_path" ]]; then
   exit 1
 fi
 export LEAN_PATH="$work:$dependency_path"
-modules=(LocalEnthalpy FableCorollary PositiveCanonical)
+modules=(LocalEnthalpy FableCorollary PositiveCanonical CubicCorollaries)
 for module in "${modules[@]}"; do cp -- "$here/$module.lean" "$work/"; done
 cd -- "$work"
 lean_run() { "$lean_bin" -j1 --trust=0 -DwarningAsError=true "$@"; }

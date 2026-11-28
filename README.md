@@ -8,6 +8,8 @@ A separate test asks whether any regular braiding profile fits a given expansion
 
 The numerical index pairs the reported bounds with their exact evidence and replay entry points. [Claim-to-certificate index](CLAIM-CERTIFICATES.md)
 
+**Code-only companion v1.0.1.** The cubic replay now checks five local response and rolling-crossing corollaries stated in the v1 preprint. [Theorem map](reproduction/cubic/README.md#results-and-theorem-map)
+
 ## Reproduce a result
 
 - **Local theorem and crossing.** Check the Lean implications, signs, normalization and exact constrained ODE initial data. The example with a pure quadratic potential has a crossing ratio of 20/799 and a squared scalar speed of 47/19. [Cubic reproduction guide](reproduction/cubic/README.md)

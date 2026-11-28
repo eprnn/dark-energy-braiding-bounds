@@ -1,7 +1,13 @@
 name = "cubic_reproduction"
 version = "0.1.0"
+defaultTargets = ["CubicProofs"]
 
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
 rev = "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+
+[[lean_lib]]
+name = "CubicProofs"
+roots = ["LocalEnthalpy", "FableCorollary", "PositiveCanonical", "CubicCorollaries"]
+moreLeanArgs = ["--trust=0", "-DwarningAsError=true"]
