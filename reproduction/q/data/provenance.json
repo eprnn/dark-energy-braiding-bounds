@@ -1,0 +1,17 @@
+{
+  "card_protocol_sha256": "6b5e077bdc298903e412b2f8c9ed5d234d5e819b0c74974c26a5cbe0159712da",
+  "frozen_comparison_sha256": {
+    "arm_a": "292a4bff4f56809218fe13f2a71d3429b2293e1dd563000ae78421eb1d808277",
+    "arm_b": "5168335ec8c9ee162256c39aacdf57e7c1beb7249671c576dd48874e0f801ead"
+  },
+  "original_engine_file_sha256": {
+    "CardQProof.lean": "04dded25ceb971467b0b080c0335f0b5b51d42b5356274f774a11b9dba597246",
+    "card_q_core.py": "82534089aefaaf05fcf8f3e53f33dbc18e41926506a5b86e46eed01ae2a343b9",
+    "certify_q_armA_arb.py": "fedc09215b508beef3fe4b1269a7b9fb061e6069621557eecec9ecd4802c30d5",
+    "certify_q_armB_arb.py": "fe1ec88c9179635c664c3067475d3e30ca48ffda4253cb1db9e9d1c61de8e30f"
+  },
+  "public_source_manifests": {
+    "arm_a": "c20e76bb12928cdc65b1f4ca35d315fd51d62c2d154c1bd0ef03ed0419ee8eb0",
+    "arm_b": "8b4a83eceb3ca9397cd6e9f6a828349c9cd8f4cdbe7a2e457b9dce5bd588c6d3"
+  }
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the version of the preprint and software you used."
+type: software
+title: "How much kinetic braiding does phantom dark energy require? Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories"
+authors:
+  - family-names: Pirinen
+    given-names: Erno
+version: "1.0.0"
+date-released: 2026-11-28
+repository-code: "https://github.com/eprnn/dark-energy-braiding-bounds"

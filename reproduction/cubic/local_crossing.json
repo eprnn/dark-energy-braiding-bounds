@@ -1,0 +1,102 @@
+{
+  "background_source": "https://arxiv.org/html/2509.17586v3",
+  "perturbation_source": "https://arxiv.org/html/1404.3713v3#S3",
+  "examples": [
+    {
+      "construction": "GPT-6.2 Astra",
+      "initial_data": {
+        "alpha": "1",
+        "gamma": "1",
+        "mass_squared": "-1",
+        "offset": "40873569/8000000",
+        "phi": "4913/2000",
+        "v": "1/10",
+        "H": "1",
+        "dust": "9/10"
+      },
+      "exact_at_crossing": {
+        "potential": "523/250",
+        "potential_slope": "-4913/2000",
+        "determinant": "32003/10000",
+        "Hdot": "-9/20",
+        "vdot": "13/10",
+        "rho_phi": "21/10",
+        "friedmann_residual": "0",
+        "h": "0",
+        "h_dot": "42853/320030",
+        "w_phi": "-1",
+        "w_phi_dot": "42853/672063",
+        "b": "1/1000",
+        "u": "1/100",
+        "D": "32003/2000000",
+        "q": "79999/2000000",
+        "cs_squared": "79999/32003",
+        "abs_b_over_q": "2000/79999"
+      }
+    },
+    {
+      "construction": "Claude Opus 5.5",
+      "initial_data": {
+        "alpha": "1",
+        "gamma": "5/27",
+        "mass_squared": "100",
+        "offset": "51059559/32000000",
+        "phi": "-3771/40000",
+        "v": "3/10",
+        "H": "1",
+        "dust": "9/10"
+      },
+      "exact_at_crossing": {
+        "potential": "51/25",
+        "potential_slope": "-3771/400",
+        "determinant": "1067/400",
+        "Hdot": "-9/20",
+        "vdot": "63/10",
+        "rho_phi": "21/10",
+        "friedmann_residual": "0",
+        "h": "0",
+        "h_dot": "16213/10670",
+        "w_phi": "-1",
+        "w_phi_dot": "16213/22407",
+        "b": "1/200",
+        "u": "9/100",
+        "D": "9603/80000",
+        "q": "25599/80000",
+        "cs_squared": "8533/3201",
+        "abs_b_over_q": "400/25599"
+      }
+    },
+    {
+      "construction": "Gemini 4 Neon",
+      "initial_data": {
+        "alpha": "1",
+        "gamma": "1/10",
+        "mass_squared": "24137569/104000",
+        "offset": "0",
+        "phi": "-520/4913",
+        "v": "1",
+        "H": "1",
+        "dust": "9/10"
+      },
+      "exact_at_crossing": {
+        "potential": "13/10",
+        "potential_slope": "-4913/200",
+        "determinant": "323/100",
+        "Hdot": "-9/20",
+        "vdot": "13",
+        "rho_phi": "21/10",
+        "friedmann_residual": "0",
+        "h": "0",
+        "h_dot": "2448691/88400",
+        "w_phi": "-1",
+        "w_phi_dot": "349813/26520",
+        "b": "1/10",
+        "u": "1",
+        "D": "323/200",
+        "q": "799/200",
+        "cs_squared": "47/19",
+        "abs_b_over_q": "20/799"
+      }
+    }
+  ]
+}
