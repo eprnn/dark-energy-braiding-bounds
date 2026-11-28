@@ -5,6 +5,6 @@ title: "How much kinetic braiding does phantom dark energy require? Local bounds
 authors:
   - family-names: Pirinen
     given-names: Erno
-version: "1.0.1"
+version: "2.0.0"
 date-released: 2026-11-28
 repository-code: "https://github.com/eprnn/dark-energy-braiding-bounds"

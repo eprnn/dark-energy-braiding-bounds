@@ -64,3 +64,12 @@ $$
 =\frac{3250359844283579}{5000000000000000},
 $$
 or **65.00719688567158 pp**, supporting the reported floor **65.00 pp**. See Q **arm_b/bao_desy5_n3/grid/U_0.06/long** and **short**, and **headlines/arm_b_u006_long_minus_short_gap_floor**. At **U .04** all six intervals in **headlines/arm_b_duration_contrasts/U_0.04** contain zero. These are comparisons of conditional rates with separate short and long denominators. [Exact joint results](reproduction/q/data/replayed-results.json) · [Replay and weight convention](reproduction/q/README.md)
+
+## Evidence added in version 2
+
+- **Table 1.** The supplement gives all 376 brackets by selection, population, cap and method. The builder recounts the original evidence and checks its two versioned manifests. [Per-selection TSV](tables/exclusion_by_selection.tsv) · [Builder and definitions](tables/README.md)
+- **Solver conventions.** Compare the scalar gradient numerator with the printed hi_class value on 103 nodes. The archived replay records the maximum and median residual for each reconstruction. [Method and fixture](reproduction/conventions/README.md) · [Replay output](reproduction/conventions/fresh-replay.json)
+- **Local cubic bounds.** At zero scalar enthalpy, the linear-kinetic identities and subluminality give the signed speed bounds. On the regular branch, a ratio below one ninth also requires negative total potential and external energy. [Signed-speed declarations](reproduction/cubic/SignedSpeed.lean) · [Energy-budget declarations](reproduction/cubic/NonnegativeEnergy.lean). The theorem map states the premises and documents the constrained crossing examples. [Cubic replay](reproduction/cubic/README.md)
+- **Extended windows.** The joint packages join certificate signs by physical row and account for the fixed original phantom weight. The individual packages document the directed proofs. [Joint CPL](reproduction/window/joint/cpl/README.md) · [Joint smooth bins](reproduction/window/joint/smooth/README.md) · [Individual replays](reproduction/window/README.md)
+
+- **Idealized matter-era threshold.** The formal package gives the hypotheses for the exponential-forcing model, its strict threshold and the finite-window implications. [Lean declarations](reproduction/window/neon/lean/EarlierWindowProof.lean) · [Independent replay guide](reproduction/window/neon/README.md)

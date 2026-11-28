@@ -1,0 +1,69 @@
+{
+  "description": "Pinned DESI DR2 DESY5 public Cobaya chains for the z in [0, 4] vs [0, 2] earlier-window sensitivity study (T0, unthinned). Raw chain files are not redistributed here; download from official DESI public URLs or reuse verified local v1 chain directories via relative paths.",
+  "cpl_desy5": {
+    "model": "DESI DR2 BAO + DESY5 + Planck/ACT lensing flat CPL (base_w_wa)",
+    "files": [
+      {
+        "dataset": "desy5",
+        "chain": 1,
+        "download": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt",
+        "bytes": 14457000,
+        "sha256": "8c783ebf283a205b7f569ce36a6694a32646ced5e28fd3b4683742733f6165e0"
+      },
+      {
+        "dataset": "desy5",
+        "chain": 2,
+        "download": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt",
+        "bytes": 14562228,
+        "sha256": "cd4f2ff3a66aa92aceecd47c8452520c2de09d887f231fc0df033cd68597a886"
+      },
+      {
+        "dataset": "desy5",
+        "chain": 3,
+        "download": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt",
+        "bytes": 14544216,
+        "sha256": "f7f8dbf28ff23d371e0b987b938d321adb920f1a09e97f746b3c0bb2d6247a01"
+      },
+      {
+        "dataset": "desy5",
+        "chain": 4,
+        "download": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt",
+        "bytes": 14427612,
+        "sha256": "4a3607867d34890832f431c4d61947e5572a72ff1a407141f4b8cb8d3d7ec769"
+      }
+    ]
+  },
+  "smoothbin_desy5": {
+    "model": "DESI DR2 BAO + DESY5 + Planck/ACT lensing 4-bin w(z) (base_w-binned-3uniform)",
+    "files": [
+      {
+        "dataset": "desy5_binned",
+        "chain": 1,
+        "download": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w-binned-3uniform/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt",
+        "bytes": 35532840,
+        "sha256": "bb3c7900123f3ad3299bec72182c75aed0941e5d0ceeb0396183e6fee96ce76b"
+      },
+      {
+        "dataset": "desy5_binned",
+        "chain": 2,
+        "download": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w-binned-3uniform/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt",
+        "bytes": 35418180,
+        "sha256": "1fab675341c55c5bbc6ea3ff9865a39bc07efe0f35c29732ea81139be7de4b46"
+      },
+      {
+        "dataset": "desy5_binned",
+        "chain": 3,
+        "download": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w-binned-3uniform/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt",
+        "bytes": 34496980,
+        "sha256": "8550168e95f760312263bfaf6b175fd5c376968c6d77c3c6a29830555a94460e"
+      },
+      {
+        "dataset": "desy5_binned",
+        "chain": 4,
+        "download": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w-binned-3uniform/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt",
+        "bytes": 34686120,
+        "sha256": "15256714d05ccce1b9474c3daa5a9fb5d3a9e9ccaf526b7fcd06221aff864f1f"
+      }
+    ]
+  }
+}

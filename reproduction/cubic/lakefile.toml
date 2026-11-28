@@ -9,5 +9,5 @@ rev = "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
 
 [[lean_lib]]
 name = "CubicProofs"
-roots = ["LocalEnthalpy", "FableCorollary", "PositiveCanonical", "CubicCorollaries"]
+roots = ["LocalEnthalpy", "FableCorollary", "PositiveCanonical", "CubicCorollaries", "SignedSpeed", "NonnegativeEnergy"]
 moreLeanArgs = ["--trust=0", "-DwarningAsError=true"]

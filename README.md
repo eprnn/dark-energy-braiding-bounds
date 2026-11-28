@@ -8,13 +8,16 @@ A separate test asks whether any regular braiding profile fits a given expansion
 
 The numerical index pairs the reported bounds with their exact evidence and replay entry points. [Claim-to-certificate index](CLAIM-CERTIFICATES.md)
 
-**Code-only companion v1.0.1.** The cubic replay now checks five local response and rolling-crossing corollaries stated in the v1 preprint. [Theorem map](reproduction/cubic/README.md#results-and-theorem-map)
+Extending the DESY5 flat-CPL histories to redshift four shifts their weighted median critical-cap bracket to [0.12, 0.14], conditional on extrapolating the fitted law. For the separate DESY5 smooth-bin histories the extended-window bracket is [0.10, 0.18]. The original classification evidence remains available in the [v1.0.1 companion](https://github.com/eprnn/dark-energy-braiding-bounds/tree/v1.0.1).
 
 ## Reproduce a result
 
 - **Local theorem and crossing.** Check the Lean implications, signs, normalization and exact constrained ODE initial data. The example with a pure quadratic potential has a crossing ratio of 20/799 and a squared scalar speed of 47/19. [Cubic reproduction guide](reproduction/cubic/README.md)
 - **Flat CPL.** Recount 356,578 physical chain rows and the twelve ratio/class combinations. Compare the original 0.04 baseline with the joint sweep, preserving unresolved mass and chain trims. [CPL reproduction guide](reproduction/cpl/README.md)
 - **Smooth bins and fixed knots.** Recompute the certified smooth-bin intervals from exact cohort counts and the six flexknot comparisons from compact row classifications and nominal weights. The guide also covers input and formal checks. [Non-CPL reproduction guide](reproduction/q/README.md)
+- **Table 1 and per-selection brackets.** Replay the archived classifications and recover all 376 brackets with their separate denominators. [Table replay](tables/README.md) · [Machine-readable supplement](tables/exclusion_by_selection.tsv)
+- **Solver conventions.** Reconstruct the scalar gradient numerator on a pinned hi_class tracker and compare both numerical diagnostics with its native output. [Replay guide](reproduction/conventions/README.md) · [Fresh replay](reproduction/conventions/fresh-replay.json)
+- **Earlier-window comparison.** Replay the flat-CPL and smooth-bin calculations on the original DESY5 cohort. [Window replay guide](reproduction/window/README.md)
 - **Figure.** Render the two panels from the supplied numerical endpoints. Panel a uses each fit’s own phantom-weight denominator. Panel b uses the total nominal flexknot weight in each separate fit. [Figure, data and code](figures/README.md)
 
 Each guide describes the steps needed to regenerate the released numbers and which inputs receive independent verification. DESI and Zenodo host the source chains. The download manifests pin individual inputs by checksum. Data terms, credit and transformations are recorded together. [Data notices](DATA-NOTICES.md)
@@ -23,4 +26,4 @@ Each guide describes the steps needed to regenerate the released numbers and whi
 
 Build the manuscript from the repository root with Tectonic (tested with 0.16.9) using `tectonic paper.tex`. Verify the released file set from the same directory with `sha256sum --strict -c MANIFEST.sha256`. The PDF checksum identifies the distributed version. [Typesetting source](paper.tex) · [Bibliography](references.tex)
 
-Erno Pirinen directed the research. GPT-6.2 Astra coordinated integration and independently derived and verified results. Gemini 4 Neon contributed independent certificate implementations, a covariant crossing example and the first draft. Claude Opus 5.5 contributed independent derivations, numerical tests and scientific review. Claude Fable 5.2 derived the enthalpy refinement and designed the ratio-sweep and window tests. The manuscript and submission metadata disclose the AI work by stage, including the research assistants and additional feedback. [Contribution and preprint metadata](preprint-metadata.json)
+Erno Pirinen directed the research. GPT-6.2 Astra coordinated integration and independently derived and verified results. Gemini 4 Neon contributed independent certificate implementations, a covariant crossing example, the idealized matter-era threshold proof and the first draft. Claude Opus 5.5 contributed independent derivations, numerical tests and scientific review. Claude Fable 5.2 derived the enthalpy refinement and designed the ratio-sweep and window tests, and forecast the CPL shift before the longer-window runs. The manuscript and submission metadata disclose the AI work by stage, including the research assistants and additional feedback. [Contribution and preprint metadata](preprint-metadata.json)

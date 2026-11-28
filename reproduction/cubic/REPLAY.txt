@@ -3,6 +3,8 @@ Compiled LocalEnthalpy.lean
 Compiled FableCorollary.lean
 Compiled PositiveCanonical.lean
 Compiled CubicCorollaries.lean
+Compiled SignedSpeed.lean
+Compiled NonnegativeEnergy.lean
 'LocalEnthalpy.polynomial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LocalEnthalpy.braiding_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LocalEnthalpy.zero_braiding_unstable' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -39,5 +41,22 @@ Compiled CubicCorollaries.lean
 'CubicCorollaries.cubic_J_eq_b_mul_s' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CubicCorollaries.crossing_roll_and_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CubicCorollaries.capped_regular_crossing_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
-Audited 36 public theorems from a fresh import.
+'SignedSpeed.crossing_kinetic_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedSpeed.normalized_kinetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedSpeed.negative_c1_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedSpeed.c1_speed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedSpeed.regular_open_interval_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedSpeed.c1_edge_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedSpeed.negative_edge_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonnegativeEnergy.friedmann_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonnegativeEnergy.budget_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonnegativeEnergy.subluminal_ratio_by_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonnegativeEnergy.subluminal_ratio_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonnegativeEnergy.one_ninth_lt_friedmann_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonnegativeEnergy.low_ratio_requires_negative_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonnegativeEnergy.subluminal_edge_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonnegativeEnergy.subluminal_positive_edge_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonnegativeEnergy.capped_signed_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonnegativeEnergy.capped_sound_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 53 public theorems from a fresh import.
 Three exact local examples reproduced byte-for-byte.

@@ -1,0 +1,2171 @@
+{
+  "C1": {
+    "cases": {
+      "z2/C1.06": {
+        "negative": 176,
+        "positive": 14,
+        "tried": 1282
+      },
+      "z2/C1.08": {
+        "negative": 50,
+        "positive": 13,
+        "tried": 1285
+      },
+      "z2/C1.10": {
+        "negative": 1,
+        "positive": 0,
+        "tried": 1285
+      },
+      "z2/C1.12": {
+        "negative": 10,
+        "positive": 0,
+        "tried": 1285
+      },
+      "z2/C1.14": {
+        "negative": 0,
+        "positive": 3,
+        "tried": 1285
+      },
+      "z2/C1.16": {
+        "negative": 0,
+        "positive": 105,
+        "tried": 1285
+      },
+      "z2/C1.18": {
+        "negative": 0,
+        "positive": 255,
+        "tried": 1285
+      },
+      "z2/C1.20": {
+        "negative": 0,
+        "positive": 399,
+        "tried": 1276
+      },
+      "z2/C1.22": {
+        "negative": 0,
+        "positive": 569,
+        "tried": 1234
+      },
+      "z4/C1.06": {
+        "negative": 89,
+        "positive": 0,
+        "tried": 195
+      },
+      "z4/C1.08": {
+        "negative": 142,
+        "positive": 0,
+        "tried": 331
+      },
+      "z4/C1.10": {
+        "negative": 364,
+        "positive": 0,
+        "tried": 1169
+      },
+      "z4/C1.12": {
+        "negative": 480,
+        "positive": 0,
+        "tried": 1285
+      },
+      "z4/C1.14": {
+        "negative": 405,
+        "positive": 0,
+        "tried": 1285
+      },
+      "z4/C1.16": {
+        "negative": 192,
+        "positive": 0,
+        "tried": 1285
+      },
+      "z4/C1.18": {
+        "negative": 11,
+        "positive": 0,
+        "tried": 1285
+      },
+      "z4/C1.20": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 1285
+      },
+      "z4/C1.22": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 1284
+      }
+    },
+    "cpu_seconds": 550.010841214
+  },
+  "U": {
+    "cases": {
+      "z2/U.06": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 1536
+      },
+      "z2/U.08": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 1536
+      },
+      "z2/U.10": {
+        "negative": 0,
+        "positive": 729,
+        "tried": 1535
+      },
+      "z2/U.12": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 0
+      },
+      "z2/U.14": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 0
+      },
+      "z2/U.16": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 0
+      },
+      "z2/U.18": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 0
+      },
+      "z2/U.20": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 0
+      },
+      "z2/U.22": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 0
+      },
+      "z4/U.06": {
+        "negative": 158,
+        "positive": 0,
+        "tried": 385
+      },
+      "z4/U.08": {
+        "negative": 638,
+        "positive": 0,
+        "tried": 1535
+      },
+      "z4/U.10": {
+        "negative": 429,
+        "positive": 0,
+        "tried": 1535
+      },
+      "z4/U.12": {
+        "negative": 112,
+        "positive": 0,
+        "tried": 1535
+      },
+      "z4/U.14": {
+        "negative": 0,
+        "positive": 0,
+        "tried": 1535
+      },
+      "z4/U.16": {
+        "negative": 0,
+        "positive": 107,
+        "tried": 1535
+      },
+      "z4/U.18": {
+        "negative": 0,
+        "positive": 380,
+        "tried": 1535
+      },
+      "z4/U.20": {
+        "negative": 0,
+        "positive": 683,
+        "tried": 1365
+      },
+      "z4/U.22": {
+        "negative": 0,
+        "positive": 42,
+        "tried": 83
+      }
+    },
+    "cpu_seconds": 455.002566458
+  },
+  "account": {
+    "original_grid_implications": {
+      "C1.06": {
+        "counts": [
+          394461,
+          0,
+          15626,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "394461/410087",
+          "1"
+        ]
+      },
+      "C1.08": {
+        "counts": [
+          394461,
+          6141,
+          9485,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "394461/410087",
+          "403946/410087"
+        ]
+      },
+      "C1.10": {
+        "counts": [
+          365499,
+          17082,
+          27506,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "365499/410087",
+          "393005/410087"
+        ]
+      },
+      "C1.12": {
+        "counts": [
+          0,
+          17082,
+          393005,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "393005/410087"
+        ]
+      },
+      "C1.14": {
+        "counts": [
+          0,
+          17082,
+          393005,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "393005/410087"
+        ]
+      },
+      "C1.16": {
+        "counts": [
+          0,
+          17082,
+          393005,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "393005/410087"
+        ]
+      },
+      "C1.18": {
+        "counts": [
+          0,
+          17082,
+          393005,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "393005/410087"
+        ]
+      },
+      "C1.20": {
+        "counts": [
+          0,
+          17082,
+          393005,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "393005/410087"
+        ]
+      },
+      "C1.22": {
+        "counts": [
+          0,
+          17082,
+          393005,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "393005/410087"
+        ]
+      },
+      "U.06": {
+        "counts": [
+          361029,
+          14272,
+          34786,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "361029/410087",
+          "395815/410087"
+        ]
+      },
+      "U.08": {
+        "counts": [
+          11342,
+          178747,
+          219998,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "11342/410087",
+          "231340/410087"
+        ]
+      },
+      "U.10": {
+        "counts": [
+          0,
+          178747,
+          231340,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "231340/410087"
+        ]
+      },
+      "U.12": {
+        "counts": [
+          0,
+          178747,
+          231340,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "231340/410087"
+        ]
+      },
+      "U.14": {
+        "counts": [
+          0,
+          178747,
+          231340,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "231340/410087"
+        ]
+      },
+      "U.16": {
+        "counts": [
+          0,
+          178747,
+          231340,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "231340/410087"
+        ]
+      },
+      "U.18": {
+        "counts": [
+          0,
+          178747,
+          231340,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "231340/410087"
+        ]
+      },
+      "U.20": {
+        "counts": [
+          0,
+          178747,
+          231340,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "231340/410087"
+        ]
+      },
+      "U.22": {
+        "counts": [
+          0,
+          178747,
+          231340,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          "0",
+          "231340/410087"
+        ]
+      }
+    },
+    "paired_compatible_then_excluded": {
+      "C1.06": {
+        "interval": [
+          "304/410087",
+          "10428/410087"
+        ],
+        "known_weight": 304,
+        "original_phantom_weight": 410087,
+        "possible_weight": 10428
+      },
+      "C1.08": {
+        "interval": [
+          "6303/410087",
+          "14886/410087"
+        ],
+        "known_weight": 6303,
+        "original_phantom_weight": 410087,
+        "possible_weight": 14886
+      },
+      "C1.10": {
+        "interval": [
+          "16788/410087",
+          "44558/410087"
+        ],
+        "known_weight": 16788,
+        "original_phantom_weight": 410087,
+        "possible_weight": 44558
+      },
+      "C1.12": {
+        "interval": [
+          "10953/410087",
+          "405063/410087"
+        ],
+        "known_weight": 10953,
+        "original_phantom_weight": 410087,
+        "possible_weight": 405063
+      },
+      "C1.14": {
+        "interval": [
+          "4865/410087",
+          "1"
+        ],
+        "known_weight": 4865,
+        "original_phantom_weight": 410087,
+        "possible_weight": 410087
+      },
+      "C1.16": {
+        "interval": [
+          "5129/410087",
+          "1"
+        ],
+        "known_weight": 5129,
+        "original_phantom_weight": 410087,
+        "possible_weight": 410087
+      },
+      "C1.18": {
+        "interval": [
+          "1728/410087",
+          "1"
+        ],
+        "known_weight": 1728,
+        "original_phantom_weight": 410087,
+        "possible_weight": 410087
+      },
+      "C1.20": {
+        "interval": [
+          "0",
+          "1"
+        ],
+        "known_weight": 0,
+        "original_phantom_weight": 410087,
+        "possible_weight": 410087
+      },
+      "C1.22": {
+        "interval": [
+          "0",
+          "1"
+        ],
+        "known_weight": 0,
+        "original_phantom_weight": 410087,
+        "possible_weight": 410087
+      },
+      "U.06": {
+        "interval": [
+          "14187/410087",
+          "49058/410087"
+        ],
+        "known_weight": 14187,
+        "original_phantom_weight": 410087,
+        "possible_weight": 49058
+      },
+      "U.08": {
+        "interval": [
+          "174918/410087",
+          "398745/410087"
+        ],
+        "known_weight": 174918,
+        "original_phantom_weight": 410087,
+        "possible_weight": 398745
+      },
+      "U.10": {
+        "interval": [
+          "350274/410087",
+          "1"
+        ],
+        "known_weight": 350274,
+        "original_phantom_weight": 410087,
+        "possible_weight": 410087
+      },
+      "U.12": {
+        "interval": [
+          "68319/410087",
+          "1"
+        ],
+        "known_weight": 68319,
+        "original_phantom_weight": 410087,
+        "possible_weight": 410087
+      },
+      "U.14": {
+        "interval": [
+          "0",
+          "1"
+        ],
+        "known_weight": 0,
+        "original_phantom_weight": 410087,
+        "possible_weight": 410087
+      },
+      "U.16": {
+        "interval": [
+          "0",
+          "344480/410087"
+        ],
+        "known_weight": 0,
+        "original_phantom_weight": 410087,
+        "possible_weight": 344480
+      },
+      "U.18": {
+        "interval": [
+          "0",
+          "76061/410087"
+        ],
+        "known_weight": 0,
+        "original_phantom_weight": 410087,
+        "possible_weight": 76061
+      },
+      "U.20": {
+        "interval": [
+          "0",
+          "0"
+        ],
+        "known_weight": 0,
+        "original_phantom_weight": 410087,
+        "possible_weight": 0
+      },
+      "U.22": {
+        "interval": [
+          "0",
+          "0"
+        ],
+        "known_weight": 0,
+        "original_phantom_weight": 410087,
+        "possible_weight": 0
+      }
+    },
+    "z2": {
+      "direct_only": {
+        "C1.06": {
+          "counts": [
+            4885,
+            304,
+            404898,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "4885/410087",
+            "409783/410087"
+          ]
+        },
+        "C1.08": {
+          "counts": [
+            740,
+            205,
+            409142,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "740/410087",
+            "409882/410087"
+          ]
+        },
+        "C1.10": {
+          "counts": [
+            30,
+            0,
+            410057,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "30/410087",
+            "1"
+          ]
+        },
+        "C1.12": {
+          "counts": [
+            5024,
+            0,
+            405063,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "5024/410087",
+            "1"
+          ]
+        },
+        "C1.14": {
+          "counts": [
+            0,
+            1167,
+            408920,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "408920/410087"
+          ]
+        },
+        "C1.16": {
+          "counts": [
+            0,
+            69716,
+            340371,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "340371/410087"
+          ]
+        },
+        "C1.18": {
+          "counts": [
+            0,
+            274948,
+            135139,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "135139/410087"
+          ]
+        },
+        "C1.20": {
+          "counts": [
+            0,
+            272734,
+            137353,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "137353/410087"
+          ]
+        },
+        "C1.22": {
+          "counts": [
+            0,
+            181517,
+            228570,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "228570/410087"
+          ]
+        },
+        "U.06": {
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        },
+        "U.08": {
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        },
+        "U.10": {
+          "counts": [
+            0,
+            230852,
+            179235,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "179235/410087"
+          ]
+        },
+        "U.12": {
+          "counts": [
+            0,
+            231340,
+            178747,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "178747/410087"
+          ]
+        },
+        "U.14": {
+          "counts": [
+            0,
+            231340,
+            178747,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "178747/410087"
+          ]
+        },
+        "U.16": {
+          "counts": [
+            0,
+            231340,
+            178747,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "178747/410087"
+          ]
+        },
+        "U.18": {
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        },
+        "U.20": {
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        },
+        "U.22": {
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        }
+      },
+      "fixed_phantom_known": 410087,
+      "fixed_phantom_possible": 410087,
+      "grid": {
+        "C1.06": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "399659/410087",
+            "304/410087",
+            "10124/410087"
+          ],
+          "counts": [
+            399659,
+            304,
+            10124,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "399659/410087",
+            "409783/410087"
+          ]
+        },
+        "C1.08": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "395201/410087",
+            "6346/410087",
+            "8540/410087"
+          ],
+          "counts": [
+            395201,
+            6346,
+            8540,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "395201/410087",
+            "403741/410087"
+          ]
+        },
+        "C1.10": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "365529/410087",
+            "17082/410087",
+            "27476/410087"
+          ],
+          "counts": [
+            365529,
+            17082,
+            27476,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "365529/410087",
+            "393005/410087"
+          ]
+        },
+        "C1.12": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "5024/410087",
+            "17082/410087",
+            "387981/410087"
+          ],
+          "counts": [
+            5024,
+            17082,
+            387981,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "5024/410087",
+            "393005/410087"
+          ]
+        },
+        "C1.14": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "18249/410087",
+            "391838/410087"
+          ],
+          "counts": [
+            0,
+            18249,
+            391838,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "391838/410087"
+          ]
+        },
+        "C1.16": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "86798/410087",
+            "323289/410087"
+          ],
+          "counts": [
+            0,
+            86798,
+            323289,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "323289/410087"
+          ]
+        },
+        "C1.18": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "292030/410087",
+            "118057/410087"
+          ],
+          "counts": [
+            0,
+            292030,
+            118057,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "118057/410087"
+          ]
+        },
+        "C1.20": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "375805/410087",
+            "34282/410087"
+          ],
+          "counts": [
+            0,
+            375805,
+            34282,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "34282/410087"
+          ]
+        },
+        "C1.22": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "409019/410087",
+            "1068/410087"
+          ],
+          "counts": [
+            0,
+            409019,
+            1068,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1068/410087"
+          ]
+        },
+        "U.06": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "361029/410087",
+            "14272/410087",
+            "34786/410087"
+          ],
+          "counts": [
+            361029,
+            14272,
+            34786,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "361029/410087",
+            "395815/410087"
+          ]
+        },
+        "U.08": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "11342/410087",
+            "178747/410087",
+            "219998/410087"
+          ],
+          "counts": [
+            11342,
+            178747,
+            219998,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "11342/410087",
+            "231340/410087"
+          ]
+        },
+        "U.10": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "409599/410087",
+            "488/410087"
+          ],
+          "counts": [
+            0,
+            409599,
+            488,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "488/410087"
+          ]
+        },
+        "U.12": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "1",
+            "0"
+          ],
+          "counts": [
+            0,
+            410087,
+            0,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "0"
+          ]
+        },
+        "U.14": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "1",
+            "0"
+          ],
+          "counts": [
+            0,
+            410087,
+            0,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "0"
+          ]
+        },
+        "U.16": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "1",
+            "0"
+          ],
+          "counts": [
+            0,
+            410087,
+            0,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "0"
+          ]
+        },
+        "U.18": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "1",
+            "0"
+          ],
+          "counts": [
+            0,
+            410087,
+            0,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "0"
+          ]
+        },
+        "U.20": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "1",
+            "0"
+          ],
+          "counts": [
+            0,
+            410087,
+            0,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "0"
+          ]
+        },
+        "U.22": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "1",
+            "0"
+          ],
+          "counts": [
+            0,
+            410087,
+            0,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "restriction_only": {
+        "C1.06": [
+          0,
+          0
+        ],
+        "C1.08": [
+          0,
+          0
+        ],
+        "C1.10": [
+          0,
+          0
+        ],
+        "C1.12": [
+          0,
+          0
+        ],
+        "C1.14": [
+          0,
+          0
+        ],
+        "C1.16": [
+          0,
+          0
+        ],
+        "C1.18": [
+          0,
+          0
+        ],
+        "C1.20": [
+          0,
+          0
+        ],
+        "C1.22": [
+          0,
+          0
+        ],
+        "U.06": [
+          0,
+          0
+        ],
+        "U.08": [
+          0,
+          0
+        ],
+        "U.10": [
+          0,
+          0
+        ],
+        "U.12": [
+          0,
+          0
+        ],
+        "U.14": [
+          0,
+          0
+        ],
+        "U.16": [
+          0,
+          0
+        ],
+        "U.18": [
+          0,
+          0
+        ],
+        "U.20": [
+          0,
+          0
+        ],
+        "U.22": [
+          0,
+          0
+        ]
+      },
+      "total_retained": 410205
+    },
+    "z4": {
+      "direct_only": {
+        "C1.06": {
+          "counts": [
+            15349,
+            0,
+            394738,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "15349/410087",
+            "1"
+          ]
+        },
+        "C1.08": {
+          "counts": [
+            14844,
+            0,
+            395243,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "14844/410087",
+            "1"
+          ]
+        },
+        "C1.10": {
+          "counts": [
+            43807,
+            0,
+            366280,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "43807/410087",
+            "1"
+          ]
+        },
+        "C1.12": {
+          "counts": [
+            386147,
+            0,
+            23940,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "386147/410087",
+            "1"
+          ]
+        },
+        "C1.14": {
+          "counts": [
+            330405,
+            0,
+            79682,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "330405/410087",
+            "1"
+          ]
+        },
+        "C1.16": {
+          "counts": [
+            134121,
+            0,
+            275966,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "134121/410087",
+            "1"
+          ]
+        },
+        "C1.18": {
+          "counts": [
+            4472,
+            0,
+            405615,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "4472/410087",
+            "1"
+          ]
+        },
+        "C1.20": {
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        },
+        "C1.22": {
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        },
+        "U.06": {
+          "counts": [
+            48961,
+            0,
+            361126,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "48961/410087",
+            "1"
+          ]
+        },
+        "U.08": {
+          "counts": [
+            352956,
+            0,
+            57131,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "352956/410087",
+            "1"
+          ]
+        },
+        "U.10": {
+          "counts": [
+            350522,
+            0,
+            59565,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "350522/410087",
+            "1"
+          ]
+        },
+        "U.12": {
+          "counts": [
+            68319,
+            0,
+            341768,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "68319/410087",
+            "1"
+          ]
+        },
+        "U.14": {
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        },
+        "U.16": {
+          "counts": [
+            0,
+            65607,
+            344480,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "344480/410087"
+          ]
+        },
+        "U.18": {
+          "counts": [
+            0,
+            333804,
+            76283,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "76283/410087"
+          ]
+        },
+        "U.20": {
+          "counts": [
+            0,
+            387404,
+            22683,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "22683/410087"
+          ]
+        },
+        "U.22": {
+          "counts": [
+            0,
+            320357,
+            89730,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "89730/410087"
+          ]
+        }
+      },
+      "fixed_phantom_known": 410087,
+      "fixed_phantom_possible": 410087,
+      "grid": {
+        "C1.06": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "410074/410087",
+            "0",
+            "13/410087"
+          ],
+          "counts": [
+            410074,
+            0,
+            13,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "410074/410087",
+            "1"
+          ]
+        },
+        "C1.08": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "410036/410087",
+            "0",
+            "51/410087"
+          ],
+          "counts": [
+            410036,
+            0,
+            51,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "410036/410087",
+            "1"
+          ]
+        },
+        "C1.10": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "409312/410087",
+            "0",
+            "775/410087"
+          ],
+          "counts": [
+            409312,
+            0,
+            775,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "409312/410087",
+            "1"
+          ]
+        },
+        "C1.12": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "386147/410087",
+            "0",
+            "23940/410087"
+          ],
+          "counts": [
+            386147,
+            0,
+            23940,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "386147/410087",
+            "1"
+          ]
+        },
+        "C1.14": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "330405/410087",
+            "0",
+            "79682/410087"
+          ],
+          "counts": [
+            330405,
+            0,
+            79682,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "330405/410087",
+            "1"
+          ]
+        },
+        "C1.16": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "134121/410087",
+            "0",
+            "275966/410087"
+          ],
+          "counts": [
+            134121,
+            0,
+            275966,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "134121/410087",
+            "1"
+          ]
+        },
+        "C1.18": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "4472/410087",
+            "0",
+            "405615/410087"
+          ],
+          "counts": [
+            4472,
+            0,
+            405615,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "4472/410087",
+            "1"
+          ]
+        },
+        "C1.20": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "0",
+            "1"
+          ],
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        },
+        "C1.22": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "0",
+            "1"
+          ],
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        },
+        "U.06": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "409993/410087",
+            "0",
+            "94/410087"
+          ],
+          "counts": [
+            409993,
+            0,
+            94,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "409993/410087",
+            "1"
+          ]
+        },
+        "U.08": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "406215/410087",
+            "0",
+            "3872/410087"
+          ],
+          "counts": [
+            406215,
+            0,
+            3872,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "406215/410087",
+            "1"
+          ]
+        },
+        "U.10": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "350760/410087",
+            "0",
+            "59327/410087"
+          ],
+          "counts": [
+            350760,
+            0,
+            59327,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "350760/410087",
+            "1"
+          ]
+        },
+        "U.12": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "68319/410087",
+            "0",
+            "341768/410087"
+          ],
+          "counts": [
+            68319,
+            0,
+            341768,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "68319/410087",
+            "1"
+          ]
+        },
+        "U.14": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "0",
+            "1"
+          ],
+          "counts": [
+            0,
+            0,
+            410087,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        },
+        "U.16": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "65607/410087",
+            "344480/410087"
+          ],
+          "counts": [
+            0,
+            65607,
+            344480,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "344480/410087"
+          ]
+        },
+        "U.18": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "334026/410087",
+            "76061/410087"
+          ],
+          "counts": [
+            0,
+            334026,
+            76061,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "76061/410087"
+          ]
+        },
+        "U.20": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "1",
+            "0"
+          ],
+          "counts": [
+            0,
+            410087,
+            0,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "0"
+          ]
+        },
+        "U.22": {
+          "certified_shares_excluded_compatible_unresolved": [
+            "0",
+            "1",
+            "0"
+          ],
+          "counts": [
+            0,
+            410087,
+            0,
+            0,
+            0,
+            0
+          ],
+          "interval": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "restriction_only": {
+        "C1.06": [
+          12034,
+          0
+        ],
+        "C1.08": [
+          12034,
+          0
+        ],
+        "C1.10": [
+          11602,
+          0
+        ],
+        "C1.12": [
+          0,
+          0
+        ],
+        "C1.14": [
+          0,
+          0
+        ],
+        "C1.16": [
+          0,
+          0
+        ],
+        "C1.18": [
+          0,
+          0
+        ],
+        "C1.20": [
+          0,
+          0
+        ],
+        "C1.22": [
+          0,
+          0
+        ],
+        "U.06": [
+          172,
+          0
+        ],
+        "U.08": [
+          51,
+          0
+        ],
+        "U.10": [
+          0,
+          0
+        ],
+        "U.12": [
+          0,
+          0
+        ],
+        "U.14": [
+          0,
+          0
+        ],
+        "U.16": [
+          0,
+          0
+        ],
+        "U.18": [
+          0,
+          0
+        ],
+        "U.20": [
+          0,
+          0
+        ],
+        "U.22": [
+          0,
+          0
+        ]
+      },
+      "total_retained": 410205
+    }
+  },
+  "code_sha256": {
+    "arctan.py": "76f7241a0e4030f1edb9ddb7dcbb16624dc87d75b0f3521d7fec9abebc571a1a",
+    "background.py": "939622029158381fa94ca38d39a176ecc4f39afc96edc44566585e7ea8b8b34f",
+    "baseline.py": "5984c6afd26f722d2917a8051844eb6d066d5d09ecd9b63ebbe70a64921b6c65",
+    "baseline_proofs.py": "53fe3c1f64f9fad17c53b6f89ea359274f77c6f8cb52cb4ea310bb5fadc98e6d",
+    "compact.py": "d8582c2e24be76f6c8c5b1dd3542151df1bdb47490267a21fad51cd3027b96d2",
+    "grade.py": "139a0f1926484b2d887507d5aab4039789f31fbd5b961da286c7e291409edfc0",
+    "inherited_barrier.py": "bc4ff121ccf4c5a8a62b163597c586785827064a617cd8ce6f42b1f0872ff455",
+    "run.py": "35e04c3e87d5aa880d25b1db3fcf33bb0c7ec9ed3ffa138c4934d1978ade1051",
+    "synthetic.py": "213631dd775fd3479fff370d484f5d1b7779549bc7bee2caf75876ccc32a6d68",
+    "tanh_table.py": "a83fdee68b0ecf027a9aefc63a680c4bdbb71c51afc3add13f753dd0818aaa05"
+  },
+  "conflicts": [],
+  "durable_checkpoints": {
+    "c1_cpu_limit": 550,
+    "c1_end": "2026-11-28T18:14:00+00:00",
+    "imported_prefix_sha256": "77dfc4dfd73237d1a33a094cda39661dca6a11fc19bf24ccf023ce606605ce1e",
+    "preexisting_u_cpu_seconds_upper": 125,
+    "protocol": "8d945c27803b7661bdf1061778dbb88ab97a2d68a73284fc9c696e2120fd8221",
+    "source_pins": {
+      "account_arrays": "aa281edd732399090949f5ced4bbf020f49db8d2e98578c91be1cee5c040c548",
+      "account_json": "0e599f1851081f80ac31da3865ad85ffcae8ece185eb25cfc24cc9af6680c866",
+      "account_manifest": "745055d198749b1f2ae84fb6e973264ebcae2287409054dd35696720a0619261",
+      "input": "fc4592b00cec40a376b79cdb4059c5429761a20cbec8d715ee43424c3760ea3c",
+      "input_manifest": "c7a797f20a138be4a1e6cc7d88a99d78cc2dc3c1e53c288a54700d0b0796b61f",
+      "phase": "22f9017d12f87d9c126a223912e93a9d3d15ed7817c402056dc322438ae44d72",
+      "phase_manifest": "3139a4573e81aa62fd3e25e75a5b64c49604f6dc9936aca87d16e4ddeef63563"
+    },
+    "sources": {
+      "arctan.py": "76f7241a0e4030f1edb9ddb7dcbb16624dc87d75b0f3521d7fec9abebc571a1a",
+      "background.py": "939622029158381fa94ca38d39a176ecc4f39afc96edc44566585e7ea8b8b34f",
+      "baseline.py": "5984c6afd26f722d2917a8051844eb6d066d5d09ecd9b63ebbe70a64921b6c65",
+      "baseline_proofs.py": "53fe3c1f64f9fad17c53b6f89ea359274f77c6f8cb52cb4ea310bb5fadc98e6d",
+      "compact.py": "d8582c2e24be76f6c8c5b1dd3542151df1bdb47490267a21fad51cd3027b96d2",
+      "durable.py": "38b5a9d1a712679f94076b2ee97726bb360d506e58c6ab5ec815caffab65abcf",
+      "grade.py": "139a0f1926484b2d887507d5aab4039789f31fbd5b961da286c7e291409edfc0",
+      "inherited_barrier.py": "bc4ff121ccf4c5a8a62b163597c586785827064a617cd8ce6f42b1f0872ff455",
+      "run.py": "35e04c3e87d5aa880d25b1db3fcf33bb0c7ec9ed3ffa138c4934d1978ade1051",
+      "synthetic.py": "213631dd775fd3479fff370d484f5d1b7779549bc7bee2caf75876ccc32a6d68",
+      "tanh_table.py": "a83fdee68b0ecf027a9aefc63a680c4bdbb71c51afc3add13f753dd0818aaa05"
+    },
+    "u_cpu_limit": 580,
+    "u_end": "2026-11-28T17:54:00+00:00"
+  },
+  "durable_orchestration_sha256": "38b5a9d1a712679f94076b2ee97726bb360d506e58c6ab5ec815caffab65abcf",
+  "final_carrier_cpu_seconds": 1005.8091823149999,
+  "grid": [
+    [
+      "U",
+      ".06"
+    ],
+    [
+      "U",
+      ".08"
+    ],
+    [
+      "U",
+      ".10"
+    ],
+    [
+      "U",
+      ".12"
+    ],
+    [
+      "U",
+      ".14"
+    ],
+    [
+      "U",
+      ".16"
+    ],
+    [
+      "U",
+      ".18"
+    ],
+    [
+      "U",
+      ".20"
+    ],
+    [
+      "U",
+      ".22"
+    ],
+    [
+      "C1",
+      ".06"
+    ],
+    [
+      "C1",
+      ".08"
+    ],
+    [
+      "C1",
+      ".10"
+    ],
+    [
+      "C1",
+      ".12"
+    ],
+    [
+      "C1",
+      ".14"
+    ],
+    [
+      "C1",
+      ".16"
+    ],
+    [
+      "C1",
+      ".18"
+    ],
+    [
+      "C1",
+      ".20"
+    ],
+    [
+      "C1",
+      ".22"
+    ]
+  ],
+  "peak_rss_kib": 354396,
+  "protocol_sha256": "8d945c27803b7661bdf1061778dbb88ab97a2d68a73284fc9c696e2120fd8221",
+  "release": "DESY5 T0",
+  "separate_added_phase": {
+    "definite": {
+      "rows": [
+        33979,
+        33980,
+        50431,
+        50432,
+        60099,
+        60100,
+        60101,
+        65147,
+        65148,
+        65152,
+        65153,
+        72397,
+        72398,
+        72399,
+        72400,
+        72401,
+        72402,
+        72403,
+        72404,
+        72405,
+        72406,
+        72407,
+        72408,
+        72409,
+        72410,
+        72411,
+        72412,
+        72413,
+        72414,
+        72415,
+        72445,
+        107608,
+        107609,
+        107610,
+        107611,
+        107612,
+        107613,
+        107614,
+        107615,
+        107616,
+        107617,
+        124888,
+        124889,
+        124891,
+        130698,
+        130699,
+        130700,
+        130701
+      ],
+      "weight": 118
+    },
+    "unresolved": {
+      "rows": [],
+      "weight": 0
+    },
+    "verified_absent": {
+      "rows": [],
+      "weight": 0
+    }
+  },
+  "sha256": {
+    "grades.npz": "f0c083feee14ea11c7c9d956b167b3e4d1784d484940ccf118f20bbdbc175f84",
+    "receipts.jsonl.gz": "a55e243c79eaa76e350067bcb0d27f69768946b21e90e6be96cabede5a935fab"
+  },
+  "source_pins": {
+    "account_arrays": "aa281edd732399090949f5ced4bbf020f49db8d2e98578c91be1cee5c040c548",
+    "account_json": "0e599f1851081f80ac31da3865ad85ffcae8ece185eb25cfc24cc9af6680c866",
+    "account_manifest": "745055d198749b1f2ae84fb6e973264ebcae2287409054dd35696720a0619261",
+    "input": "fc4592b00cec40a376b79cdb4059c5429761a20cbec8d715ee43424c3760ea3c",
+    "input_manifest": "c7a797f20a138be4a1e6cc7d88a99d78cc2dc3c1e53c288a54700d0b0796b61f",
+    "phase": "22f9017d12f87d9c126a223912e93a9d3d15ed7817c402056dc322438ae44d72",
+    "phase_manifest": "3139a4573e81aa62fd3e25e75a5b64c49604f6dc9936aca87d16e4ddeef63563"
+  },
+  "total_search_cpu_seconds": {
+    "C1": 550.0285170780004,
+    "U": 580.0223957530002
+  },
+  "wall_seconds_since_durable_start": 2186.001822,
+  "window_policy": "a=1/3 and a=1/5, free left initial b"
+}

@@ -2,7 +2,7 @@
 
 Erno Pirinen
 
-This package reproduces two local bounds for a minimally coupled scalar with constant cubic coefficient, and three exact rolling examples with positive canonical kinetic coefficient. It separates the Lean implications from the covariant equations and from the ordinary differential equation argument for a local solution.
+This package reproduces local braiding and scalar-speed bounds for a minimally coupled scalar with constant cubic coefficient, and three exact rolling examples with positive canonical kinetic coefficient. It separates the Lean implications from the covariant equations and from the ordinary differential equation argument for a local solution.
 
 ## Conventions and inputs
 
@@ -41,9 +41,20 @@ The source and perturbation equations enter as prescribed physical relations. Le
 - **Ratio cap on \(b<2\).** `PositiveCanonical.cap_amplitude_bound` adds \(|b|\le Rq\) and concludes \(R>0\) and \(b\le-(2/5)(4+1/R)\). `cap_004` and `cap_010` give \(b\le-11.6\) and \(b\le-5.6\) for caps at most \(0.04\) and \(0.10\). `cap_bound_equality_speed` gives \(q=D\) if the amplitude bound is attained. These are necessary local conditions. The kinetic denominator in this calculation assumes \(K_{XX}=0\).
 - **Massless high-wavenumber response.** With the W hypotheses and the quasi-static input \(\mu_\infty=1+b^2/(2q)\), [`CubicCorollaries.lean`](CubicCorollaries.lean) proves \(10r=\mu_\infty+(2h-3u)/q\) in `CubicCorollaries.response_identity` and \(r\ge\mu_\infty/10\) in `CubicCorollaries.response_ratio_lower`.
 - **Rolling at zero enthalpy.** `CubicCorollaries.cubic_J_eq_b_mul_s` gives \(J=bs\) for \(s=\dot v/(Hv)\) at a rolling point. For the linear kinetic model with \(h=0\), \(b>0\), and \(q>0\), `CubicCorollaries.crossing_roll_and_speed` derives \(s=(1/r-1+b/2)/3\) and \(c_s^2=3/[1+(8+5b)r]\). With \(b<2\) and \(r\le1/25\), `CubicCorollaries.capped_regular_crossing_bounds` gives \(s>8\) and \(c_s^2>75/43>1.74\).
+- **Signed speed bounds without the Friedmann budget.** With the linear kinetic identities at \(h=0\), `SignedSpeed.normalized_kinetic` gives \(3D/q=1+g(b)r\) for \(r=|b|/q\). Here \(g(b)=8+5b\) for \(b\ge0\), and \(g(b)=5|b|-8\) for \(b<0\). At \(r\le1/25\), `c1_speed_bound` gives \(c_s^2\ge75/38\) for \(0<|b|\le1\), with equality precisely at \(b=1,r=1/25\). `negative_c1_speed` gives \(c_s^2>3\) for \(-1\le b<0\) even without the ratio cap. `regular_open_interval_speed` gives \(c_s^2>75/43\) for \(-26/5<b<2\), \(b\ne0\) and \(r\le1/25\). These bounds assume \(q,D>0\).
+- **Nonnegative-energy budget and subluminal ratio floor.** Flat Friedmann gives \(3=u/2+3b+(V+\rho_{\rm ext})/(M^2H^2)\). `NonnegativeEnergy.friedmann_budget` gives \(u+6b\le6\) for \(V,\rho_{\rm ext}\ge0\). With the linear kinetic identities at \(h=0\) and \(0<q\le D\), `subluminal_ratio_by_sign` excludes \(b=0\) and bounds \(r\) below by \(2/(5\sqrt{10}-2)\) for positive braiding and \(2/(5\sqrt{10}+2)\) for negative braiding. `subluminal_ratio_floor` gives the common lower bound \(2/(5\sqrt{10}+2)>1/9\) for either sign of \(u\). `low_ratio_requires_negative_total` instead allows any potential sign. At \(b<2\) and \(r<1/9\) with \(0<q\le D\), it gives \(b<-26/5\) and \(V+\rho_{\rm ext}<0\). Nonnegative external density then forces \(V<0\).
+- **Speed bound under the energy budget and ratio cap.** At \(r\le1/25\), `NonnegativeEnergy.capped_signed_amplitude` gives \(-(5\sqrt{13}-17)\le b\le 15\sqrt5-33\), and `capped_sound_speed` gives \(c_s^2>2\) throughout, with \(c_s^2>3\) when \(b<0\). These statements use \(u+6b\le6\), the linear kinetic identities at \(h=0\), and linear stability. They do not assume \(c_s^2\le1\).
 - **Local positive-kinetic crossings.** [`LOCAL-EXAMPLES.md`](LOCAL-EXAMPLES.md) gives three rational initial states for the constrained covariant background flow. [`local_crossing.py`](local_crossing.py) checks its symbolic identities and the exact point data. Existence of a local solution and preservation of the strict inequalities follow from the smooth local ODE argument given there. This is a separate check from the Lean implications.
 
 The ratio caps are specified hypotheses. The bounds and local examples provide no fitted-history selection, global trajectory, likelihood, or universal requirement on scalar speed.
+
+### Equality in the algebra and physical realizability
+
+`SignedSpeed.c1_edge_witness` and `negative_edge_witness` verify exact algebraic examples for \(c_s^2=75/38\) at \(b=1\) and \(c_s^2=75/43\) at \(b=-26/5\), respectively. The latter point is outside the open interval in `regular_open_interval_speed`. Taking \(b=-26/5+\delta\) and \(r=1/25\) gives \(c_s^2=75/(43-5\delta)\) for small positive \(\delta\), so \(75/43\) is the algebraic infimum on that open interval. These point assignments do not establish a cosmological solution.
+
+For the Friedmann budget, `NonnegativeEnergy.subluminal_edge_witness` and `subluminal_positive_edge_witness` verify the exact algebraic optima on the two signs. With \(\sigma=\operatorname{sgn}(b)\), they are \(b_* = \sigma\sqrt{10}-2\), \(u_* =18-6\sigma\sqrt{10}\), and \(q_*=D_*=27-6\sigma\sqrt{10}\). The positive-braiding optimum has \(u<0\). Both optima require \(u+6b=6\), which forces \(V=\rho_{\rm ext}=0\) for nonnegative energy components.
+
+If a rolling background has differentiable nonnegative potential and separately conserved nonnegative external density in neighborhoods of an interior point, these zeros also give \(V_{,\phi}=p_{\rm ext}=0\). Raychaudhuri then gives \(\dot H=0\) at \(h=0\). The scalar-current equation would require \((u+6b)s+3u+9b=0\), with \(s=\dot v/(Hv)\). At budget saturation and \(h=0\), the left side is \(36/b-9b\), which is positive at both algebraic optima. Thus the algebraic equalities cannot occur under these additional local field-equation assumptions. This last argument is analytic. The exact ODE examples in [LOCAL-EXAMPLES.md](LOCAL-EXAMPLES.md) concern different points. [Wolf et al., Eqs. (2), (8), and (11)](https://arxiv.org/html/2509.17586v3)
 
 ## Reproduction
 
@@ -55,7 +66,7 @@ python3 -m venv .venv
 PYTHON=.venv/bin/python bash replay.sh
 ```
 
-The [recorded replay](REPLAY.txt) used Linux, Lean 4.24.0, Python 3.13.15, and SymPy 1.14.0 with an already built Mathlib library. The replay compiles fresh proof copies with `-j1 --trust=0 -DwarningAsError=true`, audits every theorem against the standard Lean axiom set, and compares the exact Python output with `local_crossing.json`. `LEAN` and `LAKE` select local executables. An absolute, colon-separated `LEAN_PATH` for an existing compatible Mathlib build bypasses Lake dependency discovery. Use an absolute `PYTHON` path for an interpreter outside the shell search path. For the symbolic examples alone, run `python3 -B -W error local_crossing.py` in the installed Python environment.
+The [recorded replay](REPLAY.txt) used Linux, Lean 4.24.0, Python 3.14.10, and SymPy 1.14.0 with an already built Mathlib library. The replay compiles fresh proof copies with `-j1 --trust=0 -DwarningAsError=true`, audits all 53 public theorem declarations against the standard Lean axiom set, and compares the exact Python output with `local_crossing.json`. `LEAN` and `LAKE` select local executables. An absolute, colon-separated `LEAN_PATH` for an existing compatible Mathlib build bypasses Lake dependency discovery. Use an absolute `PYTHON` path for an interpreter outside the shell search path. For the symbolic examples alone, run `python3 -B -W error local_crossing.py` in the installed Python environment.
 
 ## Contributions
 
