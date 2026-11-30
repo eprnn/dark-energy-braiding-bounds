@@ -1,0 +1,6765 @@
+{
+  "arm_a": {
+    "desy5": {
+      "T0": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "409594/410205",
+                "82004/82041"
+              ],
+              "original": [
+                "136257/136735",
+                "410087/410205"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "409579/410072",
+                "410005/410072"
+              ],
+              "original": [
+                "102189/102518",
+                "1"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "269567/270825",
+                "1"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "44398/44407",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-493/410087",
+                "18523169/69856680102"
+              ],
+              "marginal_intersection": [
+                "409594/410087",
+                "410020/410087"
+              ],
+              "original": [
+                "408771/410087",
+                "1"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "142377/143639",
+                "1"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "69590/69619",
+                "1"
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "132631/136735",
+                "403946/410205"
+              ],
+              "original": [
+                "3207/3335",
+                "403946/410205"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "397889/410072",
+                "201967/205036"
+              ],
+              "original": [
+                "394457/410072",
+                "201967/205036"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "256423/270825",
+                "88322/90275"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "256423/266448",
+                "132479/133224"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-913933114/34928340051",
+                "105839597/69856680102"
+              ],
+              "marginal_intersection": [
+                "397893/410087",
+                "403946/410087"
+              ],
+              "original": [
+                "394461/410087",
+                "403946/410087"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "138038/143645",
+                "138994/143645"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "69007/69619",
+                "69478/69619"
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "marginal_intersection": [
+                "121833/136735",
+                "78601/82041"
+              ],
+              "original": [
+                "121833/136735",
+                "78601/82041"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "45687/51259",
+                "196499/205036"
+              ],
+              "original": [
+                "45687/51259",
+                "196499/205036"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "77111/90275",
+                "85066/90275"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "77111/88816",
+                "42533/44407"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-3704892079/69856680102",
+                "4345345342/34928340051"
+              ],
+              "marginal_intersection": [
+                "365499/410087",
+                "393005/410087"
+              ],
+              "original": [
+                "365499/410087",
+                "393005/410087"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "134166/143645",
+                "137807/143639"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "134143/139238",
+                "137783/139238"
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "134884/136735",
+                "136468/136735"
+              ],
+              "original": [
+                "133212/136735",
+                "136468/136735"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "404637/410072",
+                "409389/410072"
+              ],
+              "original": [
+                "49954/51259",
+                "409389/410072"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "86943/90275",
+                "270142/270825"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "86943/88816",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-303279039/23285560034",
+                "3809173/69856680102"
+              ],
+              "marginal_intersection": [
+                "404652/410087",
+                "409404/410087"
+              ],
+              "original": [
+                "399636/410087",
+                "409404/410087"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "138807/143645",
+                "142962/143645"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "138783/139238",
+                "1"
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "marginal_intersection": [
+                "120343/136735",
+                "79163/82041"
+              ],
+              "original": [
+                "120343/136735",
+                "79163/82041"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "180513/205036",
+                "49475/51259"
+              ],
+              "original": [
+                "180513/205036",
+                "49475/51259"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "226358/270825",
+                "51388/54165"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "113179/133224",
+                "85643/88814"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-7412403707/69856680102",
+                "1703410210/34928340051"
+              ],
+              "marginal_intersection": [
+                "361029/410087",
+                "395815/410087"
+              ],
+              "original": [
+                "361029/410087",
+                "395815/410087"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "134671/143645",
+                "138886/143639"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "67324/69619",
+                "138851/139238"
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "11342/410205",
+                "46268/82041"
+              ],
+              "original": [
+                "11342/410205",
+                "46268/82041"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "5671/205036",
+                "28916/51259"
+              ],
+              "original": [
+                "5671/205036",
+                "28916/51259"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "854/90275",
+                "42256/90275"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "1/104",
+                "63380/133221"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-789228661/2408851038",
+                "18447005165/34928340051"
+              ],
+              "marginal_intersection": [
+                "11342/410087",
+                "231340/410087"
+              ],
+              "original": [
+                "11342/410087",
+                "231340/410087"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "1756/28729",
+                "104580/143639"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "4390/69619",
+                "104549/139238"
+              ]
+            }
+          }
+        },
+        "phase_incidence": {
+          "cross": [
+            "410072/410205",
+            "410072/410205"
+          ],
+          "ph": [
+            "410087/410205",
+            "410087/410205"
+          ],
+          "pos": [
+            "118/410205",
+            "118/410205"
+          ]
+        },
+        "retained_rows_by_chain": [
+          36257,
+          36140,
+          35200,
+          35393
+        ],
+        "total_weight": 410205
+      },
+      "T30": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "96220/96371",
+                "96335/96371"
+              ],
+              "original": [
+                "8727/8761",
+                "289052/289113"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "36082/36131",
+                "289001/289048"
+              ],
+              "original": [
+                "287987/289048",
+                "1"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "47423/47683",
+                "1"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "62479/62496",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-98/72263",
+                "1433879/4291988622"
+              ],
+              "marginal_intersection": [
+                "72165/72263",
+                "289005/289052"
+              ],
+              "original": [
+                "287991/289052",
+                "1"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "50277/50782",
+                "1"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "98275/98296",
+                "1"
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "93442/96371",
+                "284500/289113"
+              ],
+              "original": [
+                "277930/289113",
+                "284500/289113"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "140161/144524",
+                "35562/36131"
+              ],
+              "original": [
+                "138963/144524",
+                "35562/36131"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "180421/190732",
+                "46589/47683"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "180421/187488",
+                "46589/46872"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-229724981/8583977244",
+                "323/794004"
+              ],
+              "marginal_intersection": [
+                "140163/144526",
+                "125/127"
+              ],
+              "original": [
+                "138965/144526",
+                "125/127"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "97509/101564",
+                "24536/25391"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "97485/98296",
+                "1115/1117"
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "marginal_intersection": [
+                "85972/96371",
+                "276868/289113"
+              ],
+              "original": [
+                "85972/96371",
+                "276868/289113"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "257913/289048",
+                "34608/36131"
+              ],
+              "original": [
+                "257913/289048",
+                "34608/36131"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "40816/47683",
+                "179569/190732"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "5102/5859",
+                "179569/187488"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-152054921/2861325748",
+                "363624947/2861325748"
+              ],
+              "marginal_intersection": [
+                "64479/72263",
+                "69217/72263"
+              ],
+              "original": [
+                "64479/72263",
+                "69217/72263"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "23663/25391",
+                "97299/101564"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "94629/98296",
+                "97275/98296"
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "95012/96371",
+                "26228/26283"
+              ],
+              "original": [
+                "281581/289113",
+                "26228/26283"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "35629/36131",
+                "36063/36131"
+              ],
+              "original": [
+                "281577/289048",
+                "36063/36131"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "45887/47683",
+                "47547/47683"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "45887/46872",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-19515877/1430662874",
+                "-398909/2861325748"
+              ],
+              "marginal_intersection": [
+                "71259/72263",
+                "72127/72263"
+              ],
+              "original": [
+                "281581/289052",
+                "72127/72263"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "98033/101564",
+                "25255/25391"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "98009/98296",
+                "1"
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "marginal_intersection": [
+                "254596/289113",
+                "92883/96371"
+              ],
+              "original": [
+                "254596/289113",
+                "92883/96371"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "254593/289048",
+                "278645/289048"
+              ],
+              "original": [
+                "254593/289048",
+                "278645/289048"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "79773/95366",
+                "180623/190732"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "26591/31248",
+                "180623/187488"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-75369955/715331437",
+                "69659271/1430662874"
+              ],
+              "marginal_intersection": [
+                "63649/72263",
+                "278649/289052"
+              ],
+              "original": [
+                "63649/72263",
+                "278649/289052"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "47525/50782",
+                "49013/50782"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "95027/98296",
+                "49001/49148"
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "8189/289113",
+                "163379/289113"
+              ],
+              "original": [
+                "8189/289113",
+                "163379/289113"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "8189/289048",
+                "163375/289048"
+              ],
+              "original": [
+                "8189/289048",
+                "163375/289048"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "909/95366",
+                "44717/95366"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "101/10416",
+                "44717/93744"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-690503162/2145994311",
+                "379409511/715331437"
+              ],
+              "marginal_intersection": [
+                "8189/289052",
+                "163379/289052"
+              ],
+              "original": [
+                "8189/289052",
+                "163379/289052"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "6371/101564",
+                "73945/101564"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "6371/98296",
+                "36961/49148"
+              ]
+            }
+          }
+        },
+        "phase_incidence": {
+          "cross": [
+            "289048/289113",
+            "289048/289113"
+          ],
+          "ph": [
+            "289052/289113",
+            "289052/289113"
+          ],
+          "pos": [
+            "61/289113",
+            "61/289113"
+          ]
+        },
+        "retained_rows_by_chain": [
+          25380,
+          25298,
+          24640,
+          24776
+        ],
+        "total_weight": 289113
+      }
+    },
+    "no_sn": {
+      "T0": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "348113/348324",
+                "116093/116108"
+              ],
+              "original": [
+                "86935/87081",
+                "116099/116108"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "86149/86195",
+                "172381/172390"
+              ],
+              "original": [
+                "344227/344780",
+                "1"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "200223/200681",
+                "1"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "199803/199903",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-184/348297",
+                "1026959/9332966412"
+              ],
+              "marginal_intersection": [
+                "348113/348297",
+                "116093/116099"
+              ],
+              "original": [
+                "347740/348297",
+                "1"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "73967/74197",
+                "1"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "146951/146966",
+                "1"
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "343691/348324",
+                "346111/348324"
+              ],
+              "original": [
+                "114125/116108",
+                "346111/348324"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "68073/68956",
+                "171301/172390"
+              ],
+              "original": [
+                "84782/86195",
+                "171301/172390"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "195703/200681",
+                "198739/200685"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "97877/99953",
+                "199208/199903"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-117965723/9332966412",
+                "-27144307/13999449618"
+              ],
+              "marginal_intersection": [
+                "343691/348297",
+                "346111/348297"
+              ],
+              "original": [
+                "114125/116099",
+                "346111/348297"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "146621/148397",
+                "73453/74197"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "73300/73483",
+                "24481/24495"
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "marginal_intersection": [
+                "27465/29027",
+                "28483/29027"
+              ],
+              "original": [
+                "27465/29027",
+                "28483/29027"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "327163/344780",
+                "67693/68956"
+              ],
+              "original": [
+                "327163/344780",
+                "67693/68956"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "184649/200681",
+                "195317/200685"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "184649/199906",
+                "39071/39980"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-272595241/6999724809",
+                "601894871/13999449618"
+              ],
+              "marginal_intersection": [
+                "109860/116099",
+                "113932/116099"
+              ],
+              "original": [
+                "109860/116099",
+                "113932/116099"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "144931/148397",
+                "146441/148391"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "72463/73483",
+                "24404/24495"
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "346517/348324",
+                "29019/29027"
+              ],
+              "original": [
+                "57409/58054",
+                "87062/87081"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "17150/17239",
+                "344711/344780"
+              ],
+              "original": [
+                "170511/172390",
+                "344731/344780"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "197482/200681",
+                "200636/200685"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "197601/199906",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-35192165/6999724809",
+                "64740/259249067"
+              ],
+              "marginal_intersection": [
+                "346517/348297",
+                "116076/116099"
+              ],
+              "original": [
+                "114818/116099",
+                "348248/348297"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "146853/148397",
+                "148348/148397"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "73416/73483",
+                "1"
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "marginal_intersection": [
+                "27278/29027",
+                "171571/174162"
+              ],
+              "original": [
+                "27278/29027",
+                "171571/174162"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "81164/86195",
+                "339653/344780"
+              ],
+              "original": [
+                "81164/86195",
+                "339653/344780"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "182111/200681",
+                "11521/11805"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "91115/99953",
+                "49071/49975"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-532530107/9332966412",
+                "79649149/1999921374"
+              ],
+              "marginal_intersection": [
+                "109112/116099",
+                "343142/348297"
+              ],
+              "original": [
+                "109112/116099",
+                "343142/348297"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "145106/148397",
+                "146858/148391"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "145085/146966",
+                "1064/1065"
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "9341/87081",
+                "68971/87081"
+              ],
+              "original": [
+                "9341/87081",
+                "68971/87081"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "9341/86195",
+                "27285/34478"
+              ],
+              "original": [
+                "9341/86195",
+                "27285/34478"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "8996/200685",
+                "46989/66895"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "4498/99953",
+                "28263/39980"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-10005856213/27998899236",
+                "10360360271/13999449618"
+              ],
+              "marginal_intersection": [
+                "37364/348297",
+                "275884/348297"
+              ],
+              "original": [
+                "37364/348297",
+                "275884/348297"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "28368/148397",
+                "134569/148391"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "1576/8165",
+                "67276/73485"
+              ]
+            }
+          }
+        },
+        "phase_incidence": {
+          "cross": [
+            "86195/87081",
+            "86195/87081"
+          ],
+          "ph": [
+            "116099/116108",
+            "116099/116108"
+          ],
+          "pos": [
+            "9/116108",
+            "9/116108"
+          ]
+        },
+        "retained_rows_by_chain": [
+          30000,
+          30583,
+          30177,
+          29691
+        ],
+        "total_weight": 348324
+      },
+      "T30": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "41060/41079",
+                "123232/123237"
+              ],
+              "original": [
+                "123047/123237",
+                "123233/123237"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "122032/122085",
+                "122084/122085"
+              ],
+              "original": [
+                "40633/40695",
+                "1"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "142135/142433",
+                "1"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "70905/70936",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-53/123233",
+                "298335/1891503317"
+              ],
+              "marginal_intersection": [
+                "123180/123233",
+                "123232/123233"
+              ],
+              "original": [
+                "123047/123233",
+                "1"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "104284/104597",
+                "1"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "20740/20743",
+                "1"
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "121726/123237",
+                "122486/123237"
+              ],
+              "original": [
+                "242551/246474",
+                "122486/123237"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "241249/244170",
+                "40447/40695"
+              ],
+              "original": [
+                "240421/244170",
+                "40447/40695"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "139069/142433",
+                "141115/142433"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "139115/141872",
+                "141328/141869"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-21842598/1891503317",
+                "-3567588/1891503317"
+              ],
+              "marginal_intersection": [
+                "11066/11203",
+                "122486/123233"
+              ],
+              "original": [
+                "242551/246466",
+                "122486/123233"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "103436/104597",
+                "51822/52297"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "103431/103715",
+                "103639/103715"
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "marginal_intersection": [
+                "25977/27386",
+                "242201/246474"
+              ],
+              "original": [
+                "25977/27386",
+                "242201/246474"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "7739/8139",
+                "240041/244170"
+              ],
+              "original": [
+                "7739/8139",
+                "240041/244170"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "131474/142433",
+                "138821/142433"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "65737/70936",
+                "138861/141869"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-138749343/3783006634",
+                "169418613/3783006634"
+              ],
+              "marginal_intersection": [
+                "233793/246466",
+                "242201/246466"
+              ],
+              "original": [
+                "233793/246466",
+                "242201/246466"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "102319/104597",
+                "51670/52297"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "102318/103715",
+                "20667/20743"
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "245309/246474",
+                "246433/246474"
+              ],
+              "original": [
+                "40655/41079",
+                "246433/246474"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "243013/244170",
+                "81379/81390"
+              ],
+              "original": [
+                "80563/81390",
+                "81379/81390"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "140270/142433",
+                "142400/142433"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "70165/70936",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-17489921/3783006634",
+                "1241151/3783006634"
+              ],
+              "marginal_intersection": [
+                "245309/246466",
+                "22403/22406"
+              ],
+              "original": [
+                "121965/123233",
+                "22403/22406"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "103600/104597",
+                "104564/104597"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "20719/20743",
+                "1"
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "marginal_intersection": [
+                "116027/123237",
+                "26997/27386"
+              ],
+              "original": [
+                "116027/123237",
+                "26997/27386"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "15353/16278",
+                "26743/27130"
+              ],
+              "original": [
+                "15353/16278",
+                "26743/27130"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "129532/142433",
+                "139148/142433"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "16199/17734",
+                "19911/20267"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-104252793/1891503317",
+                "150706257/3783006634"
+              ],
+              "marginal_intersection": [
+                "116027/123233",
+                "242973/246466"
+              ],
+              "original": [
+                "116027/123233",
+                "242973/246466"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "102462/104597",
+                "51798/52297"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "102457/103715",
+                "103591/103715"
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "26773/246474",
+                "65273/82158"
+              ],
+              "original": [
+                "26773/246474",
+                "65273/82158"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "26773/244170",
+                "21541/27130"
+              ],
+              "original": [
+                "26773/244170",
+                "21541/27130"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "6224/142433",
+                "100495/142433"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "389/8867",
+                "100690/141869"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-1365901835/3783006634",
+                "2804016643/3783006634"
+              ],
+              "marginal_intersection": [
+                "26773/246466",
+                "195819/246466"
+              ],
+              "original": [
+                "26773/246466",
+                "195819/246466"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "20549/104597",
+                "95129/104594"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "20549/103715",
+                "95124/103715"
+              ]
+            }
+          }
+        },
+        "phase_incidence": {
+          "cross": [
+            "13565/13693",
+            "13565/13693"
+          ],
+          "ph": [
+            "123233/123237",
+            "123233/123237"
+          ],
+          "pos": [
+            "4/123237",
+            "4/123237"
+          ]
+        },
+        "retained_rows_by_chain": [
+          21000,
+          21409,
+          21124,
+          20784
+        ],
+        "total_weight": 246474
+      }
+    },
+    "pantheonplus": {
+      "T0": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "375107/375555",
+                "375361/375555"
+              ],
+              "original": [
+                "374303/375555",
+                "125154/125185"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "74866/74937",
+                "374584/374685"
+              ],
+              "original": [
+                "373526/374685",
+                "1"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "112663/113223",
+                "1"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "223327/223395",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-355/375462",
+                "207472003/106666876890"
+              ],
+              "marginal_intersection": [
+                "375107/375462",
+                "375361/375462"
+              ],
+              "original": [
+                "374303/375462",
+                "1"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "150955/152046",
+                "1"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "29763/29764",
+                "1"
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "24471/25037",
+                "371248/375555"
+              ],
+              "original": [
+                "364658/375555",
+                "371248/375555"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "366388/374685",
+                "370471/374685"
+              ],
+              "original": [
+                "72808/74937",
+                "370471/374685"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "216479/226447",
+                "74162/75501"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "216479/223416",
+                "20226/20309"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-47316939/3950625070",
+                "1311387029/53333438445"
+              ],
+              "marginal_intersection": [
+                "13595/13906",
+                "185624/187731"
+              ],
+              "original": [
+                "182329/187731",
+                "185624/187731"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "49393/50689",
+                "74383/76025"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "148069/148821",
+                "148708/148877"
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "marginal_intersection": [
+                "345032/375555",
+                "363251/375555"
+              ],
+              "original": [
+                "345032/375555",
+                "363251/375555"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "344578/374685",
+                "362567/374685"
+              ],
+              "original": [
+                "344578/374685",
+                "362567/374685"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "200101/226447",
+                "107718/113251"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "200101/223416",
+                "215389/223395"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "33084878/3137261085",
+                "23557797101/106666876890"
+              ],
+              "marginal_intersection": [
+                "10148/11043",
+                "363251/375462"
+              ],
+              "original": [
+                "10148/11043",
+                "363251/375462"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "144931/152067",
+                "73931/76023"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "144821/148821",
+                "36952/37219"
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "123861/125185",
+                "75031/75111"
+              ],
+              "original": [
+                "368963/375555",
+                "375181/375555"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "123602/124895",
+                "374378/374685"
+              ],
+              "original": [
+                "122743/124895",
+                "374404/374685"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "10010/10293",
+                "226222/226503"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "220231/223416",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-109554083/11851875210",
+                "114719191/21333375378"
+              ],
+              "marginal_intersection": [
+                "41287/41718",
+                "375155/375462"
+              ],
+              "original": [
+                "368963/375462",
+                "375181/375462"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "148732/152067",
+                "151786/152067"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "148621/148820",
+                "1"
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "marginal_intersection": [
+                "342104/375555",
+                "122059/125185"
+              ],
+              "original": [
+                "342104/375555",
+                "122059/125185"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "113889/124895",
+                "73085/74937"
+              ],
+              "original": [
+                "113889/124895",
+                "73085/74937"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "15132/17419",
+                "217391/226503"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "16393/18618",
+                "217387/223395"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-3637753652/53333438445",
+                "582578435/7111125126"
+              ],
+              "marginal_intersection": [
+                "171052/187731",
+                "122059/125154"
+              ],
+              "original": [
+                "171052/187731",
+                "122059/125154"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "145388/152067",
+                "74395/76023"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "48426/49607",
+                "148706/148877"
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "8069/125185",
+                "79959/125185"
+              ],
+              "original": [
+                "8069/125185",
+                "79959/125185"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "8061/124895",
+                "239182/374685"
+              ],
+              "original": [
+                "8061/124895",
+                "239182/374685"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "4877/226503",
+                "60109/113251"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "4877/223416",
+                "40073/74465"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-8505674257/35555625630",
+                "1037157181/1693125030"
+              ],
+              "marginal_intersection": [
+                "8069/125154",
+                "26653/41718"
+              ],
+              "original": [
+                "8069/125154",
+                "26653/41718"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "19330/152067",
+                "19943/25341"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "19330/148877",
+                "8547/10634"
+              ]
+            }
+          }
+        },
+        "phase_incidence": {
+          "cross": [
+            "24979/25037",
+            "24979/25037"
+          ],
+          "ph": [
+            "125154/125185",
+            "125154/125185"
+          ],
+          "pos": [
+            "31/125185",
+            "31/125185"
+          ]
+        },
+        "retained_rows_by_chain": [
+          32837,
+          32676,
+          32486,
+          32400
+        ],
+        "total_weight": 375555
+      },
+      "T30": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "264830/265103",
+                "264986/265103"
+              ],
+              "original": [
+                "264311/265103",
+                "265050/265103"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "132193/132303",
+                "132271/132303"
+              ],
+              "original": [
+                "263867/264606",
+                "1"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "5161/5184",
+                "1"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "158630/158673",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-22/26505",
+                "8499163/3769143525"
+              ],
+              "marginal_intersection": [
+                "26483/26505",
+                "132493/132525"
+              ],
+              "original": [
+                "264311/265050",
+                "1"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "35223/35455",
+                "1"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "104186/104187",
+                "1"
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "259390/265103",
+                "262244/265103"
+              ],
+              "original": [
+                "257734/265103",
+                "262244/265103"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "259001/264606",
+                "130900/132303"
+              ],
+              "original": [
+                "257377/264606",
+                "130900/132303"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "76963/80352",
+                "52681/53579"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "153926/158685",
+                "158061/158677"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-53524082/5276800935",
+                "42543092/1552000275"
+              ],
+              "marginal_intersection": [
+                "25939/26505",
+                "131122/132525"
+              ],
+              "original": [
+                "4157/4275",
+                "131122/132525"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "103808/106377",
+                "104187/106369"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "103721/104187",
+                "104129/104220"
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "marginal_intersection": [
+                "244318/265103",
+                "256771/265103"
+              ],
+              "original": [
+                "244318/265103",
+                "256771/265103"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "244079/264606",
+                "128188/132303"
+              ],
+              "original": [
+                "244079/264606",
+                "128188/132303"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "142829/160704",
+                "153199/160737"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "142829/158685",
+                "153175/158673"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "423625883/26384004675",
+                "11846514427/52768009350"
+              ],
+              "marginal_intersection": [
+                "122159/132525",
+                "256771/265050"
+              ],
+              "original": [
+                "122159/132525",
+                "256771/265050"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "101489/106377",
+                "34532/35455"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "101402/104187",
+                "17257/17370"
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "262405/265103",
+                "264855/265103"
+              ],
+              "original": [
+                "260722/265103",
+                "264855/265103"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "261961/264606",
+                "88137/88202"
+              ],
+              "original": [
+                "130148/132303",
+                "88137/88202"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "39137/40176",
+                "53514/53579"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "156559/158685",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-93548803/10553601870",
+                "21213359/3517867290"
+              ],
+              "marginal_intersection": [
+                "52481/53010",
+                "17657/17670"
+              ],
+              "original": [
+                "130361/132525",
+                "17657/17670"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "34721/35459",
+                "35394/35459"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "34692/34729",
+                "1"
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "marginal_intersection": [
+                "242224/265103",
+                "258611/265103"
+              ],
+              "original": [
+                "242224/265103",
+                "258611/265103"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "241987/264606",
+                "43032/44101"
+              ],
+              "original": [
+                "241987/264606",
+                "43032/44101"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "23395/26784",
+                "154402/160737"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "9358/10579",
+                "51478/52891"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-1691587906/26384004675",
+                "4492458107/52768009350"
+              ],
+              "marginal_intersection": [
+                "121112/132525",
+                "258611/265050"
+              ],
+              "original": [
+                "121112/132525",
+                "258611/265050"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "101854/106377",
+                "104177/106365"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "101767/104187",
+                "17353/17370"
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "17230/265103",
+                "170402/265103"
+              ],
+              "original": [
+                "17230/265103",
+                "170402/265103"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "8615/132303",
+                "170017/264606"
+              ],
+              "original": [
+                "8615/132303",
+                "170017/264606"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "3526/160737",
+                "86245/160737"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "3526/158685",
+                "86263/158673"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-1239745679/5276800935",
+                "16284413587/26384004675"
+              ],
+              "marginal_intersection": [
+                "1723/26505",
+                "85201/132525"
+              ],
+              "original": [
+                "1723/26505",
+                "85201/132525"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "4568/35459",
+                "84139/106365"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "1142/8685",
+                "84139/104220"
+              ]
+            }
+          }
+        },
+        "phase_incidence": {
+          "cross": [
+            "264606/265103",
+            "264606/265103"
+          ],
+          "ph": [
+            "265050/265103",
+            "265050/265103"
+          ],
+          "pos": [
+            "53/265103",
+            "53/265103"
+          ]
+        },
+        "retained_rows_by_chain": [
+          22986,
+          22874,
+          22741,
+          22680
+        ],
+        "total_weight": 265103
+      }
+    },
+    "union3": {
+      "T0": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "371739/371872",
+                "92953/92968"
+              ],
+              "original": [
+                "92857/92968",
+                "185909/185936"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "371591/371670",
+                "61944/61945"
+              ],
+              "original": [
+                "952/953",
+                "1"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "215126/215513",
+                "1"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "214251/214258",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-79/371818",
+                "15625342/57046734377"
+              ],
+              "marginal_intersection": [
+                "371739/371818",
+                "185906/185909"
+              ],
+              "original": [
+                "185714/185909",
+                "1"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "157177/157560",
+                "1"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "52089/52090",
+                "1"
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "367837/371872",
+                "11566/11621"
+              ],
+              "original": [
+                "366749/371872",
+                "11566/11621"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "183856/185835",
+                "184982/185835"
+              ],
+              "original": [
+                "122217/123890",
+                "184982/185835"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "210713/215513",
+                "213827/215513"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "210713/214258",
+                "106908/107129"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-991426451/114093468754",
+                "400834067/57046734377"
+              ],
+              "marginal_intersection": [
+                "367837/371818",
+                "185056/185909"
+              ],
+              "original": [
+                "2677/2714",
+                "185056/185909"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "13003/13130",
+                "19537/19695"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "78002/78135",
+                "26042/26045"
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "marginal_intersection": [
+                "352663/371872",
+                "365587/371872"
+              ],
+              "original": [
+                "352663/371872",
+                "365587/371872"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "176291/185835",
+                "36548/37167"
+              ],
+              "original": [
+                "176291/185835",
+                "36548/37167"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "198831/215513",
+                "209792/215513"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "198831/214258",
+                "104895/107129"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-1586989495/114093468754",
+                "13597643191/114093468754"
+              ],
+              "marginal_intersection": [
+                "352663/371818",
+                "365587/371818"
+              ],
+              "original": [
+                "352663/371818",
+                "365587/371818"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "19229/19695",
+                "155797/157560"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "15380/15627",
+                "51921/52090"
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "370309/371872",
+                "92915/92968"
+              ],
+              "original": [
+                "368573/371872",
+                "185833/185936"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "123387/123890",
+                "185756/185835"
+              ],
+              "original": [
+                "368449/371670",
+                "185759/185835"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "212304/215513",
+                "215361/215513"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "106152/107129",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-450027547/114093468754",
+                "48820850/57046734377"
+              ],
+              "marginal_intersection": [
+                "370309/371818",
+                "185830/185909"
+              ],
+              "original": [
+                "6247/6302",
+                "185833/185909"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "156269/157560",
+                "19676/19695"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "52079/52090",
+                "1"
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "marginal_intersection": [
+                "350477/371872",
+                "183283/185936"
+              ],
+              "original": [
+                "350477/371872",
+                "183283/185936"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "350401/371670",
+                "61073/61945"
+              ],
+              "original": [
+                "350401/371670",
+                "61073/61945"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "196333/215513",
+                "210330/215513"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "196333/214258",
+                "210315/214258"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-5234916879/114093468754",
+                "4097553897/57046734377"
+              ],
+              "marginal_intersection": [
+                "350477/371818",
+                "183283/185909"
+              ],
+              "original": [
+                "350477/371818",
+                "183283/185909"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "19268/19695",
+                "156251/157560"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "77056/78135",
+                "52067/52090"
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "31773/371872",
+                "34377/46484"
+              ],
+              "original": [
+                "31773/371872",
+                "34377/46484"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "10591/123890",
+                "137444/185835"
+              ],
+              "original": [
+                "10591/123890",
+                "137444/185835"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "7288/215513",
+                "137918/215513"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "3644/107129",
+                "12537/19478"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-30771085271/114093468754",
+                "39998227489/57046734377"
+              ],
+              "marginal_intersection": [
+                "31773/371818",
+                "137508/185909"
+              ],
+              "original": [
+                "31773/371818",
+                "137508/185909"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "4897/31512",
+                "45703/52520"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "4897/31254",
+                "68542/78135"
+              ]
+            }
+          }
+        },
+        "phase_incidence": {
+          "cross": [
+            "185835/185936",
+            "185835/185936"
+          ],
+          "ph": [
+            "185909/185936",
+            "185909/185936"
+          ],
+          "pos": [
+            "27/185936",
+            "27/185936"
+          ]
+        },
+        "retained_rows_by_chain": [
+          32414,
+          32111,
+          32156,
+          32800
+        ],
+        "total_weight": 371872
+      },
+      "T30": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "87361/87388",
+                "21846/21847"
+              ],
+              "original": [
+                "130957/131082",
+                "21846/21847"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "87342/87365",
+                "1"
+              ],
+              "original": [
+                "261857/262095",
+                "1"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "151045/151282",
+                "1"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "150489/150491",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-23/87384",
+                "21/71378"
+              ],
+              "marginal_intersection": [
+                "87361/87384",
+                "1"
+              ],
+              "original": [
+                "130957/131076",
+                "1"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "111425/111661",
+                "1"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "110835/110836",
+                "1"
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "64898/65541",
+                "261101/262164"
+              ],
+              "original": [
+                "64720/65541",
+                "261101/262164"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "51907/52419",
+                "261044/262095"
+              ],
+              "original": [
+                "51767/52419",
+                "261044/262095"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "74094/75641",
+                "75117/75641"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "148188/150491",
+                "150234/150491"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-17805457/2338985682",
+                "73250081/9355942728"
+              ],
+              "marginal_intersection": [
+                "32449/32769",
+                "261101/262152"
+              ],
+              "original": [
+                "32360/32769",
+                "261101/262152"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "110692/111661",
+                "110867/111661"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "2515/2519",
+                "110835/110836"
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "marginal_intersection": [
+                "41473/43694",
+                "86015/87388"
+              ],
+              "original": [
+                "41473/43694",
+                "86015/87388"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "49759/52419",
+                "17200/17473"
+              ],
+              "original": [
+                "49759/52419",
+                "17200/17473"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "69895/75641",
+                "147515/151282"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "139790/150491",
+                "147515/150491"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-19590721/1559323788",
+                "127193593/1039549192"
+              ],
+              "marginal_intersection": [
+                "41473/43692",
+                "86015/87384"
+              ],
+              "original": [
+                "41473/43692",
+                "86015/87384"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "109048/111661",
+                "110530/111661"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "27254/27709",
+                "55249/55418"
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "marginal_intersection": [
+                "87067/87388",
+                "262039/262164"
+              ],
+              "original": [
+                "43335/43694",
+                "262039/262164"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "87048/87365",
+                "261982/262095"
+              ],
+              "original": [
+                "86651/87365",
+                "261982/262095"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "74577/75641",
+                "151169/151282"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "149154/150491",
+                "1"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-11138645/3118647576",
+                "9730123/9355942728"
+              ],
+              "marginal_intersection": [
+                "87067/87384",
+                "262039/262152"
+              ],
+              "original": [
+                "14445/14564",
+                "262039/262152"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "110856/111661",
+                "111548/111661"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "27706/27709",
+                "1"
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "marginal_intersection": [
+                "8834/9363",
+                "43091/43694"
+              ],
+              "original": [
+                "8834/9363",
+                "43091/43694"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "82438/87365",
+                "86167/87365"
+              ],
+              "original": [
+                "82438/87365",
+                "86167/87365"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "69039/75641",
+                "147719/151282"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "138078/150491",
+                "13429/13681"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-1166933/26280738",
+                "37884619/519774596"
+              ],
+              "marginal_intersection": [
+                "30919/32769",
+                "43091/43692"
+              ],
+              "original": [
+                "30919/32769",
+                "43091/43692"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "9934/10151",
+                "110827/111661"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "54621/55418",
+                "110793/110836"
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "marginal_intersection": [
+                "7663/87388",
+                "48574/65541"
+              ],
+              "original": [
+                "7663/87388",
+                "48574/65541"
+              ]
+            },
+            "cross": {
+              "marginal_intersection": [
+                "7663/87365",
+                "194251/262095"
+              ],
+              "original": [
+                "7663/87365",
+                "194251/262095"
+              ]
+            },
+            "end-attached": {
+              "marginal_intersection": null,
+              "original": [
+                "2691/75641",
+                "97155/151282"
+              ]
+            },
+            "long": {
+              "marginal_intersection": null,
+              "original": [
+                "5382/150491",
+                "97155/150491"
+              ]
+            },
+            "ph": {
+              "difference_from_matched_cpl": [
+                "-827247749/3118647576",
+                "1644480421/2338985682"
+              ],
+              "marginal_intersection": [
+                "7663/87384",
+                "24287/32769"
+              ],
+              "original": [
+                "7663/87384",
+                "24287/32769"
+              ]
+            },
+            "pos": {
+              "marginal_intersection": [
+                "0",
+                "0"
+              ],
+              "original": [
+                "0",
+                "0"
+              ]
+            },
+            "short": {
+              "marginal_intersection": null,
+              "original": [
+                "17607/111661",
+                "8831/10151"
+              ]
+            },
+            "strictly-interior": {
+              "marginal_intersection": null,
+              "original": [
+                "17607/110836",
+                "24282/27709"
+              ]
+            }
+          }
+        },
+        "phase_incidence": {
+          "cross": [
+            "87365/87388",
+            "87365/87388"
+          ],
+          "ph": [
+            "21846/21847",
+            "21846/21847"
+          ],
+          "pos": [
+            "1/21847",
+            "1/21847"
+          ]
+        },
+        "retained_rows_by_chain": [
+          22690,
+          22478,
+          22510,
+          22960
+        ],
+        "total_weight": 262164
+      }
+    }
+  },
+  "arm_b": {
+    "bao_desy5_n2": {
+      "grid": {
+        "C1_0.04": {
+          "all": [
+            "4080618935212481/5000000000000000",
+            "4338220925788839/5000000000000000"
+          ],
+          "cross": [
+            "940619440643547/1000000000000000",
+            "1"
+          ],
+          "end-attached": [
+            "9406203614377899/10000000000000000",
+            "1"
+          ],
+          "long": [
+            "9999942980792603/10000000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "-57019207397/10000000000000000",
+            "4356108186976931/10000000000000000"
+          ],
+          "ph": [
+            "9406203614377899/10000000000000000",
+            "1"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "5643891813023069/10000000000000000",
+            "1"
+          ],
+          "strictly-interior": null
+        },
+        "C1_0.08": {
+          "all": [
+            "1752443012731473/2500000000000000",
+            "7323609511631317/10000000000000000"
+          ],
+          "cross": [
+            "1009885865665939/1250000000000000",
+            "8440759836588777/10000000000000000"
+          ],
+          "end-attached": [
+            "2019771517759689/2500000000000000",
+            "2110199560174437/2500000000000000"
+          ],
+          "long": [
+            "9354065843661809/10000000000000000",
+            "1952885972692533/2000000000000000"
+          ],
+          "long_minus_short": [
+            "930064286670329/1000000000000000",
+            "1952885972692533/2000000000000000"
+          ],
+          "ph": [
+            "2019771517759689/2500000000000000",
+            "2110199560174437/2500000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "0",
+            "53422976958519/10000000000000000"
+          ],
+          "strictly-interior": null
+        },
+        "C1_0.10": {
+          "all": [
+            "45587527691621/78125000000000",
+            "6235188811200893/10000000000000000"
+          ],
+          "cross": [
+            "84068390794057/125000000000000",
+            "3593136903514529/5000000000000000"
+          ],
+          "end-attached": [
+            "3362670806965903/5000000000000000",
+            "7186343109148043/10000000000000000"
+          ],
+          "long": [
+            "121666933697467/156250000000000",
+            "1663929794506817/2000000000000000"
+          ],
+          "long_minus_short": [
+            "7781690353353541/10000000000000000",
+            "1663929794506817/2000000000000000"
+          ],
+          "ph": [
+            "3362670806965903/5000000000000000",
+            "7186343109148043/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "0",
+            "4993403284347/10000000000000000"
+          ],
+          "strictly-interior": null
+        },
+        "U_0.04": {
+          "all": [
+            "7529762749410909/10000000000000000",
+            "4338220925788839/5000000000000000"
+          ],
+          "cross": [
+            "8678372235999679/10000000000000000",
+            "1"
+          ],
+          "end-attached": [
+            "8678399369485473/10000000000000000",
+            "1"
+          ],
+          "long": [
+            "4996535845591999/5000000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "-3464154408001/5000000000000000",
+            "241305101026983/250000000000000"
+          ],
+          "ph": [
+            "8678399369485473/10000000000000000",
+            "1"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "8694898973017/250000000000000",
+            "1"
+          ],
+          "strictly-interior": null
+        },
+        "U_0.06": {
+          "all": [
+            "6286422449666923/10000000000000000",
+            "7242183705339807/10000000000000000"
+          ],
+          "cross": [
+            "1449074517311347/2000000000000000",
+            "1669382104451689/2000000000000000"
+          ],
+          "end-attached": [
+            "3622696121984517/5000000000000000",
+            "8346951237877457/10000000000000000"
+          ],
+          "long": [
+            "8388804812489021/10000000000000000",
+            "9658524590416641/10000000000000000"
+          ],
+          "long_minus_short": [
+            "4176409968754541/5000000000000000",
+            "9658524590416641/10000000000000000"
+          ],
+          "ph": [
+            "3622696121984517/5000000000000000",
+            "8346951237877457/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "0",
+            "35984874979939/10000000000000000"
+          ],
+          "strictly-interior": null
+        },
+        "U_0.08": {
+          "all": [
+            "2201908194621661/10000000000000000",
+            "1664793048820833/5000000000000000"
+          ],
+          "cross": [
+            "1268931704180723/5000000000000000",
+            "153493999416543/400000000000000"
+          ],
+          "end-attached": [
+            "31722511259343/125000000000000",
+            "479687721447161/1250000000000000"
+          ],
+          "long": [
+            "1469148645958393/5000000000000000",
+            "4441131489330491/10000000000000000"
+          ],
+          "long_minus_short": [
+            "1462889451991583/5000000000000000",
+            "4441131489330491/10000000000000000"
+          ],
+          "ph": [
+            "31722511259343/125000000000000",
+            "479687721447161/1250000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "0",
+            "625919396681/500000000000000"
+          ],
+          "strictly-interior": null
+        }
+      },
+      "joint_counts_excluded_compatible_unresolved": {
+        "C1_0.04": {
+          "all": [
+            18371,
+            3781,
+            6394
+          ],
+          "cross": [
+            13402,
+            0,
+            4088
+          ],
+          "end-attached": [
+            18371,
+            0,
+            6394
+          ],
+          "long": [
+            17859,
+            0,
+            4319
+          ],
+          "ph": [
+            18371,
+            0,
+            6394
+          ],
+          "pos": [
+            0,
+            3781,
+            0
+          ],
+          "short": [
+            512,
+            0,
+            2075
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "C1_0.08": {
+          "all": [
+            14300,
+            4679,
+            9567
+          ],
+          "cross": [
+            11577,
+            898,
+            5015
+          ],
+          "end-attached": [
+            14300,
+            898,
+            9567
+          ],
+          "long": [
+            14300,
+            126,
+            7752
+          ],
+          "ph": [
+            14300,
+            898,
+            9567
+          ],
+          "pos": [
+            0,
+            3781,
+            0
+          ],
+          "short": [
+            0,
+            772,
+            1815
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "C1_0.10": {
+          "all": [
+            11093,
+            5883,
+            11570
+          ],
+          "cross": [
+            9640,
+            2102,
+            5748
+          ],
+          "end-attached": [
+            11093,
+            2102,
+            11570
+          ],
+          "long": [
+            11093,
+            1193,
+            9892
+          ],
+          "ph": [
+            11093,
+            2102,
+            11570
+          ],
+          "pos": [
+            0,
+            3781,
+            0
+          ],
+          "short": [
+            0,
+            909,
+            1678
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "U_0.04": {
+          "all": [
+            17113,
+            3781,
+            7652
+          ],
+          "cross": [
+            12556,
+            0,
+            4934
+          ],
+          "end-attached": [
+            17113,
+            0,
+            7652
+          ],
+          "long": [
+            17066,
+            0,
+            5112
+          ],
+          "ph": [
+            17113,
+            0,
+            7652
+          ],
+          "pos": [
+            0,
+            3781,
+            0
+          ],
+          "short": [
+            47,
+            0,
+            2540
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "U_0.06": {
+          "all": [
+            13450,
+            4765,
+            10331
+          ],
+          "cross": [
+            10633,
+            984,
+            5873
+          ],
+          "end-attached": [
+            13450,
+            984,
+            10331
+          ],
+          "long": [
+            13450,
+            184,
+            8544
+          ],
+          "ph": [
+            13450,
+            984,
+            10331
+          ],
+          "pos": [
+            0,
+            3781,
+            0
+          ],
+          "short": [
+            0,
+            800,
+            1787
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "U_0.08": {
+          "all": [
+            3056,
+            11921,
+            13569
+          ],
+          "cross": [
+            2352,
+            8140,
+            6998
+          ],
+          "end-attached": [
+            3056,
+            8140,
+            13569
+          ],
+          "long": [
+            3056,
+            7232,
+            11890
+          ],
+          "ph": [
+            3056,
+            8140,
+            13569
+          ],
+          "pos": [
+            0,
+            3781,
+            0
+          ],
+          "short": [
+            0,
+            908,
+            1679
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "phase_incidence": [
+        "8676441851577677/10000000000000000",
+        "4338220925788839/5000000000000000"
+      ],
+      "rows": 28546
+    },
+    "bao_desy5_n3": {
+      "grid": {
+        "C1_0.04": {
+          "all": [
+            "3917174600512519/5000000000000000",
+            "134243878756477/156250000000000"
+          ],
+          "cross": [
+            "9088521846176357/10000000000000000",
+            "4983387152944983/5000000000000000"
+          ],
+          "end-attached": [
+            "9201345017752623/10000000000000000",
+            "1"
+          ],
+          "long": [
+            "982853990845033/1000000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "11918628223949/5000000000000000",
+            "904513301369411/2000000000000000"
+          ],
+          "ph": [
+            "2272077430267617/2500000000000000",
+            "9966775119083557/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "1095486698630589/2000000000000000",
+            "76599239468769/78125000000000"
+          ],
+          "strictly-interior": [
+            "7008198568132367/10000000000000000",
+            "18649366045607/20000000000000"
+          ]
+        },
+        "C1_0.08": {
+          "all": [
+            "3346980356798599/5000000000000000",
+            "1442103244683179/2000000000000000"
+          ],
+          "cross": [
+            "970697687707577/1250000000000000",
+            "4182293220804743/5000000000000000"
+          ],
+          "end-attached": [
+            "794837719611357/1000000000000000",
+            "8533860852678733/10000000000000000"
+          ],
+          "long": [
+            "9188291943136377/10000000000000000",
+            "9796468111439429/10000000000000000"
+          ],
+          "long_minus_short": [
+            "7808253567007127/10000000000000000",
+            "897204947668271/1000000000000000"
+          ],
+          "ph": [
+            "970673930035717/1250000000000000",
+            "8364626468096793/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "824418634756719/10000000000000000",
+            "5520153504517/40000000000000"
+          ],
+          "strictly-interior": [
+            "409835631180037/1000000000000000",
+            "254322420859111/500000000000000"
+          ]
+        },
+        "C1_0.10": {
+          "all": [
+            "2654263711859843/5000000000000000",
+            "6160276561771863/10000000000000000"
+          ],
+          "cross": [
+            "1539589345025557/2500000000000000",
+            "1429245483341703/2000000000000000"
+          ],
+          "end-attached": [
+            "1586232344904083/2500000000000000",
+            "3672121188505053/5000000000000000"
+          ],
+          "long": [
+            "3694611512070911/5000000000000000",
+            "425143988545487/500000000000000"
+          ],
+          "long_minus_short": [
+            "6860461591549901/10000000000000000",
+            "260925827009181/312500000000000"
+          ],
+          "ph": [
+            "6158206655282661/10000000000000000",
+            "1786571542965833/2500000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "38313326653987/2500000000000000",
+            "528761432591921/10000000000000000"
+          ],
+          "strictly-interior": [
+            "1928530281682349/10000000000000000",
+            "2884307040190199/10000000000000000"
+          ]
+        },
+        "U_0.04": {
+          "all": [
+            "3607765616318093/5000000000000000",
+            "134243878756477/156250000000000"
+          ],
+          "cross": [
+            "8370638741877977/10000000000000000",
+            "4983387152944983/5000000000000000"
+          ],
+          "end-attached": [
+            "4242943614612471/5000000000000000",
+            "1"
+          ],
+          "long": [
+            "304353957905257/312500000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "-2042999969819/312500000000000",
+            "8307026262488987/10000000000000000"
+          ],
+          "ph": [
+            "837044417622781/1000000000000000",
+            "9966775119083557/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "1692973737511013/10000000000000000",
+            "76599239468769/78125000000000"
+          ],
+          "strictly-interior": [
+            "6176956151524737/10000000000000000",
+            "18649366045607/20000000000000"
+          ]
+        },
+        "U_0.06": {
+          "all": [
+            "5697065287838097/10000000000000000",
+            "1798056686624083/2500000000000000"
+          ],
+          "cross": [
+            "330454768901789/500000000000000",
+            "8343369044358691/10000000000000000"
+          ],
+          "end-attached": [
+            "1349705932059857/2000000000000000",
+            "4226206140825497/5000000000000000"
+          ],
+          "long": [
+            "7871412423946647/10000000000000000",
+            "9772817628010067/10000000000000000"
+          ],
+          "long_minus_short": [
+            "3250359844283579/5000000000000000",
+            "4661156262435697/5000000000000000"
+          ],
+          "ph": [
+            "1321786724295049/2000000000000000",
+            "2085852397534607/2500000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "450505103138673/10000000000000000",
+            "1370692735379489/10000000000000000"
+          ],
+          "strictly-interior": [
+            "108405229076931/312500000000000",
+            "3083725397063243/5000000000000000"
+          ]
+        },
+        "U_0.08": {
+          "all": [
+            "721818174096723/5000000000000000",
+            "3396428762563119/10000000000000000"
+          ],
+          "cross": [
+            "418686193432689/2500000000000000",
+            "78798209676779/200000000000000"
+          ],
+          "end-attached": [
+            "343643158475849/2000000000000000",
+            "8103689281071/20000000000000"
+          ],
+          "long": [
+            "2015501774194369/10000000000000000",
+            "4701297480742769/10000000000000000"
+          ],
+          "long_minus_short": [
+            "71551982357897/400000000000000",
+            "2344510827215501/5000000000000000"
+          ],
+          "ph": [
+            "418675946154549/2500000000000000",
+            "3940058803568141/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "12275826311767/10000000000000000",
+            "7084444226467/312500000000000"
+          ],
+          "strictly-interior": [
+            "343610494630473/10000000000000000",
+            "707773074125093/5000000000000000"
+          ]
+        }
+      },
+      "joint_counts_excluded_compatible_unresolved": {
+        "C1_0.04": {
+          "all": [
+            7649,
+            3955,
+            17671
+          ],
+          "cross": [
+            7642,
+            16,
+            12081
+          ],
+          "end-attached": [
+            7102,
+            0,
+            15789
+          ],
+          "long": [
+            7120,
+            0,
+            13686
+          ],
+          "ph": [
+            7649,
+            16,
+            17671
+          ],
+          "pos": [
+            0,
+            3939,
+            0
+          ],
+          "short": [
+            529,
+            16,
+            3985
+          ],
+          "strictly-interior": [
+            219,
+            16,
+            562
+          ]
+        },
+        "C1_0.08": {
+          "all": [
+            5903,
+            4853,
+            18519
+          ],
+          "cross": [
+            5901,
+            914,
+            12924
+          ],
+          "end-attached": [
+            5511,
+            707,
+            16673
+          ],
+          "long": [
+            5830,
+            113,
+            14863
+          ],
+          "ph": [
+            5903,
+            914,
+            18519
+          ],
+          "pos": [
+            0,
+            3939,
+            0
+          ],
+          "short": [
+            73,
+            801,
+            3656
+          ],
+          "strictly-interior": [
+            116,
+            170,
+            511
+          ]
+        },
+        "C1_0.10": {
+          "all": [
+            4064,
+            5927,
+            19284
+          ],
+          "cross": [
+            4064,
+            1987,
+            13688
+          ],
+          "end-attached": [
+            3793,
+            1614,
+            17484
+          ],
+          "long": [
+            4052,
+            852,
+            15902
+          ],
+          "ph": [
+            4064,
+            1988,
+            19284
+          ],
+          "pos": [
+            0,
+            3939,
+            0
+          ],
+          "short": [
+            12,
+            1136,
+            3382
+          ],
+          "strictly-interior": [
+            51,
+            306,
+            440
+          ]
+        },
+        "U_0.04": {
+          "all": [
+            6692,
+            3955,
+            18628
+          ],
+          "cross": [
+            6687,
+            16,
+            13036
+          ],
+          "end-attached": [
+            6211,
+            0,
+            16680
+          ],
+          "long": [
+            6531,
+            0,
+            14275
+          ],
+          "ph": [
+            6692,
+            16,
+            18628
+          ],
+          "pos": [
+            0,
+            3939,
+            0
+          ],
+          "short": [
+            161,
+            16,
+            4353
+          ],
+          "strictly-interior": [
+            185,
+            16,
+            596
+          ]
+        },
+        "U_0.06": {
+          "all": [
+            4549,
+            4889,
+            19837
+          ],
+          "cross": [
+            4547,
+            950,
+            14242
+          ],
+          "end-attached": [
+            4227,
+            788,
+            17876
+          ],
+          "long": [
+            4510,
+            116,
+            16180
+          ],
+          "ph": [
+            4549,
+            950,
+            19837
+          ],
+          "pos": [
+            0,
+            3939,
+            0
+          ],
+          "short": [
+            39,
+            834,
+            3657
+          ],
+          "strictly-interior": [
+            93,
+            122,
+            582
+          ]
+        },
+        "U_0.08": {
+          "all": [
+            858,
+            8527,
+            19890
+          ],
+          "cross": [
+            858,
+            4588,
+            14293
+          ],
+          "end-attached": [
+            781,
+            4110,
+            18000
+          ],
+          "long": [
+            857,
+            3371,
+            16578
+          ],
+          "ph": [
+            858,
+            4588,
+            19890
+          ],
+          "pos": [
+            0,
+            3939,
+            0
+          ],
+          "short": [
+            1,
+            1217,
+            3312
+          ],
+          "strictly-interior": [
+            11,
+            310,
+            476
+          ]
+        }
+      },
+      "phase_incidence": [
+        "8620248914780897/10000000000000000",
+        "4310124457390449/5000000000000000"
+      ],
+      "rows": 29275
+    },
+    "bao_n2": {
+      "grid": {
+        "C1_0.04": {
+          "all": [
+            "9103545541932431/10000000000000000",
+            "9471702623643087/10000000000000000"
+          ],
+          "cross": [
+            "4804854003724043/5000000000000000",
+            "1"
+          ],
+          "end-attached": [
+            "9611308445440771/10000000000000000",
+            "1"
+          ],
+          "long": [
+            "9999999999999999/10000000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "-1/10000000000000000",
+            "5264810852240573/10000000000000000"
+          ],
+          "ph": [
+            "9611308445440771/10000000000000000",
+            "1"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "4735189147759427/10000000000000000",
+            "1"
+          ],
+          "strictly-interior": null
+        },
+        "C1_0.08": {
+          "all": [
+            "4334810680892121/5000000000000000",
+            "8786540580122127/10000000000000000"
+          ],
+          "cross": [
+            "2287439353758761/2500000000000000",
+            "9273643581853183/10000000000000000"
+          ],
+          "end-attached": [
+            "1144147692641777/1250000000000000",
+            "9276622091353807/10000000000000000"
+          ],
+          "long": [
+            "9871714420808857/10000000000000000",
+            "4971786238587989/5000000000000000"
+          ],
+          "long_minus_short": [
+            "4480978514565153/5000000000000000",
+            "1225544483003093/1250000000000000"
+          ],
+          "ph": [
+            "1144147692641777/1250000000000000",
+            "9276622091353807/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "69608306575617/5000000000000000",
+            "909757391678551/10000000000000000"
+          ],
+          "strictly-interior": null
+        },
+        "C1_0.10": {
+          "all": [
+            "1018256538026941/1250000000000000",
+            "8335869761088387/10000000000000000"
+          ],
+          "cross": [
+            "4306660320745177/5000000000000000",
+            "8813464340375469/10000000000000000"
+          ],
+          "end-attached": [
+            "1075051211474047/1250000000000000",
+            "2200203620276397/2500000000000000"
+          ],
+          "long": [
+            "9285957518044437/10000000000000000",
+            "9502177137707923/10000000000000000"
+          ],
+          "long_minus_short": [
+            "9283708234502401/10000000000000000",
+            "9501936258077887/10000000000000000"
+          ],
+          "ph": [
+            "1075051211474047/1250000000000000",
+            "2200203620276397/2500000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "60219907509/2500000000000000",
+            "562320885509/2500000000000000"
+          ],
+          "strictly-interior": null
+        },
+        "U_0.04": {
+          "all": [
+            "1772492359607841/2000000000000000",
+            "9471702623643087/10000000000000000"
+          ],
+          "cross": [
+            "935412945293881/1000000000000000",
+            "1"
+          ],
+          "end-attached": [
+            "4678388960352753/5000000000000000",
+            "1"
+          ],
+          "long": [
+            "9987321112275237/10000000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "-12678887724763/10000000000000000",
+            "4276680024772633/5000000000000000"
+          ],
+          "ph": [
+            "4678388960352753/5000000000000000",
+            "1"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "723319975227367/5000000000000000",
+            "1"
+          ],
+          "strictly-interior": null
+        },
+        "U_0.06": {
+          "all": [
+            "1642468745385811/2000000000000000",
+            "8708604636867241/10000000000000000"
+          ],
+          "cross": [
+            "4333610796963993/5000000000000000",
+            "4595510926494723/5000000000000000"
+          ],
+          "end-attached": [
+            "8670398610730827/10000000000000000",
+            "143661549414981/156250000000000"
+          ],
+          "long": [
+            "2339998881853979/2500000000000000",
+            "2475130094817277/2500000000000000"
+          ],
+          "long_minus_short": [
+            "1128083774684169/1250000000000000",
+            "9881086250858509/10000000000000000"
+          ],
+          "ph": [
+            "8670398610730827/10000000000000000",
+            "143661549414981/156250000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "19434128410599/10000000000000000",
+            "83831332485641/2500000000000000"
+          ],
+          "strictly-interior": null
+        },
+        "U_0.08": {
+          "all": [
+            "121646613167299/312500000000000",
+            "2846552779061363/5000000000000000"
+          ],
+          "cross": [
+            "2059570045721813/5000000000000000",
+            "6019999769503983/10000000000000000"
+          ],
+          "end-attached": [
+            "1027452976521007/2500000000000000",
+            "1202129286430869/2000000000000000"
+          ],
+          "long": [
+            "4437417549024789/10000000000000000",
+            "6487939286239861/10000000000000000"
+          ],
+          "long_minus_short": [
+            "2207195005994443/5000000000000000",
+            "1297585294213599/2000000000000000"
+          ],
+          "ph": [
+            "1027452976521007/2500000000000000",
+            "1202129286430869/2000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "6407585933/5000000000000000",
+            "23027537035903/10000000000000000"
+          ],
+          "strictly-interior": null
+        }
+      },
+      "joint_counts_excluded_compatible_unresolved": {
+        "C1_0.04": {
+          "all": [
+            21722,
+            2784,
+            2648
+          ],
+          "cross": [
+            14671,
+            0,
+            1881
+          ],
+          "end-attached": [
+            21722,
+            0,
+            2648
+          ],
+          "long": [
+            20880,
+            0,
+            1272
+          ],
+          "ph": [
+            21722,
+            0,
+            2648
+          ],
+          "pos": [
+            0,
+            2784,
+            0
+          ],
+          "short": [
+            842,
+            0,
+            1376
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "C1_0.08": {
+          "all": [
+            20002,
+            3529,
+            3623
+          ],
+          "cross": [
+            13569,
+            745,
+            2238
+          ],
+          "end-attached": [
+            20002,
+            745,
+            3623
+          ],
+          "long": [
+            19832,
+            26,
+            2294
+          ],
+          "ph": [
+            20002,
+            745,
+            3623
+          ],
+          "pos": [
+            0,
+            2784,
+            0
+          ],
+          "short": [
+            170,
+            719,
+            1329
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "C1_0.10": {
+          "all": [
+            18742,
+            4107,
+            4305
+          ],
+          "cross": [
+            12769,
+            1303,
+            2480
+          ],
+          "end-attached": [
+            18742,
+            1323,
+            4305
+          ],
+          "long": [
+            18702,
+            306,
+            3144
+          ],
+          "ph": [
+            18742,
+            1323,
+            4305
+          ],
+          "pos": [
+            0,
+            2784,
+            0
+          ],
+          "short": [
+            40,
+            1017,
+            1161
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "U_0.04": {
+          "all": [
+            20637,
+            2784,
+            3733
+          ],
+          "cross": [
+            13811,
+            0,
+            2741
+          ],
+          "end-attached": [
+            20637,
+            0,
+            3733
+          ],
+          "long": [
+            20445,
+            0,
+            1707
+          ],
+          "ph": [
+            20637,
+            0,
+            3733
+          ],
+          "pos": [
+            0,
+            2784,
+            0
+          ],
+          "short": [
+            192,
+            0,
+            2026
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "U_0.06": {
+          "all": [
+            19666,
+            3742,
+            3746
+          ],
+          "cross": [
+            13070,
+            958,
+            2524
+          ],
+          "end-attached": [
+            19666,
+            958,
+            3746
+          ],
+          "long": [
+            19543,
+            56,
+            2553
+          ],
+          "ph": [
+            19666,
+            958,
+            3746
+          ],
+          "pos": [
+            0,
+            2784,
+            0
+          ],
+          "short": [
+            123,
+            902,
+            1193
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "U_0.08": {
+          "all": [
+            14066,
+            5623,
+            7465
+          ],
+          "cross": [
+            8771,
+            2814,
+            4967
+          ],
+          "end-attached": [
+            14066,
+            2839,
+            7465
+          ],
+          "long": [
+            14058,
+            1883,
+            6211
+          ],
+          "ph": [
+            14066,
+            2839,
+            7465
+          ],
+          "pos": [
+            0,
+            2784,
+            0
+          ],
+          "short": [
+            8,
+            956,
+            1254
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "phase_incidence": [
+        "4735851311821543/5000000000000000",
+        "9471702623643087/10000000000000000"
+      ],
+      "rows": 27154
+    },
+    "bao_n3": {
+      "grid": {
+        "C1_0.04": {
+          "all": [
+            "4443470238907383/5000000000000000",
+            "1885272562508661/2000000000000000"
+          ],
+          "cross": [
+            "9414308205800867/10000000000000000",
+            "2495630265400109/2500000000000000"
+          ],
+          "end-attached": [
+            "9422414810516731/10000000000000000",
+            "1"
+          ],
+          "long": [
+            "2460772964613119/2500000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "11846023510521/2500000000000000",
+            "1305383913803339/2500000000000000"
+          ],
+          "ph": [
+            "4705666026677103/5000000000000000",
+            "9982584074429313/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "1194616086196661/2500000000000000",
+            "1224463470551299/1250000000000000"
+          ],
+          "strictly-interior": [
+            "3721887890943883/5000000000000000",
+            "4685621388498177/5000000000000000"
+          ]
+        },
+        "C1_0.08": {
+          "all": [
+            "8406575052921063/10000000000000000",
+            "1752912145076263/2000000000000000"
+          ],
+          "cross": [
+            "69562681049759/78125000000000",
+            "9279132260539793/10000000000000000"
+          ],
+          "end-attached": [
+            "8982308699097513/10000000000000000",
+            "9335071728794501/10000000000000000"
+          ],
+          "long": [
+            "9618333962987899/10000000000000000",
+            "4970705791158717/5000000000000000"
+          ],
+          "long_minus_short": [
+            "7415105005992893/10000000000000000",
+            "4359261610003317/5000000000000000"
+          ],
+          "ph": [
+            "8902621712386909/10000000000000000",
+            "928173104053841/1000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "3057220905777/25000000000000",
+            "1101614478497503/5000000000000000"
+          ],
+          "strictly-interior": [
+            "5477827951903833/10000000000000000",
+            "790916790555319/1250000000000000"
+          ]
+        },
+        "C1_0.10": {
+          "all": [
+            "3795379815978867/5000000000000000",
+            "1639522908679217/2000000000000000"
+          ],
+          "cross": [
+            "8047625944601909/10000000000000000",
+            "8684968213658893/10000000000000000"
+          ],
+          "end-attached": [
+            "8249654146512147/10000000000000000",
+            "8843450638989849/10000000000000000"
+          ],
+          "long": [
+            "8737487398015933/10000000000000000",
+            "9390866618908419/10000000000000000"
+          ],
+          "long_minus_short": [
+            "3834806209299449/5000000000000000",
+            "8850674411225039/10000000000000000"
+          ],
+          "ph": [
+            "8038667482008091/10000000000000000",
+            "1736266214585403/2000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "27009610384169/500000000000000",
+            "213574995883407/2000000000000000"
+          ],
+          "strictly-interior": [
+            "3778732015928781/10000000000000000",
+            "74952443047297/156250000000000"
+          ]
+        },
+        "U_0.04": {
+          "all": [
+            "8643230025294817/10000000000000000",
+            "1885272562508661/2000000000000000"
+          ],
+          "cross": [
+            "4577762050484557/5000000000000000",
+            "2495630265400109/2500000000000000"
+          ],
+          "end-attached": [
+            "4589116492891189/5000000000000000",
+            "1"
+          ],
+          "long": [
+            "9776669849696813/10000000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "-19037914713579/10000000000000000",
+            "471017094240539/625000000000000"
+          ],
+          "ph": [
+            "2288310245371773/2500000000000000",
+            "9982584074429313/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "153982905759461/625000000000000",
+            "1224463470551299/1250000000000000"
+          ],
+          "strictly-interior": [
+            "7172603121026027/10000000000000000",
+            "4685621388498177/5000000000000000"
+          ]
+        },
+        "U_0.06": {
+          "all": [
+            "473576774206867/625000000000000",
+            "8629543491999121/10000000000000000"
+          ],
+          "cross": [
+            "1604555576207131/2000000000000000",
+            "2283907683448527/2500000000000000"
+          ],
+          "end-attached": [
+            "1651237207315137/2000000000000000",
+            "72151574188777/78125000000000"
+          ],
+          "long": [
+            "869103981542971/1000000000000000",
+            "15324208224993/15625000000000"
+          ],
+          "long_minus_short": [
+            "3364036838282237/5000000000000000",
+            "1787399869850081/2000000000000000"
+          ],
+          "ph": [
+            "2006084449847971/2500000000000000",
+            "1142343355888491/1250000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "174098782949023/2000000000000000",
+            "490741534716309/2500000000000000"
+          ],
+          "strictly-interior": [
+            "4835093798203987/10000000000000000",
+            "3511097696434103/5000000000000000"
+          ]
+        },
+        "U_0.08": {
+          "all": [
+            "1307163030750363/5000000000000000",
+            "5598957963495721/10000000000000000"
+          ],
+          "cross": [
+            "2772005241937659/10000000000000000",
+            "5931142750728343/10000000000000000"
+          ],
+          "end-attached": [
+            "1545189427799949/5000000000000000",
+            "6366686972568877/10000000000000000"
+          ],
+          "long": [
+            "3017231748095247/10000000000000000",
+            "3217251870716869/5000000000000000"
+          ],
+          "long_minus_short": [
+            "2508449761228709/10000000000000000",
+            "6333893765530031/10000000000000000"
+          ],
+          "ph": [
+            "2768589563747259/10000000000000000",
+            "1482333899916787/2500000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "100609975903707/10000000000000000",
+            "254390993433269/5000000000000000"
+          ],
+          "strictly-interior": [
+            "402194826298247/5000000000000000",
+            "582485322796003/2500000000000000"
+          ]
+        }
+      },
+      "joint_counts_excluded_compatible_unresolved": {
+        "C1_0.04": {
+          "all": [
+            9326,
+            1783,
+            16421
+          ],
+          "cross": [
+            9283,
+            7,
+            10215
+          ],
+          "end-attached": [
+            7932,
+            0,
+            14707
+          ],
+          "long": [
+            9043,
+            0,
+            12992
+          ],
+          "ph": [
+            9326,
+            7,
+            16421
+          ],
+          "pos": [
+            0,
+            1776,
+            0
+          ],
+          "short": [
+            283,
+            7,
+            3429
+          ],
+          "strictly-interior": [
+            203,
+            7,
+            378
+          ]
+        },
+        "C1_0.08": {
+          "all": [
+            8190,
+            2265,
+            17075
+          ],
+          "cross": [
+            8153,
+            489,
+            10863
+          ],
+          "end-attached": [
+            7048,
+            383,
+            15208
+          ],
+          "long": [
+            8121,
+            32,
+            13882
+          ],
+          "ph": [
+            8190,
+            489,
+            17075
+          ],
+          "pos": [
+            0,
+            1776,
+            0
+          ],
+          "short": [
+            69,
+            457,
+            3193
+          ],
+          "strictly-interior": [
+            126,
+            55,
+            407
+          ]
+        },
+        "C1_0.10": {
+          "all": [
+            6689,
+            2680,
+            18161
+          ],
+          "cross": [
+            6666,
+            900,
+            11939
+          ],
+          "end-attached": [
+            5799,
+            676,
+            16164
+          ],
+          "long": [
+            6655,
+            273,
+            15107
+          ],
+          "ph": [
+            6689,
+            904,
+            18161
+          ],
+          "pos": [
+            0,
+            1776,
+            0
+          ],
+          "short": [
+            34,
+            631,
+            3054
+          ],
+          "strictly-interior": [
+            73,
+            86,
+            429
+          ]
+        },
+        "U_0.04": {
+          "all": [
+            8679,
+            1783,
+            17068
+          ],
+          "cross": [
+            8641,
+            7,
+            10857
+          ],
+          "end-attached": [
+            7434,
+            0,
+            15205
+          ],
+          "long": [
+            8525,
+            0,
+            13510
+          ],
+          "ph": [
+            8679,
+            7,
+            17068
+          ],
+          "pos": [
+            0,
+            1776,
+            0
+          ],
+          "short": [
+            154,
+            7,
+            3558
+          ],
+          "strictly-interior": [
+            187,
+            7,
+            394
+          ]
+        },
+        "U_0.06": {
+          "all": [
+            6954,
+            2386,
+            18190
+          ],
+          "cross": [
+            6921,
+            610,
+            11974
+          ],
+          "end-attached": [
+            6034,
+            475,
+            16130
+          ],
+          "long": [
+            6902,
+            88,
+            15045
+          ],
+          "ph": [
+            6954,
+            610,
+            18190
+          ],
+          "pos": [
+            0,
+            1776,
+            0
+          ],
+          "short": [
+            52,
+            522,
+            3145
+          ],
+          "strictly-interior": [
+            116,
+            42,
+            430
+          ]
+        },
+        "U_0.08": {
+          "all": [
+            1826,
+            4166,
+            21538
+          ],
+          "cross": [
+            1818,
+            2378,
+            15309
+          ],
+          "end-attached": [
+            1671,
+            1769,
+            19199
+          ],
+          "long": [
+            1822,
+            1736,
+            18477
+          ],
+          "ph": [
+            1826,
+            2390,
+            21538
+          ],
+          "pos": [
+            0,
+            1776,
+            0
+          ],
+          "short": [
+            4,
+            654,
+            3061
+          ],
+          "strictly-interior": [
+            11,
+            127,
+            450
+          ]
+        }
+      },
+      "phase_incidence": [
+        "1888561667452261/2000000000000000",
+        "4721404168630653/5000000000000000"
+      ],
+      "rows": 27530
+    },
+    "bao_pantheonplus_n2": {
+      "grid": {
+        "C1_0.04": {
+          "all": [
+            "1103219062144283/2000000000000000",
+            "3439493440332087/5000000000000000"
+          ],
+          "cross": [
+            "3935231616825699/5000000000000000",
+            "1"
+          ],
+          "end-attached": [
+            "2004690300481003/2500000000000000",
+            "1"
+          ],
+          "long": [
+            "9999999999999999/10000000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "-1/10000000000000000",
+            "109322871240549/125000000000000"
+          ],
+          "ph": [
+            "2004690300481003/2500000000000000",
+            "1"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "15677128759451/125000000000000",
+            "1"
+          ],
+          "strictly-interior": null
+        },
+        "C1_0.08": {
+          "all": [
+            "2462139810029763/5000000000000000",
+            "2561664391613773/5000000000000000"
+          ],
+          "cross": [
+            "6994562169641471/10000000000000000",
+            "727933510475079/1000000000000000"
+          ],
+          "end-attached": [
+            "7158437289509821/10000000000000000",
+            "7447795543306637/10000000000000000"
+          ],
+          "long": [
+            "9254977877977319/10000000000000000",
+            "9620847746511751/10000000000000000"
+          ],
+          "long_minus_short": [
+            "4613343160845527/5000000000000000",
+            "1202584876529463/1250000000000000"
+          ],
+          "ph": [
+            "7158437289509821/10000000000000000",
+            "7447795543306637/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "168734276047/10000000000000000",
+            "5658311257253/2000000000000000"
+          ],
+          "strictly-interior": null
+        },
+        "C1_0.10": {
+          "all": [
+            "4250865217966271/10000000000000000",
+            "4410359354775163/10000000000000000"
+          ],
+          "cross": [
+            "6105162997947351/10000000000000000",
+            "3168493003942599/5000000000000000"
+          ],
+          "end-attached": [
+            "6179493131342977/10000000000000000",
+            "6411350146882877/10000000000000000"
+          ],
+          "long": [
+            "798936629634797/1000000000000000",
+            "8288803282970247/10000000000000000"
+          ],
+          "long_minus_short": [
+            "7988249188551137/10000000000000000",
+            "8288803282970247/10000000000000000"
+          ],
+          "ph": [
+            "6179493131342977/10000000000000000",
+            "6411350146882877/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "0",
+            "1117107796833/10000000000000000"
+          ],
+          "strictly-interior": null
+        },
+        "U_0.04": {
+          "all": [
+            "5318099516754769/10000000000000000",
+            "3439493440332087/5000000000000000"
+          ],
+          "cross": [
+            "1512218418122047/2000000000000000",
+            "1"
+          ],
+          "end-attached": [
+            "7730934233503439/10000000000000000",
+            "1"
+          ],
+          "long": [
+            "9938261680556201/10000000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "-61738319443799/10000000000000000",
+            "4902798268201303/5000000000000000"
+          ],
+          "ph": [
+            "7730934233503439/10000000000000000",
+            "1"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "97201731798697/5000000000000000",
+            "1"
+          ],
+          "strictly-interior": null
+        },
+        "U_0.06": {
+          "all": [
+            "596329197661091/1250000000000000",
+            "5371575108435009/10000000000000000"
+          ],
+          "cross": [
+            "1689978365508743/2500000000000000",
+            "3822324217940707/5000000000000000"
+          ],
+          "end-attached": [
+            "6935081668346079/10000000000000000",
+            "3904335915753613/5000000000000000"
+          ],
+          "long": [
+            "2241375134758077/2500000000000000",
+            "4966292285421873/5000000000000000"
+          ],
+          "long_minus_short": [
+            "8408554650577929/10000000000000000",
+            "9930010499028667/10000000000000000"
+          ],
+          "ph": [
+            "6935081668346079/10000000000000000",
+            "3904335915753613/5000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "2574071815079/10000000000000000",
+            "556945888454379/10000000000000000"
+          ],
+          "strictly-interior": null
+        },
+        "U_0.08": {
+          "all": [
+            "2518682074093927/10000000000000000",
+            "3226175013642761/10000000000000000"
+          ],
+          "cross": [
+            "3699262922411299/10000000000000000",
+            "4704070653100683/10000000000000000"
+          ],
+          "end-attached": [
+            "3661414271880027/10000000000000000",
+            "4689898483032533/10000000000000000"
+          ],
+          "long": [
+            "1183445759991013/2500000000000000",
+            "1212394418017579/2000000000000000"
+          ],
+          "long_minus_short": [
+            "4728588211550433/10000000000000000",
+            "1212394418017579/2000000000000000"
+          ],
+          "ph": [
+            "3661414271880027/10000000000000000",
+            "4689898483032533/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "0",
+            "5194828413619/10000000000000000"
+          ],
+          "strictly-interior": null
+        }
+      },
+      "joint_counts_excluded_compatible_unresolved": {
+        "C1_0.04": {
+          "all": [
+            16141,
+            5091,
+            5433
+          ],
+          "cross": [
+            10049,
+            0,
+            3575
+          ],
+          "end-attached": [
+            16141,
+            0,
+            5433
+          ],
+          "long": [
+            15553,
+            0,
+            3011
+          ],
+          "ph": [
+            16141,
+            0,
+            5433
+          ],
+          "pos": [
+            0,
+            5091,
+            0
+          ],
+          "short": [
+            588,
+            0,
+            2422
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "C1_0.08": {
+          "all": [
+            12553,
+            6897,
+            7215
+          ],
+          "cross": [
+            8054,
+            1799,
+            3771
+          ],
+          "end-attached": [
+            12553,
+            1806,
+            7215
+          ],
+          "long": [
+            12508,
+            220,
+            5836
+          ],
+          "ph": [
+            12553,
+            1806,
+            7215
+          ],
+          "pos": [
+            0,
+            5091,
+            0
+          ],
+          "short": [
+            45,
+            1586,
+            1379
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "C1_0.10": {
+          "all": [
+            9330,
+            8853,
+            8482
+          ],
+          "cross": [
+            5860,
+            3694,
+            4070
+          ],
+          "end-attached": [
+            9330,
+            3762,
+            8482
+          ],
+          "long": [
+            9327,
+            2065,
+            7172
+          ],
+          "ph": [
+            9330,
+            3762,
+            8482
+          ],
+          "pos": [
+            0,
+            5091,
+            0
+          ],
+          "short": [
+            3,
+            1697,
+            1310
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "U_0.04": {
+          "all": [
+            14997,
+            5091,
+            6577
+          ],
+          "cross": [
+            9230,
+            0,
+            4394
+          ],
+          "end-attached": [
+            14997,
+            0,
+            6577
+          ],
+          "long": [
+            14908,
+            0,
+            3656
+          ],
+          "ph": [
+            14997,
+            0,
+            6577
+          ],
+          "pos": [
+            0,
+            5091,
+            0
+          ],
+          "short": [
+            89,
+            0,
+            2921
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "U_0.06": {
+          "all": [
+            12073,
+            6402,
+            8190
+          ],
+          "cross": [
+            7519,
+            1311,
+            4794
+          ],
+          "end-attached": [
+            12073,
+            1311,
+            8190
+          ],
+          "long": [
+            12016,
+            31,
+            6517
+          ],
+          "ph": [
+            12073,
+            1311,
+            8190
+          ],
+          "pos": [
+            0,
+            5091,
+            0
+          ],
+          "short": [
+            57,
+            1280,
+            1673
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        },
+        "U_0.08": {
+          "all": [
+            5453,
+            11294,
+            9918
+          ],
+          "cross": [
+            2931,
+            6048,
+            4645
+          ],
+          "end-attached": [
+            5453,
+            6203,
+            9918
+          ],
+          "long": [
+            5453,
+            4494,
+            8617
+          ],
+          "ph": [
+            5453,
+            6203,
+            9918
+          ],
+          "pos": [
+            0,
+            5091,
+            0
+          ],
+          "short": [
+            0,
+            1709,
+            1301
+          ],
+          "strictly-interior": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "phase_incidence": [
+        "6878986880664173/10000000000000000",
+        "3439493440332087/5000000000000000"
+      ],
+      "rows": 26665
+    },
+    "bao_pantheonplus_n3": {
+      "grid": {
+        "C1_0.04": {
+          "all": [
+            "1083474957758309/2000000000000000",
+            "7030586497507167/10000000000000000"
+          ],
+          "cross": [
+            "7548403824299359/10000000000000000",
+            "1248635364161237/1250000000000000"
+          ],
+          "end-attached": [
+            "7678578514003091/10000000000000000",
+            "9994242061714809/10000000000000000"
+          ],
+          "long": [
+            "243453511021617/250000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "-111180472895481/5000000000000000",
+            "8163113940565619/10000000000000000"
+          ],
+          "ph": [
+            "769757774226379/1000000000000000",
+            "4994899582196317/5000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "1836886059434381/10000000000000000",
+            "4980250693327821/5000000000000000"
+          ],
+          "strictly-interior": [
+            "3423805841502027/5000000000000000",
+            "395893033716757/400000000000000"
+          ]
+        },
+        "C1_0.08": {
+          "all": [
+            "4855612071706911/10000000000000000",
+            "5225929929631831/10000000000000000"
+          ],
+          "cross": [
+            "1346512488746959/2000000000000000",
+            "7253923158518651/10000000000000000"
+          ],
+          "end-attached": [
+            "3507748942988963/5000000000000000",
+            "750293452236187/1000000000000000"
+          ],
+          "long": [
+            "9155680953762297/10000000000000000",
+            "4877995806960703/5000000000000000"
+          ],
+          "long_minus_short": [
+            "263230383528249/312500000000000",
+            "2334244617365573/2500000000000000"
+          ],
+          "ph": [
+            "6899365996528377/10000000000000000",
+            "3712776342537083/5000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "209506572229557/5000000000000000",
+            "732308680858329/10000000000000000"
+          ],
+          "strictly-interior": [
+            "2376880879110483/5000000000000000",
+            "5457330809125601/10000000000000000"
+          ]
+        },
+        "C1_0.10": {
+          "all": [
+            "2075660254620837/5000000000000000",
+            "4631046511096701/10000000000000000"
+          ],
+          "cross": [
+            "1444672257295051/2500000000000000",
+            "3231028175695897/5000000000000000"
+          ],
+          "end-attached": [
+            "6017395324804821/10000000000000000",
+            "1667086131327501/2500000000000000"
+          ],
+          "long": [
+            "6311765474863/8000000000000",
+            "8725953376238351/10000000000000000"
+          ],
+          "long_minus_short": [
+            "1868002051029263/2500000000000000",
+            "8545870569930331/10000000000000000"
+          ],
+          "ph": [
+            "1179726845521431/2000000000000000",
+            "6580279551815597/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "9004140315401/500000000000000",
+            "208849319730849/5000000000000000"
+          ],
+          "strictly-interior": [
+            "784285203184299/2500000000000000",
+            "3940595418544387/10000000000000000"
+          ]
+        },
+        "U_0.04": {
+          "all": [
+            "5173688570835499/10000000000000000",
+            "7030586497507167/10000000000000000"
+          ],
+          "cross": [
+            "7182007506790009/10000000000000000",
+            "1248635364161237/1250000000000000"
+          ],
+          "end-attached": [
+            "3706139825834663/5000000000000000",
+            "9994242061714809/10000000000000000"
+          ],
+          "long": [
+            "4806670006231149/5000000000000000",
+            "1"
+          ],
+          "long_minus_short": [
+            "-5424396471771/156250000000000",
+            "71448500442273/78125000000000"
+          ],
+          "ph": [
+            "735132264997889/1000000000000000",
+            "4994899582196317/5000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "6676499557727/78125000000000",
+            "4980250693327821/5000000000000000"
+          ],
+          "strictly-interior": [
+            "64781973114201/100000000000000",
+            "395893033716757/400000000000000"
+          ]
+        },
+        "U_0.06": {
+          "all": [
+            "2311612776976237/5000000000000000",
+            "1346357531531373/2500000000000000"
+          ],
+          "cross": [
+            "1597720424934913/2500000000000000",
+            "3743667931861709/5000000000000000"
+          ],
+          "end-attached": [
+            "6697178169938827/10000000000000000",
+            "7701341489550369/10000000000000000"
+          ],
+          "long": [
+            "2178340648649661/2500000000000000",
+            "1978579102006607/2000000000000000"
+          ],
+          "long_minus_short": [
+            "7496703705765023/10000000000000000",
+            "9482064925070011/10000000000000000"
+          ],
+          "ph": [
+            "3284583355318147/5000000000000000",
+            "7652187394741389/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "25676911560189/625000000000000",
+            "1216658888833621/10000000000000000"
+          ],
+          "strictly-interior": [
+            "2346863186376943/5000000000000000",
+            "3402398004245601/5000000000000000"
+          ]
+        },
+        "U_0.08": {
+          "all": [
+            "1113935883550393/5000000000000000",
+            "3408400823366069/10000000000000000"
+          ],
+          "cross": [
+            "1584408792467189/5000000000000000",
+            "954445650860021/2000000000000000"
+          ],
+          "end-attached": [
+            "3333075172608371/10000000000000000",
+            "1001605154457269/2000000000000000"
+          ],
+          "long": [
+            "4258999982616753/10000000000000000",
+            "6465560382058489/10000000000000000"
+          ],
+          "long_minus_short": [
+            "4076088750457541/10000000000000000",
+            "6440328177016227/10000000000000000"
+          ],
+          "ph": [
+            "395699411515111/1250000000000000",
+            "4843015544898047/10000000000000000"
+          ],
+          "pos": [
+            "0",
+            "1/10000000000000000"
+          ],
+          "short": [
+            "12616102521131/5000000000000000",
+            "45727808039803/2500000000000000"
+          ],
+          "strictly-interior": [
+            "524312744385221/5000000000000000",
+            "485913993200063/2000000000000000"
+          ]
+        }
+      },
+      "joint_counts_excluded_compatible_unresolved": {
+        "C1_0.04": {
+          "all": [
+            6272,
+            3884,
+            17123
+          ],
+          "cross": [
+            5845,
+            7,
+            11241
+          ],
+          "end-attached": [
+            4778,
+            3,
+            14949
+          ],
+          "long": [
+            6030,
+            0,
+            13081
+          ],
+          "ph": [
+            6272,
+            7,
+            17123
+          ],
+          "pos": [
+            0,
+            3877,
+            0
+          ],
+          "short": [
+            242,
+            7,
+            4042
+          ],
+          "strictly-interior": [
+            200,
+            4,
+            403
+          ]
+        },
+        "C1_0.08": {
+          "all": [
+            4823,
+            5086,
+            17370
+          ],
+          "cross": [
+            4485,
+            1205,
+            11403
+          ],
+          "end-attached": [
+            3810,
+            973,
+            14947
+          ],
+          "long": [
+            4779,
+            119,
+            14213
+          ],
+          "ph": [
+            4823,
+            1209,
+            17370
+          ],
+          "pos": [
+            0,
+            3877,
+            0
+          ],
+          "short": [
+            44,
+            1090,
+            3157
+          ],
+          "strictly-interior": [
+            129,
+            117,
+            361
+          ]
+        },
+        "C1_0.10": {
+          "all": [
+            3481,
+            5883,
+            17915
+          ],
+          "cross": [
+            3213,
+            1959,
+            11921
+          ],
+          "end-attached": [
+            2805,
+            1641,
+            15284
+          ],
+          "long": [
+            3463,
+            646,
+            15002
+          ],
+          "ph": [
+            3481,
+            2006,
+            17915
+          ],
+          "pos": [
+            0,
+            3877,
+            0
+          ],
+          "short": [
+            18,
+            1360,
+            2913
+          ],
+          "strictly-interior": [
+            77,
+            183,
+            347
+          ]
+        },
+        "U_0.04": {
+          "all": [
+            5508,
+            3884,
+            17887
+          ],
+          "cross": [
+            5127,
+            7,
+            11959
+          ],
+          "end-attached": [
+            4321,
+            3,
+            15406
+          ],
+          "long": [
+            5399,
+            0,
+            13712
+          ],
+          "ph": [
+            5508,
+            7,
+            17887
+          ],
+          "pos": [
+            0,
+            3877,
+            0
+          ],
+          "short": [
+            109,
+            7,
+            4175
+          ],
+          "strictly-interior": [
+            184,
+            4,
+            419
+          ]
+        },
+        "U_0.06": {
+          "all": [
+            4212,
+            5035,
+            18032
+          ],
+          "cross": [
+            3876,
+            1158,
+            12059
+          ],
+          "end-attached": [
+            3438,
+            949,
+            15343
+          ],
+          "long": [
+            4167,
+            37,
+            14907
+          ],
+          "ph": [
+            4212,
+            1158,
+            18032
+          ],
+          "pos": [
+            0,
+            3877,
+            0
+          ],
+          "short": [
+            45,
+            1121,
+            3125
+          ],
+          "strictly-interior": [
+            125,
+            84,
+            398
+          ]
+        },
+        "U_0.08": {
+          "all": [
+            1451,
+            7365,
+            18463
+          ],
+          "cross": [
+            1340,
+            3374,
+            12379
+          ],
+          "end-attached": [
+            1257,
+            2880,
+            15593
+          ],
+          "long": [
+            1448,
+            1957,
+            15706
+          ],
+          "ph": [
+            1451,
+            3488,
+            18463
+          ],
+          "pos": [
+            0,
+            3877,
+            0
+          ],
+          "short": [
+            3,
+            1531,
+            2757
+          ],
+          "strictly-interior": [
+            24,
+            239,
+            344
+          ]
+        }
+      },
+      "phase_incidence": [
+        "7037765606506681/10000000000000000",
+        "3518882803253341/5000000000000000"
+      ],
+      "rows": 27279
+    }
+  },
+  "headlines": {
+    "arm_a_matched_u004_lower_floor": {
+      "T0": "404652/410087",
+      "T30": "71259/72263"
+    },
+    "arm_a_min_phase_incidence": {
+      "T0": "410087/410205",
+      "T30": "289052/289113"
+    },
+    "arm_a_nominal_amplitude_prior_bracket": [
+      "87499/100000",
+      "43751/50000"
+    ],
+    "arm_a_original_u004_lower_floor": {
+      "T0": "399636/410087",
+      "T30": "281581/289052"
+    },
+    "arm_a_u004_minus_u008_gap_floor": "24745/123233",
+    "arm_b_analytic_prior": {
+      "n2": "308599/357604",
+      "n3": [
+        "9171674004608637/10000000000000000",
+        "4585837002304319/5000000000000000"
+      ]
+    },
+    "arm_b_duration_contrasts": {
+      "C1_0.04": {
+        "bao_desy5_n2": [
+          "-57019207397/10000000000000000",
+          "4356108186976931/10000000000000000"
+        ],
+        "bao_desy5_n3": [
+          "11918628223949/5000000000000000",
+          "904513301369411/2000000000000000"
+        ],
+        "bao_n2": [
+          "-1/10000000000000000",
+          "5264810852240573/10000000000000000"
+        ],
+        "bao_n3": [
+          "11846023510521/2500000000000000",
+          "1305383913803339/2500000000000000"
+        ],
+        "bao_pantheonplus_n2": [
+          "-1/10000000000000000",
+          "109322871240549/125000000000000"
+        ],
+        "bao_pantheonplus_n3": [
+          "-111180472895481/5000000000000000",
+          "8163113940565619/10000000000000000"
+        ]
+      },
+      "U_0.04": {
+        "bao_desy5_n2": [
+          "-3464154408001/5000000000000000",
+          "241305101026983/250000000000000"
+        ],
+        "bao_desy5_n3": [
+          "-2042999969819/312500000000000",
+          "8307026262488987/10000000000000000"
+        ],
+        "bao_n2": [
+          "-12678887724763/10000000000000000",
+          "4276680024772633/5000000000000000"
+        ],
+        "bao_n3": [
+          "-19037914713579/10000000000000000",
+          "471017094240539/625000000000000"
+        ],
+        "bao_pantheonplus_n2": [
+          "-61738319443799/10000000000000000",
+          "4902798268201303/5000000000000000"
+        ],
+        "bao_pantheonplus_n3": [
+          "-5424396471771/156250000000000",
+          "71448500442273/78125000000000"
+        ]
+      },
+      "U_0.06": {
+        "bao_desy5_n2": [
+          "4176409968754541/5000000000000000",
+          "9658524590416641/10000000000000000"
+        ],
+        "bao_desy5_n3": [
+          "3250359844283579/5000000000000000",
+          "4661156262435697/5000000000000000"
+        ],
+        "bao_n2": [
+          "1128083774684169/1250000000000000",
+          "9881086250858509/10000000000000000"
+        ],
+        "bao_n3": [
+          "3364036838282237/5000000000000000",
+          "1787399869850081/2000000000000000"
+        ],
+        "bao_pantheonplus_n2": [
+          "8408554650577929/10000000000000000",
+          "9930010499028667/10000000000000000"
+        ],
+        "bao_pantheonplus_n3": [
+          "7496703705765023/10000000000000000",
+          "9482064925070011/10000000000000000"
+        ]
+      }
+    },
+    "arm_b_u006_long_minus_short_gap_floor": "3250359844283579/5000000000000000"
+  }
+}

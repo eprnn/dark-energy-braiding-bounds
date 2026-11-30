@@ -1,0 +1,7808 @@
+{
+  "cohorts": {
+    "desy5": {
+      "T0": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "independent_counts": [
+                409594,
+                185,
+                426,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "136257/136735",
+                "410087/410205"
+              ],
+              "original_counts": [
+                408771,
+                118,
+                1316,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                409579,
+                67,
+                426,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "102189/102518",
+                "1"
+              ],
+              "original_counts": [
+                408756,
+                0,
+                1316,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "269567/270825",
+                "1"
+              ],
+              "original_counts": [
+                269567,
+                0,
+                1258,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "44398/44407",
+                "1"
+              ],
+              "original_counts": [
+                266388,
+                0,
+                54,
+                6,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                409594,
+                67,
+                426,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "170273/170346",
+                "1"
+              ],
+              "matched_intersection": [
+                "409594/410087",
+                "410020/410087"
+              ],
+              "original_bracket": [
+                "408771/410087",
+                "1"
+              ],
+              "original_counts": [
+                408771,
+                0,
+                1316,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "142377/143639",
+                "1"
+              ],
+              "original_counts": [
+                142377,
+                0,
+                1262,
+                6,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "69590/69619",
+                "1"
+              ],
+              "original_counts": [
+                139180,
+                0,
+                58,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "independent_counts": [
+                397893,
+                911,
+                11401,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "3207/3335",
+                "403946/410205"
+              ],
+              "original_counts": [
+                394461,
+                6259,
+                9485,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                397889,
+                793,
+                11390,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "394457/410072",
+                "201967/205036"
+              ],
+              "original_counts": [
+                394457,
+                6138,
+                9477,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "256423/270825",
+                "88322/90275"
+              ],
+              "original_counts": [
+                256423,
+                5859,
+                8543,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "256423/266448",
+                "132479/133224"
+              ],
+              "original_counts": [
+                256423,
+                1490,
+                8529,
+                0,
+                0,
+                6
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                397893,
+                793,
+                11401,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "167537/170346",
+                "84869/85173"
+              ],
+              "matched_intersection": [
+                "397893/410087",
+                "403946/410087"
+              ],
+              "original_bracket": [
+                "394461/410087",
+                "403946/410087"
+              ],
+              "original_counts": [
+                394461,
+                6141,
+                9485,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "138038/143645",
+                "138994/143645"
+              ],
+              "original_counts": [
+                138038,
+                4651,
+                950,
+                0,
+                0,
+                6
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "69007/69619",
+                "69478/69619"
+              ],
+              "original_counts": [
+                138014,
+                282,
+                942,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "independent_counts": [
+                340504,
+                3201,
+                66500,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "121833/136735",
+                "78601/82041"
+              ],
+              "original_counts": [
+                365499,
+                17200,
+                27506,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                340501,
+                3083,
+                66488,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "45687/51259",
+                "196499/205036"
+              ],
+              "original_counts": [
+                365496,
+                17074,
+                27502,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "77111/90275",
+                "85066/90275"
+              ],
+              "original_counts": [
+                231333,
+                15627,
+                23865,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "77111/88816",
+                "42533/44407"
+              ],
+              "original_counts": [
+                231333,
+                11244,
+                23865,
+                0,
+                6,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                340504,
+                3083,
+                66500,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "71029/85173",
+                "160859/170346"
+              ],
+              "matched_intersection": [
+                "365499/410087",
+                "393005/410087"
+              ],
+              "original_bracket": [
+                "365499/410087",
+                "393005/410087"
+              ],
+              "original_counts": [
+                365499,
+                17082,
+                27506,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "134166/143645",
+                "137807/143639"
+              ],
+              "original_counts": [
+                134166,
+                5832,
+                3641,
+                0,
+                6,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "134143/139238",
+                "137783/139238"
+              ],
+              "original_counts": [
+                134143,
+                1455,
+                3640,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "independent_counts": [
+                404652,
+                420,
+                5133,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "133212/136735",
+                "136468/136735"
+              ],
+              "original_counts": [
+                399636,
+                801,
+                9768,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                404637,
+                302,
+                5133,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "49954/51259",
+                "409389/410072"
+              ],
+              "original_counts": [
+                399632,
+                683,
+                9757,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "86943/90275",
+                "270142/270825"
+              ],
+              "original_counts": [
+                260829,
+                683,
+                9313,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "86943/88816",
+                "1"
+              ],
+              "original_counts": [
+                260829,
+                0,
+                5613,
+                0,
+                0,
+                6
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                404652,
+                302,
+                5133,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "170053/170346",
+                "56769/56782"
+              ],
+              "matched_intersection": [
+                "404652/410087",
+                "409404/410087"
+              ],
+              "original_bracket": [
+                "399636/410087",
+                "409404/410087"
+              ],
+              "original_counts": [
+                399636,
+                683,
+                9768,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "138807/143645",
+                "142962/143645"
+              ],
+              "original_counts": [
+                138807,
+                683,
+                4149,
+                0,
+                0,
+                6
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "138783/139238",
+                "1"
+              ],
+              "original_counts": [
+                138783,
+                0,
+                455,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "independent_counts": [
+                188667,
+                433,
+                221105,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "120343/136735",
+                "79163/82041"
+              ],
+              "original_counts": [
+                361029,
+                14390,
+                34786,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                188667,
+                315,
+                221090,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "180513/205036",
+                "49475/51259"
+              ],
+              "original_counts": [
+                361026,
+                14272,
+                34774,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "226358/270825",
+                "51388/54165"
+              ],
+              "original_counts": [
+                226358,
+                13885,
+                30582,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "113179/133224",
+                "85643/88814"
+              ],
+              "original_counts": [
+                226358,
+                9513,
+                30571,
+                0,
+                6,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                188667,
+                315,
+                221105,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "78055/85173",
+                "168043/170346"
+              ],
+              "matched_intersection": [
+                "361029/410087",
+                "395815/410087"
+              ],
+              "original_bracket": [
+                "361029/410087",
+                "395815/410087"
+              ],
+              "original_counts": [
+                361029,
+                14272,
+                34786,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "134671/143645",
+                "138886/143639"
+              ],
+              "original_counts": [
+                134671,
+                4753,
+                4215,
+                0,
+                6,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "67324/69619",
+                "138851/139238"
+              ],
+              "original_counts": [
+                134648,
+                387,
+                4203,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "independent_counts": [
+                0,
+                76697,
+                333508,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "11342/410205",
+                "46268/82041"
+              ],
+              "original_counts": [
+                11342,
+                178865,
+                219998,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                0,
+                76579,
+                333493,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "5671/205036",
+                "28916/51259"
+              ],
+              "original_counts": [
+                11342,
+                178744,
+                219986,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "854/90275",
+                "42256/90275"
+              ],
+              "original_counts": [
+                2562,
+                144057,
+                124206,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "1/104",
+                "63380/133221"
+              ],
+              "original_counts": [
+                2562,
+                139682,
+                124198,
+                0,
+                6,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                0,
+                76579,
+                333508,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "3065/85173",
+                "2087/5874"
+              ],
+              "matched_intersection": [
+                "11342/410087",
+                "231340/410087"
+              ],
+              "original_bracket": [
+                "11342/410087",
+                "231340/410087"
+              ],
+              "original_counts": [
+                11342,
+                178747,
+                219998,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                118,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "1756/28729",
+                "104580/143639"
+              ],
+              "original_counts": [
+                8780,
+                39059,
+                95800,
+                0,
+                6,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "4390/69619",
+                "104549/139238"
+              ],
+              "original_counts": [
+                8780,
+                34689,
+                95769,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "phase_diagnostics": {
+          "cross": {
+            "known": 410072,
+            "possible": 410072
+          },
+          "ph": {
+            "known": 410087,
+            "possible": 410087
+          },
+          "pos": {
+            "known": 118,
+            "possible": 118
+          }
+        },
+        "rows_by_chain": [
+          36257,
+          36140,
+          35200,
+          35393
+        ],
+        "total_weight": 410205
+      },
+      "T30": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "independent_counts": [
+                288660,
+                108,
+                345,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "8727/8761",
+                "289052/289113"
+              ],
+              "original_counts": [
+                287991,
+                61,
+                1061,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                288656,
+                47,
+                345,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "287987/289048",
+                "1"
+              ],
+              "original_counts": [
+                287987,
+                0,
+                1061,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "47423/47683",
+                "1"
+              ],
+              "original_counts": [
+                189692,
+                0,
+                1040,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "62479/62496",
+                "1"
+              ],
+              "original_counts": [
+                187437,
+                0,
+                51,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                288660,
+                47,
+                345,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "118729/118788",
+                "1"
+              ],
+              "matched_intersection": [
+                "72165/72263",
+                "289005/289052"
+              ],
+              "original_bracket": [
+                "287991/289052",
+                "1"
+              ],
+              "original_counts": [
+                287991,
+                0,
+                1061,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "50277/50782",
+                "1"
+              ],
+              "original_counts": [
+                100554,
+                0,
+                1010,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "98275/98296",
+                "1"
+              ],
+              "original_counts": [
+                98275,
+                0,
+                21,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "independent_counts": [
+                280326,
+                627,
+                8160,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "277930/289113",
+                "284500/289113"
+              ],
+              "original_counts": [
+                277930,
+                4613,
+                6570,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                280322,
+                566,
+                8160,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "138963/144524",
+                "35562/36131"
+              ],
+              "original_counts": [
+                277926,
+                4552,
+                6570,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "180421/190732",
+                "46589/47683"
+              ],
+              "original_counts": [
+                180421,
+                4376,
+                5935,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "180421/187488",
+                "46589/46872"
+              ],
+              "original_counts": [
+                180421,
+                1132,
+                5935,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                280326,
+                566,
+                8160,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "6151/6252",
+                "118381/118788"
+              ],
+              "matched_intersection": [
+                "140163/144526",
+                "125/127"
+              ],
+              "original_bracket": [
+                "138965/144526",
+                "125/127"
+              ],
+              "original_counts": [
+                277930,
+                4552,
+                6570,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "97509/101564",
+                "24536/25391"
+              ],
+              "original_counts": [
+                97509,
+                3420,
+                635,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "97485/98296",
+                "1115/1117"
+              ],
+              "original_counts": [
+                97485,
+                176,
+                635,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "independent_counts": [
+                240143,
+                2261,
+                46709,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "85972/96371",
+                "276868/289113"
+              ],
+              "original_counts": [
+                257916,
+                12245,
+                18952,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                240140,
+                2200,
+                46708,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "257913/289048",
+                "34608/36131"
+              ],
+              "original_counts": [
+                257913,
+                12184,
+                18951,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "40816/47683",
+                "179569/190732"
+              ],
+              "original_counts": [
+                163264,
+                11163,
+                16305,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "5102/5859",
+                "179569/187488"
+              ],
+              "original_counts": [
+                163264,
+                7919,
+                16305,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                240143,
+                2200,
+                46709,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "32895/39596",
+                "37435/39596"
+              ],
+              "matched_intersection": [
+                "64479/72263",
+                "69217/72263"
+              ],
+              "original_bracket": [
+                "64479/72263",
+                "69217/72263"
+              ],
+              "original_counts": [
+                257916,
+                12184,
+                18952,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "23663/25391",
+                "97299/101564"
+              ],
+              "original_counts": [
+                94652,
+                4265,
+                2647,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "94629/98296",
+                "97275/98296"
+              ],
+              "original_counts": [
+                94629,
+                1021,
+                2646,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "independent_counts": [
+                285036,
+                281,
+                3796,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "281581/289113",
+                "26228/26283"
+              ],
+              "original_counts": [
+                281581,
+                605,
+                6927,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                285032,
+                220,
+                3796,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "281577/289048",
+                "36063/36131"
+              ],
+              "original_counts": [
+                281577,
+                544,
+                6927,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "45887/47683",
+                "47547/47683"
+              ],
+              "original_counts": [
+                183548,
+                544,
+                6640,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "45887/46872",
+                "1"
+              ],
+              "original_counts": [
+                183548,
+                0,
+                3940,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                285036,
+                220,
+                3796,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "39527/39596",
+                "19793/19798"
+              ],
+              "matched_intersection": [
+                "71259/72263",
+                "72127/72263"
+              ],
+              "original_bracket": [
+                "281581/289052",
+                "72127/72263"
+              ],
+              "original_counts": [
+                281581,
+                544,
+                6927,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "98033/101564",
+                "25255/25391"
+              ],
+              "original_counts": [
+                98033,
+                544,
+                2987,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "98009/98296",
+                "1"
+              ],
+              "original_counts": [
+                98009,
+                0,
+                287,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "independent_counts": [
+                133298,
+                294,
+                155521,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "254596/289113",
+                "92883/96371"
+              ],
+              "original_counts": [
+                254596,
+                10464,
+                24053,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                133298,
+                233,
+                155517,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "254593/289048",
+                "278645/289048"
+              ],
+              "original_counts": [
+                254593,
+                10403,
+                24052,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "79773/95366",
+                "180623/190732"
+              ],
+              "original_counts": [
+                159546,
+                10109,
+                21077,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "26591/31248",
+                "180623/187488"
+              ],
+              "original_counts": [
+                159546,
+                6865,
+                21077,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                133298,
+                233,
+                155521,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "36243/39596",
+                "9762/9899"
+              ],
+              "matched_intersection": [
+                "63649/72263",
+                "278649/289052"
+              ],
+              "original_bracket": [
+                "63649/72263",
+                "278649/289052"
+              ],
+              "original_counts": [
+                254596,
+                10403,
+                24053,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "47525/50782",
+                "49013/50782"
+              ],
+              "original_counts": [
+                95050,
+                3538,
+                2976,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "95027/98296",
+                "49001/49148"
+              ],
+              "original_counts": [
+                95027,
+                294,
+                2975,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "independent_counts": [
+                0,
+                54201,
+                234912,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "8189/289113",
+                "163379/289113"
+              ],
+              "original_counts": [
+                8189,
+                125734,
+                155190,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                0,
+                54140,
+                234908,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "8189/289048",
+                "163375/289048"
+              ],
+              "original_counts": [
+                8189,
+                125673,
+                155186,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "909/95366",
+                "44717/95366"
+              ],
+              "original_counts": [
+                1818,
+                101298,
+                87616,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "101/10416",
+                "44717/93744"
+              ],
+              "original_counts": [
+                1818,
+                98054,
+                87616,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                0,
+                54140,
+                234912,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "1379/39596",
+                "41587/118788"
+              ],
+              "matched_intersection": [
+                "8189/289052",
+                "163379/289052"
+              ],
+              "original_bracket": [
+                "8189/289052",
+                "163379/289052"
+              ],
+              "original_counts": [
+                8189,
+                125673,
+                155190,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                61,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "6371/101564",
+                "73945/101564"
+              ],
+              "original_counts": [
+                6371,
+                27619,
+                67574,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "6371/98296",
+                "36961/49148"
+              ],
+              "original_counts": [
+                6371,
+                24374,
+                67551,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "phase_diagnostics": {
+          "cross": {
+            "known": 289048,
+            "possible": 289048
+          },
+          "ph": {
+            "known": 289052,
+            "possible": 289052
+          },
+          "pos": {
+            "known": 61,
+            "possible": 61
+          }
+        },
+        "rows_by_chain": [
+          25380,
+          25298,
+          24640,
+          24776
+        ],
+        "total_weight": 289113
+      }
+    },
+    "no_sn": {
+      "T0": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "independent_counts": [
+                348113,
+                45,
+                166,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "86935/87081",
+                "116099/116108"
+              ],
+              "original_counts": [
+                347740,
+                27,
+                557,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                344596,
+                18,
+                166,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "344227/344780",
+                "1"
+              ],
+              "original_counts": [
+                344227,
+                0,
+                553,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "200223/200681",
+                "1"
+              ],
+              "original_counts": [
+                200223,
+                0,
+                458,
+                4,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "199803/199903",
+                "1"
+              ],
+              "original_counts": [
+                199803,
+                0,
+                97,
+                3,
+                0,
+                3
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                348113,
+                18,
+                166,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "80375/80388",
+                "1"
+              ],
+              "matched_intersection": [
+                "348113/348297",
+                "116093/116099"
+              ],
+              "original_bracket": [
+                "347740/348297",
+                "1"
+              ],
+              "original_counts": [
+                347740,
+                0,
+                557,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "73967/74197",
+                "1"
+              ],
+              "original_counts": [
+                147934,
+                0,
+                457,
+                3,
+                0,
+                3
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "146951/146966",
+                "1"
+              ],
+              "original_counts": [
+                146951,
+                0,
+                15,
+                4,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "independent_counts": [
+                343691,
+                235,
+                4398,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "114125/116108",
+                "346111/348324"
+              ],
+              "original_counts": [
+                342375,
+                2213,
+                3736,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                340365,
+                208,
+                4207,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "84782/86195",
+                "171301/172390"
+              ],
+              "original_counts": [
+                339128,
+                2178,
+                3474,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "195703/200681",
+                "198739/200685"
+              ],
+              "original_counts": [
+                195703,
+                1946,
+                3032,
+                4,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "97877/99953",
+                "199208/199903"
+              ],
+              "original_counts": [
+                195754,
+                695,
+                3451,
+                0,
+                3,
+                3
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                343691,
+                208,
+                4398,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "120059/120582",
+                "80341/80388"
+              ],
+              "matched_intersection": [
+                "343691/348297",
+                "346111/348297"
+              ],
+              "original_bracket": [
+                "114125/116099",
+                "346111/348297"
+              ],
+              "original_counts": [
+                342375,
+                2186,
+                3736,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "146621/148397",
+                "73453/74197"
+              ],
+              "original_counts": [
+                146621,
+                1488,
+                282,
+                0,
+                3,
+                3
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "73300/73483",
+                "24481/24495"
+              ],
+              "original_counts": [
+                146600,
+                84,
+                282,
+                4,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "independent_counts": [
+                316630,
+                792,
+                30902,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "27465/29027",
+                "28483/29027"
+              ],
+              "original_counts": [
+                329580,
+                6528,
+                12216,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                314880,
+                754,
+                29146,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "327163/344780",
+                "67693/68956"
+              ],
+              "original_counts": [
+                327163,
+                6315,
+                11302,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "184649/200681",
+                "195317/200685"
+              ],
+              "original_counts": [
+                184649,
+                5368,
+                10664,
+                4,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "184649/199906",
+                "39071/39980"
+              ],
+              "original_counts": [
+                184649,
+                4545,
+                10706,
+                0,
+                6,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                316630,
+                765,
+                30902,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "113147/120582",
+                "59399/60291"
+              ],
+              "matched_intersection": [
+                "109860/116099",
+                "113932/116099"
+              ],
+              "original_bracket": [
+                "109860/116099",
+                "113932/116099"
+              ],
+              "original_counts": [
+                329580,
+                6501,
+                12216,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "144931/148397",
+                "146441/148391"
+              ],
+              "original_counts": [
+                144931,
+                1950,
+                1510,
+                0,
+                6,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "72463/73483",
+                "24404/24495"
+              ],
+              "original_counts": [
+                144926,
+                546,
+                1494,
+                4,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "independent_counts": [
+                346517,
+                96,
+                1711,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "57409/58054",
+                "87062/87081"
+              ],
+              "original_counts": [
+                344454,
+                76,
+                3794,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                343000,
+                69,
+                1711,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "170511/172390",
+                "344731/344780"
+              ],
+              "original_counts": [
+                341022,
+                49,
+                3709,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "197482/200681",
+                "200636/200685"
+              ],
+              "original_counts": [
+                197482,
+                49,
+                3150,
+                4,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "197601/199906",
+                "1"
+              ],
+              "original_counts": [
+                197601,
+                0,
+                2299,
+                0,
+                0,
+                6
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                346517,
+                69,
+                1711,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "2232/2233",
+                "60286/60291"
+              ],
+              "matched_intersection": [
+                "346517/348297",
+                "116076/116099"
+              ],
+              "original_bracket": [
+                "114818/116099",
+                "348248/348297"
+              ],
+              "original_counts": [
+                344454,
+                49,
+                3794,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "146853/148397",
+                "148348/148397"
+              ],
+              "original_counts": [
+                146853,
+                49,
+                1489,
+                0,
+                0,
+                6
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "73416/73483",
+                "1"
+              ],
+              "original_counts": [
+                146832,
+                0,
+                134,
+                4,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "independent_counts": [
+                205552,
+                96,
+                142676,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "27278/29027",
+                "171571/174162"
+              ],
+              "original_counts": [
+                327336,
+                5182,
+                15806,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                205291,
+                69,
+                139420,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "81164/86195",
+                "339653/344780"
+              ],
+              "original_counts": [
+                324656,
+                5127,
+                14997,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "182111/200681",
+                "11521/11805"
+              ],
+              "original_counts": [
+                182111,
+                4828,
+                13742,
+                4,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "91115/99953",
+                "49071/49975"
+              ],
+              "original_counts": [
+                182230,
+                3616,
+                14054,
+                0,
+                6,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                205552,
+                69,
+                142676,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "16285/17226",
+                "80137/80388"
+              ],
+              "matched_intersection": [
+                "109112/116099",
+                "343142/348297"
+              ],
+              "original_bracket": [
+                "109112/116099",
+                "343142/348297"
+              ],
+              "original_counts": [
+                327336,
+                5155,
+                15806,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "145106/148397",
+                "146858/148391"
+              ],
+              "original_counts": [
+                145106,
+                1533,
+                1752,
+                0,
+                6,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "145085/146966",
+                "1064/1065"
+              ],
+              "original_counts": [
+                145085,
+                138,
+                1743,
+                4,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "independent_counts": [
+                0,
+                22467,
+                325857,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "9341/87081",
+                "68971/87081"
+              ],
+              "original_counts": [
+                37364,
+                72440,
+                238520,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                0,
+                22437,
+                322343,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "9341/86195",
+                "27285/34478"
+              ],
+              "original_counts": [
+                37364,
+                71930,
+                235486,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "8996/200685",
+                "46989/66895"
+              ],
+              "original_counts": [
+                8996,
+                59718,
+                131967,
+                0,
+                0,
+                4
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "4498/99953",
+                "28263/39980"
+              ],
+              "original_counts": [
+                8996,
+                58585,
+                132319,
+                0,
+                6,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                0,
+                22440,
+                325857,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "6275/120582",
+                "112055/241164"
+              ],
+              "matched_intersection": [
+                "37364/348297",
+                "275884/348297"
+              ],
+              "original_bracket": [
+                "37364/348297",
+                "275884/348297"
+              ],
+              "original_counts": [
+                37364,
+                72413,
+                238520,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                27,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "28368/148397",
+                "134569/148391"
+              ],
+              "original_counts": [
+                28368,
+                13822,
+                106201,
+                0,
+                6,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "1576/8165",
+                "67276/73485"
+              ],
+              "original_counts": [
+                28368,
+                12418,
+                106180,
+                0,
+                0,
+                4
+              ]
+            }
+          }
+        },
+        "phase_diagnostics": {
+          "cross": {
+            "known": 344780,
+            "possible": 344780
+          },
+          "ph": {
+            "known": 348297,
+            "possible": 348297
+          },
+          "pos": {
+            "known": 27,
+            "possible": 27
+          }
+        },
+        "rows_by_chain": [
+          30000,
+          30583,
+          30177,
+          29691
+        ],
+        "total_weight": 348324
+      },
+      "T30": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "independent_counts": [
+                246360,
+                10,
+                104,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "123047/123237",
+                "123233/123237"
+              ],
+              "original_counts": [
+                246094,
+                8,
+                372,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                244064,
+                2,
+                104,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "40633/40695",
+                "1"
+              ],
+              "original_counts": [
+                243798,
+                0,
+                372,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "142135/142433",
+                "1"
+              ],
+              "original_counts": [
+                142135,
+                0,
+                298,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "70905/70936",
+                "1"
+              ],
+              "original_counts": [
+                141810,
+                0,
+                59,
+                0,
+                0,
+                3
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                246360,
+                2,
+                104,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "168811/168839",
+                "1"
+              ],
+              "matched_intersection": [
+                "123180/123233",
+                "123232/123233"
+              ],
+              "original_bracket": [
+                "123047/123233",
+                "1"
+              ],
+              "original_counts": [
+                246094,
+                0,
+                372,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "104284/104597",
+                "1"
+              ],
+              "original_counts": [
+                104284,
+                0,
+                310,
+                0,
+                0,
+                3
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "20740/20743",
+                "1"
+              ],
+              "original_counts": [
+                103700,
+                0,
+                15,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "independent_counts": [
+                243452,
+                118,
+                2904,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "242551/246474",
+                "122486/123237"
+              ],
+              "original_counts": [
+                242551,
+                1502,
+                2421,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                241249,
+                110,
+                2811,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "240421/244170",
+                "40447/40695"
+              ],
+              "original_counts": [
+                240421,
+                1488,
+                2261,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "139069/142433",
+                "141115/142433"
+              ],
+              "original_counts": [
+                139069,
+                1318,
+                2046,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "139115/141872",
+                "141328/141869"
+              ],
+              "original_counts": [
+                139115,
+                541,
+                2213,
+                0,
+                3,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                243452,
+                110,
+                2904,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "168134/168839",
+                "168724/168839"
+              ],
+              "matched_intersection": [
+                "11066/11203",
+                "122486/123233"
+              ],
+              "original_bracket": [
+                "242551/246466",
+                "122486/123233"
+              ],
+              "original_counts": [
+                242551,
+                1494,
+                2421,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "103436/104597",
+                "51822/52297"
+              ],
+              "original_counts": [
+                103436,
+                950,
+                208,
+                0,
+                3,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "103431/103715",
+                "103639/103715"
+              ],
+              "original_counts": [
+                103431,
+                76,
+                208,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "independent_counts": [
+                224907,
+                426,
+                21141,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "25977/27386",
+                "242201/246474"
+              ],
+              "original_counts": [
+                233793,
+                4273,
+                8408,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                223685,
+                418,
+                20067,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "7739/8139",
+                "240041/244170"
+              ],
+              "original_counts": [
+                232170,
+                4129,
+                7871,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "131474/142433",
+                "138821/142433"
+              ],
+              "original_counts": [
+                131474,
+                3612,
+                7347,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "65737/70936",
+                "138861/141869"
+              ],
+              "original_counts": [
+                131474,
+                3008,
+                7387,
+                0,
+                3,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                224907,
+                418,
+                21141,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "14396/15349",
+                "166350/168839"
+              ],
+              "matched_intersection": [
+                "233793/246466",
+                "242201/246466"
+              ],
+              "original_bracket": [
+                "233793/246466",
+                "242201/246466"
+              ],
+              "original_counts": [
+                233793,
+                4265,
+                8408,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "102319/104597",
+                "51670/52297"
+              ],
+              "original_counts": [
+                102319,
+                1254,
+                1021,
+                0,
+                3,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "102318/103715",
+                "20667/20743"
+              ],
+              "original_counts": [
+                102318,
+                380,
+                1017,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "independent_counts": [
+                245309,
+                10,
+                1155,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "40655/41079",
+                "246433/246474"
+              ],
+              "original_counts": [
+                243930,
+                41,
+                2503,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                243013,
+                2,
+                1155,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "80563/81390",
+                "81379/81390"
+              ],
+              "original_counts": [
+                241689,
+                33,
+                2448,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "140270/142433",
+                "142400/142433"
+              ],
+              "original_counts": [
+                140270,
+                33,
+                2130,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "70165/70936",
+                "1"
+              ],
+              "original_counts": [
+                140330,
+                0,
+                1539,
+                0,
+                0,
+                3
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                245309,
+                2,
+                1155,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "168761/168839",
+                "168827/168839"
+              ],
+              "matched_intersection": [
+                "245309/246466",
+                "22403/22406"
+              ],
+              "original_bracket": [
+                "121965/123233",
+                "22403/22406"
+              ],
+              "original_counts": [
+                243930,
+                33,
+                2503,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "103600/104597",
+                "104564/104597"
+              ],
+              "original_counts": [
+                103600,
+                33,
+                961,
+                0,
+                0,
+                3
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "20719/20743",
+                "1"
+              ],
+              "original_counts": [
+                103595,
+                0,
+                120,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "independent_counts": [
+                145743,
+                10,
+                100721,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "116027/123237",
+                "26997/27386"
+              ],
+              "original_counts": [
+                232054,
+                3501,
+                10919,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                145534,
+                2,
+                98634,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "15353/16278",
+                "26743/27130"
+              ],
+              "original_counts": [
+                230295,
+                3483,
+                10392,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "129532/142433",
+                "139148/142433"
+              ],
+              "original_counts": [
+                129532,
+                3285,
+                9616,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "16199/17734",
+                "19911/20267"
+              ],
+              "original_counts": [
+                129592,
+                2492,
+                9785,
+                0,
+                3,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                145743,
+                2,
+                100721,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "14520/15349",
+                "168272/168839"
+              ],
+              "matched_intersection": [
+                "116027/123233",
+                "242973/246466"
+              ],
+              "original_bracket": [
+                "116027/123233",
+                "242973/246466"
+              ],
+              "original_counts": [
+                232054,
+                3493,
+                10919,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "102462/104597",
+                "51798/52297"
+              ],
+              "original_counts": [
+                102462,
+                998,
+                1134,
+                0,
+                3,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "102457/103715",
+                "103591/103715"
+              ],
+              "original_counts": [
+                102457,
+                124,
+                1134,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "independent_counts": [
+                0,
+                15649,
+                230825,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "26773/246474",
+                "65273/82158"
+              ],
+              "original_counts": [
+                26773,
+                50655,
+                169046,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                0,
+                15638,
+                228532,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "26773/244170",
+                "21541/27130"
+              ],
+              "original_counts": [
+                26773,
+                50301,
+                167096,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "6224/142433",
+                "100495/142433"
+              ],
+              "original_counts": [
+                6224,
+                41938,
+                94271,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "389/8867",
+                "100690/141869"
+              ],
+              "original_counts": [
+                6224,
+                41179,
+                94466,
+                0,
+                3,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                0,
+                15641,
+                230825,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "818/15349",
+                "79302/168839"
+              ],
+              "matched_intersection": [
+                "26773/246466",
+                "195819/246466"
+              ],
+              "original_bracket": [
+                "26773/246466",
+                "195819/246466"
+              ],
+              "original_counts": [
+                26773,
+                50647,
+                169046,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "20549/104597",
+                "95129/104594"
+              ],
+              "original_counts": [
+                20549,
+                9465,
+                74580,
+                0,
+                3,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "20549/103715",
+                "95124/103715"
+              ],
+              "original_counts": [
+                20549,
+                8591,
+                74575,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "phase_diagnostics": {
+          "cross": {
+            "known": 244170,
+            "possible": 244170
+          },
+          "ph": {
+            "known": 246466,
+            "possible": 246466
+          },
+          "pos": {
+            "known": 8,
+            "possible": 8
+          }
+        },
+        "rows_by_chain": [
+          21000,
+          21409,
+          21124,
+          20784
+        ],
+        "total_weight": 246474
+      }
+    },
+    "pantheonplus": {
+      "T0": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "independent_counts": [
+                375107,
+                194,
+                254,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "374303/375555",
+                "125154/125185"
+              ],
+              "original_counts": [
+                374303,
+                93,
+                1159,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                374330,
+                101,
+                254,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "373526/374685",
+                "1"
+              ],
+              "original_counts": [
+                373526,
+                0,
+                1159,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "112663/113223",
+                "1"
+              ],
+              "original_counts": [
+                225326,
+                0,
+                1120,
+                57,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "223327/223395",
+                "1"
+              ],
+              "original_counts": [
+                223327,
+                0,
+                68,
+                21,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                375107,
+                101,
+                254,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "283466/284095",
+                "1"
+              ],
+              "matched_intersection": [
+                "375107/375462",
+                "375361/375462"
+              ],
+              "original_bracket": [
+                "374303/375462",
+                "1"
+              ],
+              "original_counts": [
+                374303,
+                0,
+                1159,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "150955/152046",
+                "1"
+              ],
+              "original_counts": [
+                150955,
+                0,
+                1091,
+                21,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "29763/29764",
+                "1"
+              ],
+              "original_counts": [
+                148815,
+                0,
+                5,
+                57,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "independent_counts": [
+                367065,
+                788,
+                7702,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "364658/375555",
+                "371248/375555"
+              ],
+              "original_counts": [
+                364658,
+                4307,
+                6590,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                366388,
+                695,
+                7602,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "72808/74937",
+                "370471/374685"
+              ],
+              "original_counts": [
+                364040,
+                4214,
+                6431,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "216479/226447",
+                "74162/75501"
+              ],
+              "original_counts": [
+                216479,
+                4017,
+                5950,
+                56,
+                0,
+                1
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "216479/223416",
+                "20226/20309"
+              ],
+              "original_counts": [
+                216479,
+                913,
+                6003,
+                0,
+                17,
+                4
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                367065,
+                695,
+                7702,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "273921/284095",
+                "281144/284095"
+              ],
+              "matched_intersection": [
+                "13595/13906",
+                "185624/187731"
+              ],
+              "original_bracket": [
+                "182329/187731",
+                "185624/187731"
+              ],
+              "original_counts": [
+                364658,
+                4214,
+                6590,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "49393/50689",
+                "74383/76025"
+              ],
+              "original_counts": [
+                148179,
+                3284,
+                583,
+                0,
+                17,
+                4
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "148069/148821",
+                "148708/148877"
+              ],
+              "original_counts": [
+                148069,
+                169,
+                582,
+                56,
+                0,
+                1
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "independent_counts": [
+                325959,
+                2051,
+                47545,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "345032/375555",
+                "363251/375555"
+              ],
+              "original_counts": [
+                345032,
+                12304,
+                18219,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                325653,
+                1958,
+                47074,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "344578/374685",
+                "362567/374685"
+              ],
+              "original_counts": [
+                344578,
+                12118,
+                17989,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "200101/226447",
+                "107718/113251"
+              ],
+              "original_counts": [
+                200101,
+                11066,
+                15279,
+                56,
+                1,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "200101/223416",
+                "215389/223395"
+              ],
+              "original_counts": [
+                200101,
+                8006,
+                15288,
+                0,
+                21,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                325959,
+                1958,
+                47545,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "212112/284095",
+                "258074/284095"
+              ],
+              "matched_intersection": [
+                "10148/11043",
+                "363251/375462"
+              ],
+              "original_bracket": [
+                "10148/11043",
+                "363251/375462"
+              ],
+              "original_counts": [
+                345032,
+                12211,
+                18219,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "144931/152067",
+                "73931/76023"
+              ],
+              "original_counts": [
+                144931,
+                4184,
+                2931,
+                0,
+                21,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "144821/148821",
+                "36952/37219"
+              ],
+              "original_counts": [
+                144821,
+                1068,
+                2931,
+                56,
+                1,
+                0
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "independent_counts": [
+                371583,
+                400,
+                3572,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "368963/375555",
+                "375181/375555"
+              ],
+              "original_counts": [
+                368963,
+                374,
+                6218,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                370806,
+                307,
+                3572,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "122743/124895",
+                "374404/374685"
+              ],
+              "original_counts": [
+                368229,
+                281,
+                6175,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "10010/10293",
+                "226222/226503"
+              ],
+              "original_counts": [
+                220220,
+                281,
+                5945,
+                57,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "220231/223416",
+                "1"
+              ],
+              "original_counts": [
+                220231,
+                0,
+                3164,
+                0,
+                0,
+                21
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                371583,
+                307,
+                3572,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "56467/56819",
+                "283786/284095"
+              ],
+              "matched_intersection": [
+                "41287/41718",
+                "375155/375462"
+              ],
+              "original_bracket": [
+                "368963/375462",
+                "375181/375462"
+              ],
+              "original_counts": [
+                368963,
+                281,
+                6218,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "148732/152067",
+                "151786/152067"
+              ],
+              "original_counts": [
+                148732,
+                281,
+                3033,
+                0,
+                0,
+                21
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "148621/148820",
+                "1"
+              ],
+              "original_counts": [
+                148621,
+                0,
+                199,
+                57,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "independent_counts": [
+                196148,
+                479,
+                178928,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "342104/375555",
+                "122059/125185"
+              ],
+              "original_counts": [
+                342104,
+                9378,
+                24073,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                196099,
+                386,
+                178200,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "113889/124895",
+                "73085/74937"
+              ],
+              "original_counts": [
+                341667,
+                9260,
+                23758,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "15132/17419",
+                "217391/226503"
+              ],
+              "original_counts": [
+                196716,
+                9112,
+                20618,
+                56,
+                0,
+                1
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "16393/18618",
+                "217387/223395"
+              ],
+              "original_counts": [
+                196716,
+                6008,
+                20671,
+                0,
+                21,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                196148,
+                386,
+                178928,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "50759/56819",
+                "278232/284095"
+              ],
+              "matched_intersection": [
+                "171052/187731",
+                "122059/125154"
+              ],
+              "original_bracket": [
+                "171052/187731",
+                "122059/125154"
+              ],
+              "original_counts": [
+                342104,
+                9285,
+                24073,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "145388/152067",
+                "74395/76023"
+              ],
+              "original_counts": [
+                145388,
+                3256,
+                3402,
+                0,
+                21,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "48426/49607",
+                "148706/148877"
+              ],
+              "original_counts": [
+                145278,
+                171,
+                3371,
+                56,
+                0,
+                1
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "independent_counts": [
+                0,
+                49762,
+                325793,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "8069/125185",
+                "79959/125185"
+              ],
+              "original_counts": [
+                24207,
+                135678,
+                215670,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                0,
+                49649,
+                325036,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "8061/124895",
+                "239182/374685"
+              ],
+              "original_counts": [
+                24183,
+                135503,
+                214999,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "4877/226503",
+                "60109/113251"
+              ],
+              "original_counts": [
+                4877,
+                106284,
+                115285,
+                0,
+                1,
+                56
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "4877/223416",
+                "40073/74465"
+              ],
+              "original_counts": [
+                4877,
+                103176,
+                115342,
+                0,
+                21,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                0,
+                49669,
+                325793,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "1068/40585",
+                "86278/284095"
+              ],
+              "matched_intersection": [
+                "8069/125154",
+                "26653/41718"
+              ],
+              "original_bracket": [
+                "8069/125154",
+                "26653/41718"
+              ],
+              "original_counts": [
+                24207,
+                135585,
+                215670,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                93,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "19330/152067",
+                "19943/25341"
+              ],
+              "original_counts": [
+                19330,
+                32388,
+                100328,
+                0,
+                21,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "19330/148877",
+                "8547/10634"
+              ],
+              "original_counts": [
+                19330,
+                29218,
+                100272,
+                0,
+                1,
+                56
+              ]
+            }
+          }
+        },
+        "phase_diagnostics": {
+          "cross": {
+            "known": 374685,
+            "possible": 374685
+          },
+          "ph": {
+            "known": 375462,
+            "possible": 375462
+          },
+          "pos": {
+            "known": 93,
+            "possible": 93
+          }
+        },
+        "rows_by_chain": [
+          32837,
+          32676,
+          32486,
+          32400
+        ],
+        "total_weight": 375555
+      },
+      "T30": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "independent_counts": [
+                264830,
+                117,
+                156,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "264311/265103",
+                "265050/265103"
+              ],
+              "original_counts": [
+                264311,
+                53,
+                739,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                264386,
+                64,
+                156,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "263867/264606",
+                "1"
+              ],
+              "original_counts": [
+                263867,
+                0,
+                739,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "5161/5184",
+                "1"
+              ],
+              "original_counts": [
+                159991,
+                0,
+                713,
+                33,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "158630/158673",
+                "1"
+              ],
+              "original_counts": [
+                158630,
+                0,
+                43,
+                12,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                264830,
+                64,
+                156,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "28370/28441",
+                "1"
+              ],
+              "matched_intersection": [
+                "26483/26505",
+                "132493/132525"
+              ],
+              "original_bracket": [
+                "264311/265050",
+                "1"
+              ],
+              "original_counts": [
+                264311,
+                0,
+                739,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "35223/35455",
+                "1"
+              ],
+              "original_counts": [
+                105669,
+                0,
+                696,
+                12,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "104186/104187",
+                "1"
+              ],
+              "original_counts": [
+                104186,
+                0,
+                1,
+                33,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "independent_counts": [
+                259390,
+                508,
+                5205,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "257734/265103",
+                "262244/265103"
+              ],
+              "original_counts": [
+                257734,
+                2859,
+                4510,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                259001,
+                455,
+                5150,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "257377/264606",
+                "130900/132303"
+              ],
+              "original_counts": [
+                257377,
+                2806,
+                4423,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "76963/80352",
+                "52681/53579"
+              ],
+              "original_counts": [
+                153926,
+                2694,
+                4084,
+                33,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "153926/158685",
+                "158061/158677"
+              ],
+              "original_counts": [
+                153926,
+                616,
+                4131,
+                0,
+                8,
+                4
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                259390,
+                455,
+                5205,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "11266/11711",
+                "196855/199087"
+              ],
+              "matched_intersection": [
+                "25939/26505",
+                "131122/132525"
+              ],
+              "original_bracket": [
+                "4157/4275",
+                "131122/132525"
+              ],
+              "original_counts": [
+                257734,
+                2806,
+                4510,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "103808/106377",
+                "104187/106369"
+              ],
+              "original_counts": [
+                103808,
+                2182,
+                375,
+                0,
+                8,
+                4
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "103721/104187",
+                "104129/104220"
+              ],
+              "original_counts": [
+                103721,
+                91,
+                375,
+                33,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "independent_counts": [
+                230924,
+                1471,
+                32708,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "244318/265103",
+                "256771/265103"
+              ],
+              "original_counts": [
+                244318,
+                8332,
+                12453,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                230753,
+                1418,
+                32435,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "244079/264606",
+                "128188/132303"
+              ],
+              "original_counts": [
+                244079,
+                8230,
+                12297,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "142829/160704",
+                "153199/160737"
+              ],
+              "original_counts": [
+                142829,
+                7538,
+                10337,
+                33,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "142829/158685",
+                "153175/158673"
+              ],
+              "original_counts": [
+                142829,
+                5498,
+                10346,
+                0,
+                12,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                230924,
+                1418,
+                32708,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "148173/199087",
+                "180318/199087"
+              ],
+              "matched_intersection": [
+                "122159/132525",
+                "256771/265050"
+              ],
+              "original_bracket": [
+                "122159/132525",
+                "256771/265050"
+              ],
+              "original_counts": [
+                244318,
+                8279,
+                12453,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "101489/106377",
+                "34532/35455"
+              ],
+              "original_counts": [
+                101489,
+                2769,
+                2107,
+                0,
+                12,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "101402/104187",
+                "17257/17370"
+              ],
+              "original_counts": [
+                101402,
+                678,
+                2107,
+                33,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "independent_counts": [
+                262405,
+                233,
+                2465,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "260722/265103",
+                "264855/265103"
+              ],
+              "original_counts": [
+                260722,
+                248,
+                4133,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                261961,
+                180,
+                2465,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "130148/132303",
+                "88137/88202"
+              ],
+              "original_counts": [
+                260296,
+                195,
+                4115,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "39137/40176",
+                "53514/53579"
+              ],
+              "original_counts": [
+                156548,
+                195,
+                3961,
+                33,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "156559/158685",
+                "1"
+              ],
+              "original_counts": [
+                156559,
+                0,
+                2114,
+                0,
+                0,
+                12
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                262405,
+                180,
+                2465,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "197740/199087",
+                "198865/199087"
+              ],
+              "matched_intersection": [
+                "52481/53010",
+                "17657/17670"
+              ],
+              "original_bracket": [
+                "130361/132525",
+                "17657/17670"
+              ],
+              "original_counts": [
+                260722,
+                195,
+                4133,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "34721/35459",
+                "35394/35459"
+              ],
+              "original_counts": [
+                104163,
+                195,
+                2007,
+                0,
+                0,
+                12
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "34692/34729",
+                "1"
+              ],
+              "original_counts": [
+                104076,
+                0,
+                111,
+                33,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "independent_counts": [
+                139067,
+                312,
+                125724,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "242224/265103",
+                "258611/265103"
+              ],
+              "original_counts": [
+                242224,
+                6492,
+                16387,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                139047,
+                259,
+                125300,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "241987/264606",
+                "43032/44101"
+              ],
+              "original_counts": [
+                241987,
+                6414,
+                16205,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "23395/26784",
+                "154402/160737"
+              ],
+              "original_counts": [
+                140370,
+                6335,
+                13999,
+                33,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "9358/10579",
+                "51478/52891"
+              ],
+              "original_counts": [
+                140370,
+                4239,
+                14064,
+                0,
+                12,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                139067,
+                259,
+                125724,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "177301/199087",
+                "194706/199087"
+              ],
+              "matched_intersection": [
+                "121112/132525",
+                "258611/265050"
+              ],
+              "original_bracket": [
+                "121112/132525",
+                "258611/265050"
+              ],
+              "original_counts": [
+                242224,
+                6439,
+                16387,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "101854/106377",
+                "104177/106365"
+              ],
+              "original_counts": [
+                101854,
+                2188,
+                2323,
+                0,
+                12,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "101767/104187",
+                "17353/17370"
+              ],
+              "original_counts": [
+                101767,
+                102,
+                2318,
+                33,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "independent_counts": [
+                0,
+                34672,
+                230431,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "17230/265103",
+                "170402/265103"
+              ],
+              "original_counts": [
+                17230,
+                94701,
+                153172,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                0,
+                34599,
+                230007,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "8615/132303",
+                "170017/264606"
+              ],
+              "original_counts": [
+                17230,
+                94589,
+                152787,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "3526/160737",
+                "86245/160737"
+              ],
+              "original_counts": [
+                3526,
+                74492,
+                82686,
+                0,
+                0,
+                33
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "3526/158685",
+                "86263/158673"
+              ],
+              "original_counts": [
+                3526,
+                72410,
+                82737,
+                0,
+                12,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                0,
+                34619,
+                230431,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "5116/199087",
+                "59716/199087"
+              ],
+              "matched_intersection": [
+                "1723/26505",
+                "85201/132525"
+              ],
+              "original_bracket": [
+                "1723/26505",
+                "85201/132525"
+              ],
+              "original_counts": [
+                17230,
+                94648,
+                153172,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                53,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "4568/35459",
+                "84139/106365"
+              ],
+              "original_counts": [
+                13704,
+                22226,
+                70435,
+                0,
+                12,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "1142/8685",
+                "84139/104220"
+              ],
+              "original_counts": [
+                13704,
+                20081,
+                70402,
+                0,
+                0,
+                33
+              ]
+            }
+          }
+        },
+        "phase_diagnostics": {
+          "cross": {
+            "known": 264606,
+            "possible": 264606
+          },
+          "ph": {
+            "known": 265050,
+            "possible": 265050
+          },
+          "pos": {
+            "known": 53,
+            "possible": 53
+          }
+        },
+        "rows_by_chain": [
+          22986,
+          22874,
+          22741,
+          22680
+        ],
+        "total_weight": 265103
+      }
+    },
+    "union3": {
+      "T0": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "independent_counts": [
+                371739,
+                60,
+                73,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "92857/92968",
+                "185909/185936"
+              ],
+              "original_counts": [
+                371428,
+                54,
+                390,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                371591,
+                6,
+                73,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "952/953",
+                "1"
+              ],
+              "original_counts": [
+                371280,
+                0,
+                390,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "215126/215513",
+                "1"
+              ],
+              "original_counts": [
+                215126,
+                0,
+                387,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "214251/214258",
+                "1"
+              ],
+              "original_counts": [
+                214251,
+                0,
+                7,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                371739,
+                6,
+                73,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "306764/306853",
+                "1"
+              ],
+              "matched_intersection": [
+                "371739/371818",
+                "185906/185909"
+              ],
+              "original_bracket": [
+                "185714/185909",
+                "1"
+              ],
+              "original_counts": [
+                371428,
+                0,
+                390,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "157177/157560",
+                "1"
+              ],
+              "original_counts": [
+                157177,
+                0,
+                383,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "52089/52090",
+                "1"
+              ],
+              "original_counts": [
+                156267,
+                0,
+                3,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "independent_counts": [
+                367837,
+                267,
+                3768,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "366749/371872",
+                "11566/11621"
+              ],
+              "original_counts": [
+                366749,
+                1760,
+                3363,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                367712,
+                213,
+                3745,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "122217/123890",
+                "184982/185835"
+              ],
+              "original_counts": [
+                366651,
+                1706,
+                3313,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "210713/215513",
+                "213827/215513"
+              ],
+              "original_counts": [
+                210713,
+                1686,
+                3114,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "210713/214258",
+                "106908/107129"
+              ],
+              "original_counts": [
+                210713,
+                442,
+                3103,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                367837,
+                213,
+                3768,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "303289/306853",
+                "306234/306853"
+              ],
+              "matched_intersection": [
+                "367837/371818",
+                "185056/185909"
+              ],
+              "original_bracket": [
+                "2677/2714",
+                "185056/185909"
+              ],
+              "original_counts": [
+                366749,
+                1706,
+                3363,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "13003/13130",
+                "19537/19695"
+              ],
+              "original_counts": [
+                156036,
+                1264,
+                260,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "78002/78135",
+                "26042/26045"
+              ],
+              "original_counts": [
+                156004,
+                18,
+                248,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "independent_counts": [
+                338589,
+                840,
+                32443,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "352663/371872",
+                "365587/371872"
+              ],
+              "original_counts": [
+                352663,
+                6285,
+                12924,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                338510,
+                786,
+                32374,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "176291/185835",
+                "36548/37167"
+              ],
+              "original_counts": [
+                352582,
+                6190,
+                12898,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "198831/215513",
+                "209792/215513"
+              ],
+              "original_counts": [
+                198831,
+                5721,
+                10961,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "198831/214258",
+                "104895/107129"
+              ],
+              "original_counts": [
+                198831,
+                4468,
+                10959,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                338589,
+                786,
+                32443,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "265140/306853",
+                "295313/306853"
+              ],
+              "matched_intersection": [
+                "352663/371818",
+                "365587/371818"
+              ],
+              "original_bracket": [
+                "352663/371818",
+                "365587/371818"
+              ],
+              "original_counts": [
+                352663,
+                6231,
+                12924,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "19229/19695",
+                "155797/157560"
+              ],
+              "original_counts": [
+                153832,
+                1763,
+                1965,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "15380/15627",
+                "51921/52090"
+              ],
+              "original_counts": [
+                153800,
+                507,
+                1963,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "independent_counts": [
+                370309,
+                212,
+                1351,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "368573/371872",
+                "185833/185936"
+              ],
+              "original_counts": [
+                368573,
+                206,
+                3093,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                370161,
+                158,
+                1351,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "368449/371670",
+                "185759/185835"
+              ],
+              "original_counts": [
+                368449,
+                152,
+                3069,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "212304/215513",
+                "215361/215513"
+              ],
+              "original_counts": [
+                212304,
+                152,
+                3057,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "106152/107129",
+                "1"
+              ],
+              "original_counts": [
+                212304,
+                0,
+                1954,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                370309,
+                158,
+                1351,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "306460/306853",
+                "306818/306853"
+              ],
+              "matched_intersection": [
+                "370309/371818",
+                "185830/185909"
+              ],
+              "original_bracket": [
+                "6247/6302",
+                "185833/185909"
+              ],
+              "original_counts": [
+                368573,
+                152,
+                3093,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "156269/157560",
+                "19676/19695"
+              ],
+              "original_counts": [
+                156269,
+                152,
+                1139,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "52079/52090",
+                "1"
+              ],
+              "original_counts": [
+                156237,
+                0,
+                33,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "independent_counts": [
+                226937,
+                258,
+                144677,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "350477/371872",
+                "183283/185936"
+              ],
+              "original_counts": [
+                350477,
+                5306,
+                16089,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                226928,
+                204,
+                144538,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "350401/371670",
+                "61073/61945"
+              ],
+              "original_counts": [
+                350401,
+                5232,
+                16037,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "196333/215513",
+                "210330/215513"
+              ],
+              "original_counts": [
+                196333,
+                5183,
+                13997,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "196333/214258",
+                "210315/214258"
+              ],
+              "original_counts": [
+                196333,
+                3943,
+                13982,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                226937,
+                204,
+                144677,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "280478/306853",
+                "303320/306853"
+              ],
+              "matched_intersection": [
+                "350477/371818",
+                "183283/185909"
+              ],
+              "original_bracket": [
+                "350477/371818",
+                "183283/185909"
+              ],
+              "original_counts": [
+                350477,
+                5252,
+                16089,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "19268/19695",
+                "156251/157560"
+              ],
+              "original_counts": [
+                154144,
+                1309,
+                2107,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "77056/78135",
+                "52067/52090"
+              ],
+              "original_counts": [
+                154112,
+                69,
+                2089,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "independent_counts": [
+                0,
+                31604,
+                340268,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "31773/371872",
+                "34377/46484"
+              ],
+              "original_counts": [
+                31773,
+                96856,
+                243243,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                0,
+                31540,
+                340130,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "10591/123890",
+                "137444/185835"
+              ],
+              "original_counts": [
+                31773,
+                96782,
+                243115,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "7288/215513",
+                "137918/215513"
+              ],
+              "original_counts": [
+                7288,
+                77595,
+                130630,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "3644/107129",
+                "12537/19478"
+              ],
+              "original_counts": [
+                7288,
+                76351,
+                130619,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                0,
+                31550,
+                340268,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "11815/306853",
+                "108980/306853"
+              ],
+              "matched_intersection": [
+                "31773/371818",
+                "137508/185909"
+              ],
+              "original_bracket": [
+                "31773/371818",
+                "137508/185909"
+              ],
+              "original_counts": [
+                31773,
+                96802,
+                243243,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                54,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "4897/31512",
+                "45703/52520"
+              ],
+              "original_counts": [
+                24485,
+                20451,
+                112624,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "4897/31254",
+                "68542/78135"
+              ],
+              "original_counts": [
+                24485,
+                19186,
+                112599,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "phase_diagnostics": {
+          "cross": {
+            "known": 371670,
+            "possible": 371670
+          },
+          "ph": {
+            "known": 371818,
+            "possible": 371818
+          },
+          "pos": {
+            "known": 54,
+            "possible": 54
+          }
+        },
+        "rows_by_chain": [
+          32414,
+          32111,
+          32156,
+          32800
+        ],
+        "total_weight": 371872
+      },
+      "T30": {
+        "grid": {
+          "C1_0.04": {
+            "all": {
+              "independent_counts": [
+                262083,
+                12,
+                69,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "130957/131082",
+                "21846/21847"
+              ],
+              "original_counts": [
+                261914,
+                12,
+                238,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                262026,
+                0,
+                69,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "261857/262095",
+                "1"
+              ],
+              "original_counts": [
+                261857,
+                0,
+                238,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "151045/151282",
+                "1"
+              ],
+              "original_counts": [
+                151045,
+                0,
+                237,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "150489/150491",
+                "1"
+              ],
+              "original_counts": [
+                150489,
+                0,
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                262083,
+                0,
+                69,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "71357/71378",
+                "1"
+              ],
+              "matched_intersection": [
+                "87361/87384",
+                "1"
+              ],
+              "original_bracket": [
+                "130957/131076",
+                "1"
+              ],
+              "original_counts": [
+                261914,
+                0,
+                238,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "111425/111661",
+                "1"
+              ],
+              "original_counts": [
+                111425,
+                0,
+                236,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "110835/110836",
+                "1"
+              ],
+              "original_counts": [
+                110835,
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.08": {
+            "all": {
+              "independent_counts": [
+                259592,
+                90,
+                2482,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "64720/65541",
+                "261101/262164"
+              ],
+              "original_counts": [
+                258880,
+                1063,
+                2221,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                259535,
+                78,
+                2482,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "51767/52419",
+                "261044/262095"
+              ],
+              "original_counts": [
+                258835,
+                1051,
+                2209,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "74094/75641",
+                "75117/75641"
+              ],
+              "original_counts": [
+                148188,
+                1048,
+                2046,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "148188/150491",
+                "150234/150491"
+              ],
+              "original_counts": [
+                148188,
+                257,
+                2046,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                259592,
+                78,
+                2482,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "70533/71378",
+                "213673/214134"
+              ],
+              "matched_intersection": [
+                "32449/32769",
+                "261101/262152"
+              ],
+              "original_bracket": [
+                "32360/32769",
+                "261101/262152"
+              ],
+              "original_counts": [
+                258880,
+                1051,
+                2221,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "110692/111661",
+                "110867/111661"
+              ],
+              "original_counts": [
+                110692,
+                794,
+                175,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "2515/2519",
+                "110835/110836"
+              ],
+              "original_counts": [
+                110660,
+                1,
+                175,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "C1_0.10": {
+            "all": {
+              "independent_counts": [
+                239054,
+                497,
+                22613,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "41473/43694",
+                "86015/87388"
+              ],
+              "original_counts": [
+                248838,
+                4119,
+                9207,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                239013,
+                485,
+                22597,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "49759/52419",
+                "17200/17473"
+              ],
+              "original_counts": [
+                248795,
+                4095,
+                9205,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "69895/75641",
+                "147515/151282"
+              ],
+              "original_counts": [
+                139790,
+                3767,
+                7725,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "139790/150491",
+                "147515/150491"
+              ],
+              "original_counts": [
+                139790,
+                2976,
+                7725,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                239054,
+                485,
+                22613,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "184579/214134",
+                "205949/214134"
+              ],
+              "matched_intersection": [
+                "41473/43692",
+                "86015/87384"
+              ],
+              "original_bracket": [
+                "41473/43692",
+                "86015/87384"
+              ],
+              "original_counts": [
+                248838,
+                4107,
+                9207,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "109048/111661",
+                "110530/111661"
+              ],
+              "original_counts": [
+                109048,
+                1131,
+                1482,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "27254/27709",
+                "55249/55418"
+              ],
+              "original_counts": [
+                109016,
+                338,
+                1482,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.04": {
+            "all": {
+              "independent_counts": [
+                261201,
+                90,
+                873,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "43335/43694",
+                "262039/262164"
+              ],
+              "original_counts": [
+                260010,
+                125,
+                2029,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                261144,
+                78,
+                873,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "86651/87365",
+                "261982/262095"
+              ],
+              "original_counts": [
+                259953,
+                113,
+                2029,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "74577/75641",
+                "151169/151282"
+              ],
+              "original_counts": [
+                149154,
+                113,
+                2015,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "149154/150491",
+                "1"
+              ],
+              "original_counts": [
+                149154,
+                0,
+                1337,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                261201,
+                78,
+                873,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "71273/71378",
+                "35687/35689"
+              ],
+              "matched_intersection": [
+                "87067/87384",
+                "262039/262152"
+              ],
+              "original_bracket": [
+                "14445/14564",
+                "262039/262152"
+              ],
+              "original_counts": [
+                260010,
+                113,
+                2029,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "110856/111661",
+                "111548/111661"
+              ],
+              "original_counts": [
+                110856,
+                113,
+                692,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "27706/27709",
+                "1"
+              ],
+              "original_counts": [
+                110824,
+                0,
+                12,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.06": {
+            "all": {
+              "independent_counts": [
+                160514,
+                136,
+                101514,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "8834/9363",
+                "43091/43694"
+              ],
+              "original_counts": [
+                247352,
+                3618,
+                11194,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                160505,
+                124,
+                101466,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "82438/87365",
+                "86167/87365"
+              ],
+              "original_counts": [
+                247314,
+                3594,
+                11187,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "69039/75641",
+                "147719/151282"
+              ],
+              "original_counts": [
+                138078,
+                3563,
+                9641,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "138078/150491",
+                "13429/13681"
+              ],
+              "original_counts": [
+                138078,
+                2772,
+                9641,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                160514,
+                124,
+                101514,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "195581/214134",
+                "2377/2406"
+              ],
+              "matched_intersection": [
+                "30919/32769",
+                "43091/43692"
+              ],
+              "original_bracket": [
+                "30919/32769",
+                "43091/43692"
+              ],
+              "original_counts": [
+                247352,
+                3606,
+                11194,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "9934/10151",
+                "110827/111661"
+              ],
+              "original_counts": [
+                109274,
+                834,
+                1553,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "54621/55418",
+                "110793/110836"
+              ],
+              "original_counts": [
+                109242,
+                43,
+                1551,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "U_0.08": {
+            "all": {
+              "independent_counts": [
+                0,
+                22324,
+                239840,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "7663/87388",
+                "48574/65541"
+              ],
+              "original_counts": [
+                22989,
+                67868,
+                171307,
+                0,
+                0,
+                0
+              ]
+            },
+            "cross": {
+              "independent_counts": [
+                0,
+                22312,
+                239783,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "7663/87365",
+                "194251/262095"
+              ],
+              "original_counts": [
+                22989,
+                67844,
+                171262,
+                0,
+                0,
+                0
+              ]
+            },
+            "end-attached": {
+              "independent_counts": null,
+              "original_bracket": [
+                "2691/75641",
+                "97155/151282"
+              ],
+              "original_counts": [
+                5382,
+                54127,
+                91773,
+                0,
+                0,
+                0
+              ]
+            },
+            "long": {
+              "independent_counts": null,
+              "original_bracket": [
+                "5382/150491",
+                "97155/150491"
+              ],
+              "original_counts": [
+                5382,
+                53336,
+                91773,
+                0,
+                0,
+                0
+              ]
+            },
+            "ph": {
+              "independent_counts": [
+                0,
+                22312,
+                239840,
+                0,
+                0,
+                0
+              ],
+              "matched_cpl_bracket": [
+                "8155/214134",
+                "25193/71378"
+              ],
+              "matched_intersection": [
+                "7663/87384",
+                "24287/32769"
+              ],
+              "original_bracket": [
+                "7663/87384",
+                "24287/32769"
+              ],
+              "original_counts": [
+                22989,
+                67856,
+                171307,
+                0,
+                0,
+                0
+              ]
+            },
+            "pos": {
+              "independent_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ],
+              "original_bracket": [
+                "0",
+                "0"
+              ],
+              "original_counts": [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "short": {
+              "independent_counts": null,
+              "original_bracket": [
+                "17607/111661",
+                "8831/10151"
+              ],
+              "original_counts": [
+                17607,
+                14520,
+                79534,
+                0,
+                0,
+                0
+              ]
+            },
+            "strictly-interior": {
+              "independent_counts": null,
+              "original_bracket": [
+                "17607/110836",
+                "24282/27709"
+              ],
+              "original_counts": [
+                17607,
+                13708,
+                79521,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "phase_diagnostics": {
+          "cross": {
+            "known": 262095,
+            "possible": 262095
+          },
+          "ph": {
+            "known": 262152,
+            "possible": 262152
+          },
+          "pos": {
+            "known": 12,
+            "possible": 12
+          }
+        },
+        "rows_by_chain": [
+          22690,
+          22478,
+          22510,
+          22960
+        ],
+        "total_weight": 262164
+      }
+    }
+  },
+  "count_order": [
+    "excluded",
+    "compatible",
+    "unresolved",
+    "optional_excluded",
+    "optional_compatible",
+    "optional_unresolved"
+  ],
+  "source_output_sha256": {
+    "independent": "0bffdd03c86a6f1a09526231d7f7f003cd152405c19dab80e5c37d4f06edbbcd",
+    "original": "0e599f1851081f80ac31da3865ad85ffcae8ece185eb25cfc24cc9af6680c866"
+  }
+}

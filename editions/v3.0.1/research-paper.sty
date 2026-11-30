@@ -1,0 +1,38 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{research-paper}[2026/11/30 Erno Pirinen research manuscript style]
+% Use with the standard 11pt article class and Computer Modern or its Latin Modern equivalent.
+\RequirePackage{geometry}
+\geometry{a4paper,textwidth=170mm,top=23mm,bottom=24mm,footskip=11mm}
+\RequirePackage{amsmath,amssymb,amsthm}
+\RequirePackage{hyperref}
+\hypersetup{hidelinks,bookmarksnumbered=true,pdfdisplaydoctitle}
+\AtBeginDocument{\urlstyle{same}}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\renewcommand{\topfraction}{.90}
+\renewcommand{\bottomfraction}{.82}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.72}
+\setlength{\textfloatsep}{13pt plus 3pt minus 2pt}
+\setlength{\intextsep}{11pt plus 3pt minus 2pt}
+\setlength{\abovecaptionskip}{6pt}
+\setlength{\emergencystretch}{1.7em}
+\raggedbottom
+\newcommand{\ResearchTitle}[4]{%
+  \begin{center}
+    {\LARGE\bfseries #1\par}
+    \if\relax\detokenize{#2}\relax\else
+      \vspace{5pt}{\large #2\par}
+    \fi
+    \vspace{13pt}{\large \href{https://ernopirinen.com/contact/}{#3}\par}
+    \vspace{3pt}{\small #4\par}
+  \end{center}}
+% The end hook runs inside the abstract, before the class closes its quotation.
+% Inherit that paragraph's measure, while suppressing the first-line indent.
+\AddToHook{env/abstract/end}{%
+  \par\smallskip\vspace{6pt}
+  \begingroup\small
+  \noindent AI systems contributed to the analysis and writing. See the \hyperlink{research-ai-use}{AI Use Disclosure} for their roles.\par
+  \endgroup\vspace{6pt}
+}
+\newcommand{\ResearchDisclosure}{\hypertarget{research-ai-use}{}\section*{AI Use Disclosure}}

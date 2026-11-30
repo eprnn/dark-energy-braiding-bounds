@@ -1,0 +1,377 @@
+family	selection	trim	knots	method	amplitude_class	cap	population	population_rows	integer_weight	lower_fraction	upper_fraction
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.02	phantom	100792	284095	8105/8117	1
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.04	phantom	100792	284095	56467/56819	283786/284095
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.05	phantom	100792	284095	276706/284095	283786/284095
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.06	phantom	100792	284095	50759/56819	278232/284095
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.08	phantom	100792	284095	1068/40585	86278/284095
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.10	phantom	100792	284095	0	0
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.02	phantom	100792	284095	56768/56819	1
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.04	phantom	100792	284095	283466/284095	1
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.05	phantom	100792	284095	283071/284095	1
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.06	phantom	100792	284095	282143/284095	283791/284095
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.08	phantom	100792	284095	273921/284095	281144/284095
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.10	phantom	100792	284095	212112/284095	258074/284095
+flat_cpl	pantheonplus	T0		per_background_baseline	U	0.04	phantom	100792	284095	56467/56819	282458/284095
+smooth_bin	pantheonplus	T0		marginal_intersection	U	0.04	phantom		375462	41287/41718	375155/375462
+smooth_bin	pantheonplus	T0		marginal_intersection	U	0.06	phantom		375462	171052/187731	122059/125154
+smooth_bin	pantheonplus	T0		marginal_intersection	U	0.08	phantom		375462	8069/125154	26653/41718
+smooth_bin	pantheonplus	T0		marginal_intersection	C1	0.04	phantom		375462	375107/375462	375361/375462
+smooth_bin	pantheonplus	T0		marginal_intersection	C1	0.08	phantom		375462	13595/13906	185624/187731
+smooth_bin	pantheonplus	T0		marginal_intersection	C1	0.10	phantom		375462	10148/11043	363251/375462
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.02	all	100918	284415	56735/56883	56819/56883
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.04	all	100918	284415	56467/56883	283786/284415
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.05	all	100918	284415	276706/284415	283786/284415
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.06	all	100918	284415	50759/56883	92744/94805
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.08	all	100918	284415	2492/94805	86278/284415
+flat_cpl	pantheonplus	T0		common_profile_sweep	U	0.10	all	100918	284415	0	0
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.02	all	100918	284415	56768/56883	56819/56883
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.04	all	100918	284415	283466/284415	56819/56883
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.05	all	100918	284415	94357/94805	56819/56883
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.06	all	100918	284415	282143/284415	94597/94805
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.08	all	100918	284415	91307/94805	281144/284415
+flat_cpl	pantheonplus	T0		common_profile_sweep	C1	0.10	all	100918	284415	70704/94805	258074/284415
+flat_cpl	pantheonplus	T0		per_background_baseline	U	0.04	all	100918	284415	56467/56883	282458/284415
+smooth_bin	pantheonplus	T0		marginal_intersection	U	0.04	all	130399	375555	123861/125185	75031/75111
+smooth_bin	pantheonplus	T0		marginal_intersection	U	0.06	all	130399	375555	342104/375555	122059/125185
+smooth_bin	pantheonplus	T0		marginal_intersection	U	0.08	all	130399	375555	8069/125185	79959/125185
+smooth_bin	pantheonplus	T0		marginal_intersection	C1	0.04	all	130399	375555	375107/375555	375361/375555
+smooth_bin	pantheonplus	T0		marginal_intersection	C1	0.08	all	130399	375555	24471/25037	371248/375555
+smooth_bin	pantheonplus	T0		marginal_intersection	C1	0.10	all	130399	375555	345032/375555	363251/375555
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.02	phantom	70549	199087	198774/199087	1
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.04	phantom	70549	199087	197740/199087	198865/199087
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.05	phantom	70549	199087	193616/199087	198865/199087
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.06	phantom	70549	199087	177301/199087	194706/199087
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.08	phantom	70549	199087	5116/199087	59716/199087
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.10	phantom	70549	199087	0	0
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.02	phantom	70549	199087	4059/4063	1
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.04	phantom	70549	199087	28370/28441	1
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.05	phantom	70549	199087	198290/199087	1
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.06	phantom	70549	199087	197571/199087	198810/199087
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.08	phantom	70549	199087	11266/11711	196855/199087
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.10	phantom	70549	199087	148173/199087	180318/199087
+flat_cpl	pantheonplus	T30		per_background_baseline	U	0.04	phantom	70549	199087	197740/199087	197826/199087
+smooth_bin	pantheonplus	T30		marginal_intersection	U	0.04	phantom		265050	52481/53010	17657/17670
+smooth_bin	pantheonplus	T30		marginal_intersection	U	0.06	phantom		265050	121112/132525	258611/265050
+smooth_bin	pantheonplus	T30		marginal_intersection	U	0.08	phantom		265050	1723/26505	85201/132525
+smooth_bin	pantheonplus	T30		marginal_intersection	C1	0.04	phantom		265050	26483/26505	132493/132525
+smooth_bin	pantheonplus	T30		marginal_intersection	C1	0.08	phantom		265050	25939/26505	131122/132525
+smooth_bin	pantheonplus	T30		marginal_intersection	C1	0.10	phantom		265050	122159/132525	256771/265050
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.02	all	70644	199337	198774/199337	199087/199337
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.04	all	70644	199337	197740/199337	198865/199337
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.05	all	70644	199337	193616/199337	198865/199337
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.06	all	70644	199337	177301/199337	194706/199337
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.08	all	70644	199337	5116/199337	59716/199337
+flat_cpl	pantheonplus	T30		common_profile_sweep	U	0.10	all	70644	199337	0	0
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.02	all	70644	199337	198891/199337	199087/199337
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.04	all	70644	199337	198590/199337	199087/199337
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.05	all	70644	199337	198290/199337	199087/199337
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.06	all	70644	199337	197571/199337	198810/199337
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.08	all	70644	199337	191522/199337	196855/199337
+flat_cpl	pantheonplus	T30		common_profile_sweep	C1	0.10	all	70644	199337	148173/199337	180318/199337
+flat_cpl	pantheonplus	T30		per_background_baseline	U	0.04	all	70644	199337	197740/199337	197826/199337
+smooth_bin	pantheonplus	T30		marginal_intersection	U	0.04	all	91281	265103	262405/265103	264855/265103
+smooth_bin	pantheonplus	T30		marginal_intersection	U	0.06	all	91281	265103	242224/265103	258611/265103
+smooth_bin	pantheonplus	T30		marginal_intersection	U	0.08	all	91281	265103	17230/265103	170402/265103
+smooth_bin	pantheonplus	T30		marginal_intersection	C1	0.04	all	91281	265103	264830/265103	264986/265103
+smooth_bin	pantheonplus	T30		marginal_intersection	C1	0.08	all	91281	265103	259390/265103	262244/265103
+smooth_bin	pantheonplus	T30		marginal_intersection	C1	0.10	all	91281	265103	244318/265103	256771/265103
+flat_cpl	union3	T0		common_profile_sweep	U	0.02	phantom	108709	306853	306801/306853	1
+flat_cpl	union3	T0		common_profile_sweep	U	0.04	phantom	108709	306853	306460/306853	306818/306853
+flat_cpl	union3	T0		common_profile_sweep	U	0.05	phantom	108709	306853	303010/306853	306818/306853
+flat_cpl	union3	T0		common_profile_sweep	U	0.06	phantom	108709	306853	280478/306853	303320/306853
+flat_cpl	union3	T0		common_profile_sweep	U	0.08	phantom	108709	306853	11815/306853	108980/306853
+flat_cpl	union3	T0		common_profile_sweep	U	0.10	phantom	108709	306853	0	0
+flat_cpl	union3	T0		common_profile_sweep	C1	0.02	phantom	108709	306853	306828/306853	1
+flat_cpl	union3	T0		common_profile_sweep	C1	0.04	phantom	108709	306853	306764/306853	1
+flat_cpl	union3	T0		common_profile_sweep	C1	0.05	phantom	108709	306853	306652/306853	1
+flat_cpl	union3	T0		common_profile_sweep	C1	0.06	phantom	108709	306853	306452/306853	306762/306853
+flat_cpl	union3	T0		common_profile_sweep	C1	0.08	phantom	108709	306853	303289/306853	306234/306853
+flat_cpl	union3	T0		common_profile_sweep	C1	0.10	phantom	108709	306853	265140/306853	295313/306853
+flat_cpl	union3	T0		per_background_baseline	U	0.04	phantom	108709	306853	306460/306853	306481/306853
+smooth_bin	union3	T0		marginal_intersection	U	0.04	phantom		371818	370309/371818	185830/185909
+smooth_bin	union3	T0		marginal_intersection	U	0.06	phantom		371818	350477/371818	183283/185909
+smooth_bin	union3	T0		marginal_intersection	U	0.08	phantom		371818	31773/371818	137508/185909
+smooth_bin	union3	T0		marginal_intersection	C1	0.04	phantom		371818	371739/371818	185906/185909
+smooth_bin	union3	T0		marginal_intersection	C1	0.08	phantom		371818	367837/371818	185056/185909
+smooth_bin	union3	T0		marginal_intersection	C1	0.10	phantom		371818	352663/371818	365587/371818
+flat_cpl	union3	T0		common_profile_sweep	U	0.02	all	108724	306890	306801/306890	306853/306890
+flat_cpl	union3	T0		common_profile_sweep	U	0.04	all	108724	306890	30646/30689	153409/153445
+flat_cpl	union3	T0		common_profile_sweep	U	0.05	all	108724	306890	30301/30689	153409/153445
+flat_cpl	union3	T0		common_profile_sweep	U	0.06	all	108724	306890	140239/153445	30332/30689
+flat_cpl	union3	T0		common_profile_sweep	U	0.08	all	108724	306890	2363/61378	10898/30689
+flat_cpl	union3	T0		common_profile_sweep	U	0.10	all	108724	306890	0	0
+flat_cpl	union3	T0		common_profile_sweep	C1	0.02	all	108724	306890	153414/153445	306853/306890
+flat_cpl	union3	T0		common_profile_sweep	C1	0.04	all	108724	306890	153382/153445	306853/306890
+flat_cpl	union3	T0		common_profile_sweep	C1	0.05	all	108724	306890	153326/153445	306853/306890
+flat_cpl	union3	T0		common_profile_sweep	C1	0.06	all	108724	306890	153226/153445	153381/153445
+flat_cpl	union3	T0		common_profile_sweep	C1	0.08	all	108724	306890	303289/306890	153117/153445
+flat_cpl	union3	T0		common_profile_sweep	C1	0.10	all	108724	306890	26514/30689	295313/306890
+flat_cpl	union3	T0		per_background_baseline	U	0.04	all	108724	306890	30646/30689	306481/306890
+smooth_bin	union3	T0		marginal_intersection	U	0.04	all	129481	371872	370309/371872	92915/92968
+smooth_bin	union3	T0		marginal_intersection	U	0.06	all	129481	371872	350477/371872	183283/185936
+smooth_bin	union3	T0		marginal_intersection	U	0.08	all	129481	371872	31773/371872	34377/46484
+smooth_bin	union3	T0		marginal_intersection	C1	0.04	all	129481	371872	371739/371872	92953/92968
+smooth_bin	union3	T0		marginal_intersection	C1	0.08	all	129481	371872	367837/371872	11566/11621
+smooth_bin	union3	T0		marginal_intersection	C1	0.10	all	129481	371872	352663/371872	365587/371872
+flat_cpl	union3	T30		common_profile_sweep	U	0.02	phantom	76103	214134	71369/71378	1
+flat_cpl	union3	T30		common_profile_sweep	U	0.04	phantom	76103	214134	71273/71378	35687/35689
+flat_cpl	union3	T30		common_profile_sweep	U	0.05	phantom	76103	214134	211393/214134	35687/35689
+flat_cpl	union3	T30		common_profile_sweep	U	0.06	phantom	76103	214134	195581/214134	2377/2406
+flat_cpl	union3	T30		common_profile_sweep	U	0.08	phantom	76103	214134	8155/214134	25193/71378
+flat_cpl	union3	T30		common_profile_sweep	U	0.10	phantom	76103	214134	0	0
+flat_cpl	union3	T30		common_profile_sweep	C1	0.02	phantom	76103	214134	71377/71378	1
+flat_cpl	union3	T30		common_profile_sweep	C1	0.04	phantom	76103	214134	71357/71378	1
+flat_cpl	union3	T30		common_profile_sweep	C1	0.05	phantom	76103	214134	213971/214134	1
+flat_cpl	union3	T30		common_profile_sweep	C1	0.06	phantom	76103	214134	106907/107067	71353/71378
+flat_cpl	union3	T30		common_profile_sweep	C1	0.08	phantom	76103	214134	70533/71378	213673/214134
+flat_cpl	union3	T30		common_profile_sweep	C1	0.10	phantom	76103	214134	184579/214134	205949/214134
+flat_cpl	union3	T30		per_background_baseline	U	0.04	phantom	76103	214134	71273/71378	35639/35689
+smooth_bin	union3	T30		marginal_intersection	U	0.04	phantom		262152	87067/87384	262039/262152
+smooth_bin	union3	T30		marginal_intersection	U	0.06	phantom		262152	30919/32769	43091/43692
+smooth_bin	union3	T30		marginal_intersection	U	0.08	phantom		262152	7663/87384	24287/32769
+smooth_bin	union3	T30		marginal_intersection	C1	0.04	phantom		262152	87361/87384	1
+smooth_bin	union3	T30		marginal_intersection	C1	0.08	phantom		262152	32449/32769	261101/262152
+smooth_bin	union3	T30		marginal_intersection	C1	0.10	phantom		262152	41473/43692	86015/87384
+flat_cpl	union3	T30		common_profile_sweep	U	0.02	all	76109	214149	71369/71383	71378/71383
+flat_cpl	union3	T30		common_profile_sweep	U	0.04	all	76109	214149	71273/71383	71374/71383
+flat_cpl	union3	T30		common_profile_sweep	U	0.05	all	76109	214149	16261/16473	71374/71383
+flat_cpl	union3	T30		common_profile_sweep	U	0.06	all	76109	214149	195581/214149	211553/214149
+flat_cpl	union3	T30		common_profile_sweep	U	0.08	all	76109	214149	8155/214149	25193/71383
+flat_cpl	union3	T30		common_profile_sweep	U	0.10	all	76109	214149	0	0
+flat_cpl	union3	T30		common_profile_sweep	C1	0.02	all	76109	214149	71377/71383	71378/71383
+flat_cpl	union3	T30		common_profile_sweep	C1	0.04	all	76109	214149	5489/5491	71378/71383
+flat_cpl	union3	T30		common_profile_sweep	C1	0.05	all	76109	214149	213971/214149	71378/71383
+flat_cpl	union3	T30		common_profile_sweep	C1	0.06	all	76109	214149	213814/214149	71353/71383
+flat_cpl	union3	T30		common_profile_sweep	C1	0.08	all	76109	214149	4149/4199	12569/12597
+flat_cpl	union3	T30		common_profile_sweep	C1	0.10	all	76109	214149	184579/214149	205949/214149
+flat_cpl	union3	T30		per_background_baseline	U	0.04	all	76109	214149	71273/71383	71278/71383
+smooth_bin	union3	T30		marginal_intersection	U	0.04	all	90638	262164	87067/87388	262039/262164
+smooth_bin	union3	T30		marginal_intersection	U	0.06	all	90638	262164	8834/9363	43091/43694
+smooth_bin	union3	T30		marginal_intersection	U	0.08	all	90638	262164	7663/87388	48574/65541
+smooth_bin	union3	T30		marginal_intersection	C1	0.04	all	90638	262164	87361/87388	21846/21847
+smooth_bin	union3	T30		marginal_intersection	C1	0.08	all	90638	262164	64898/65541	261101/262164
+smooth_bin	union3	T30		marginal_intersection	C1	0.10	all	90638	262164	41473/43694	86015/87388
+flat_cpl	desy5	T0		common_profile_sweep	U	0.02	phantom	61157	170346	28382/28391	1
+flat_cpl	desy5	T0		common_profile_sweep	U	0.04	phantom	61157	170346	170053/170346	56769/56782
+flat_cpl	desy5	T0		common_profile_sweep	U	0.05	phantom	61157	170346	167807/170346	56769/56782
+flat_cpl	desy5	T0		common_profile_sweep	U	0.06	phantom	61157	170346	78055/85173	168043/170346
+flat_cpl	desy5	T0		common_profile_sweep	U	0.08	phantom	61157	170346	3065/85173	2087/5874
+flat_cpl	desy5	T0		common_profile_sweep	U	0.10	phantom	61157	170346	0	2/85173
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.02	phantom	61157	170346	85160/85173	1
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.04	phantom	61157	170346	170273/170346	1
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.05	phantom	61157	170346	85102/85173	1
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.06	phantom	61157	170346	56675/56782	56757/56782
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.08	phantom	61157	170346	167537/170346	84869/85173
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.10	phantom	61157	170346	71029/85173	160859/170346
+flat_cpl	desy5	T0		per_background_baseline	U	0.04	phantom	61157	170346	170053/170346	170081/170346
+smooth_bin	desy5	T0		marginal_intersection	U	0.04	phantom		410087	404652/410087	409404/410087
+smooth_bin	desy5	T0		marginal_intersection	U	0.06	phantom		410087	361029/410087	395815/410087
+smooth_bin	desy5	T0		marginal_intersection	U	0.08	phantom		410087	11342/410087	231340/410087
+smooth_bin	desy5	T0		marginal_intersection	C1	0.04	phantom		410087	409594/410087	410020/410087
+smooth_bin	desy5	T0		marginal_intersection	C1	0.08	phantom		410087	397893/410087	403946/410087
+smooth_bin	desy5	T0		marginal_intersection	C1	0.10	phantom		410087	365499/410087	393005/410087
+flat_cpl	desy5	T0		common_profile_sweep	U	0.02	all	61168	170381	170292/170381	170346/170381
+flat_cpl	desy5	T0		common_profile_sweep	U	0.04	all	61168	170381	170053/170381	170307/170381
+flat_cpl	desy5	T0		common_profile_sweep	U	0.05	all	61168	170381	167807/170381	170307/170381
+flat_cpl	desy5	T0		common_profile_sweep	U	0.06	all	61168	170381	2330/2543	168043/170381
+flat_cpl	desy5	T0		common_profile_sweep	U	0.08	all	61168	170381	6130/170381	60523/170381
+flat_cpl	desy5	T0		common_profile_sweep	U	0.10	all	61168	170381	0	4/170381
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.02	all	61168	170381	170320/170381	170346/170381
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.04	all	61168	170381	170273/170381	170346/170381
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.05	all	61168	170381	170204/170381	170346/170381
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.06	all	61168	170381	170025/170381	170271/170381
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.08	all	61168	170381	167537/170381	169738/170381
+flat_cpl	desy5	T0		common_profile_sweep	C1	0.10	all	61168	170381	142058/170381	160859/170381
+flat_cpl	desy5	T0		per_background_baseline	U	0.04	all	61168	170381	170053/170381	170081/170381
+smooth_bin	desy5	T0		marginal_intersection	U	0.04	all	142990	410205	134884/136735	136468/136735
+smooth_bin	desy5	T0		marginal_intersection	U	0.06	all	142990	410205	120343/136735	79163/82041
+smooth_bin	desy5	T0		marginal_intersection	U	0.08	all	142990	410205	11342/410205	46268/82041
+smooth_bin	desy5	T0		marginal_intersection	C1	0.04	all	142990	410205	409594/410205	82004/82041
+smooth_bin	desy5	T0		marginal_intersection	C1	0.08	all	142990	410205	132631/136735	403946/410205
+smooth_bin	desy5	T0		marginal_intersection	C1	0.10	all	142990	410205	121833/136735	78601/82041
+flat_cpl	desy5	T30		common_profile_sweep	U	0.02	phantom	42817	118788	118745/118788	1
+flat_cpl	desy5	T30		common_profile_sweep	U	0.04	phantom	42817	118788	39527/39596	19793/19798
+flat_cpl	desy5	T30		common_profile_sweep	U	0.05	phantom	42817	118788	117001/118788	19793/19798
+flat_cpl	desy5	T30		common_profile_sweep	U	0.06	phantom	42817	118788	36243/39596	9762/9899
+flat_cpl	desy5	T30		common_profile_sweep	U	0.08	phantom	42817	118788	1379/39596	41587/118788
+flat_cpl	desy5	T30		common_profile_sweep	U	0.10	phantom	42817	118788	0	0
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.02	phantom	42817	118788	6251/6252	1
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.04	phantom	42817	118788	118729/118788	1
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.05	phantom	42817	118788	39561/39596	1
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.06	phantom	42817	118788	29642/29697	118733/118788
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.08	phantom	42817	118788	6151/6252	118381/118788
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.10	phantom	42817	118788	32895/39596	37435/39596
+flat_cpl	desy5	T30		per_background_baseline	U	0.04	phantom	42817	118788	39527/39596	118609/118788
+smooth_bin	desy5	T30		marginal_intersection	U	0.04	phantom		289052	71259/72263	72127/72263
+smooth_bin	desy5	T30		marginal_intersection	U	0.06	phantom		289052	63649/72263	278649/289052
+smooth_bin	desy5	T30		marginal_intersection	U	0.08	phantom		289052	8189/289052	163379/289052
+smooth_bin	desy5	T30		marginal_intersection	C1	0.04	phantom		289052	72165/72263	289005/289052
+smooth_bin	desy5	T30		marginal_intersection	C1	0.08	phantom		289052	140163/144526	125/127
+smooth_bin	desy5	T30		marginal_intersection	C1	0.10	phantom		289052	64479/72263	69217/72263
+flat_cpl	desy5	T30		common_profile_sweep	U	0.02	all	42819	118796	6985/6988	29697/29699
+flat_cpl	desy5	T30		common_profile_sweep	U	0.04	all	42819	118796	118581/118796	59379/59398
+flat_cpl	desy5	T30		common_profile_sweep	U	0.05	all	42819	118796	117001/118796	59379/59398
+flat_cpl	desy5	T30		common_profile_sweep	U	0.06	all	42819	118796	108729/118796	29286/29699
+flat_cpl	desy5	T30		common_profile_sweep	U	0.08	all	42819	118796	4137/118796	41587/118796
+flat_cpl	desy5	T30		common_profile_sweep	U	0.10	all	42819	118796	0	0
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.02	all	42819	118796	118769/118796	29697/29699
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.04	all	42819	118796	118729/118796	29697/29699
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.05	all	42819	118796	118683/118796	29697/29699
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.06	all	42819	118796	29642/29699	118733/118796
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.08	all	42819	118796	116869/118796	118381/118796
+flat_cpl	desy5	T30		common_profile_sweep	C1	0.10	all	42819	118796	5805/6988	112305/118796
+flat_cpl	desy5	T30		per_background_baseline	U	0.04	all	42819	118796	118581/118796	6977/6988
+smooth_bin	desy5	T30		marginal_intersection	U	0.04	all	100094	289113	95012/96371	26228/26283
+smooth_bin	desy5	T30		marginal_intersection	U	0.06	all	100094	289113	254596/289113	92883/96371
+smooth_bin	desy5	T30		marginal_intersection	U	0.08	all	100094	289113	8189/289113	163379/289113
+smooth_bin	desy5	T30		marginal_intersection	C1	0.04	all	100094	289113	96220/96371	96335/96371
+smooth_bin	desy5	T30		marginal_intersection	C1	0.08	all	100094	289113	93442/96371	284500/289113
+smooth_bin	desy5	T30		marginal_intersection	C1	0.10	all	100094	289113	85972/96371	276868/289113
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.02	phantom	85762	241164	34447/34452	1
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.04	phantom	85762	241164	2232/2233	60286/60291
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.05	phantom	85762	241164	59968/60291	60286/60291
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.06	phantom	85762	241164	16285/17226	80137/80388
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.08	phantom	85762	241164	6275/120582	112055/241164
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.10	phantom	85762	241164	0	0
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.02	phantom	85762	241164	21923/21924	1
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.04	phantom	85762	241164	80375/80388	1
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.05	phantom	85762	241164	60275/60291	1
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.06	phantom	85762	241164	8609/8613	60281/60291
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.08	phantom	85762	241164	120059/120582	80341/80388
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.10	phantom	85762	241164	113147/120582	59399/60291
+flat_cpl	no_sn	T0		per_background_baseline	U	0.04	phantom	85762	241164	2232/2233	120529/120582
+smooth_bin	no_sn	T0		marginal_intersection	U	0.04	phantom		348297	346517/348297	116076/116099
+smooth_bin	no_sn	T0		marginal_intersection	U	0.06	phantom		348297	109112/116099	343142/348297
+smooth_bin	no_sn	T0		marginal_intersection	U	0.08	phantom		348297	37364/348297	275884/348297
+smooth_bin	no_sn	T0		marginal_intersection	C1	0.04	phantom		348297	348113/348297	116093/116099
+smooth_bin	no_sn	T0		marginal_intersection	C1	0.08	phantom		348297	343691/348297	346111/348297
+smooth_bin	no_sn	T0		marginal_intersection	C1	0.10	phantom		348297	109860/116099	113932/116099
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.02	all	85768	241181	241129/241181	241164/241181
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.04	all	85768	241181	241056/241181	241144/241181
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.05	all	85768	241181	239872/241181	241144/241181
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.06	all	85768	241181	227990/241181	240411/241181
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.08	all	85768	241181	12550/241181	112055/241181
+flat_cpl	no_sn	T0		common_profile_sweep	U	0.10	all	85768	241181	0	0
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.02	all	85768	241181	241153/241181	241164/241181
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.04	all	85768	241181	241125/241181	241164/241181
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.05	all	85768	241181	241100/241181	241164/241181
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.06	all	85768	241181	241052/241181	241124/241181
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.08	all	85768	241181	240118/241181	241023/241181
+flat_cpl	no_sn	T0		common_profile_sweep	C1	0.10	all	85768	241181	226294/241181	237596/241181
+flat_cpl	no_sn	T0		per_background_baseline	U	0.04	all	85768	241181	241056/241181	241058/241181
+smooth_bin	no_sn	T0		marginal_intersection	U	0.04	all	120451	348324	346517/348324	29019/29027
+smooth_bin	no_sn	T0		marginal_intersection	U	0.06	all	120451	348324	27278/29027	171571/174162
+smooth_bin	no_sn	T0		marginal_intersection	U	0.08	all	120451	348324	9341/87081	68971/87081
+smooth_bin	no_sn	T0		marginal_intersection	C1	0.04	all	120451	348324	348113/348324	116093/116108
+smooth_bin	no_sn	T0		marginal_intersection	C1	0.08	all	120451	348324	343691/348324	346111/348324
+smooth_bin	no_sn	T0		marginal_intersection	C1	0.10	all	120451	348324	27465/29027	28483/29027
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.02	phantom	60036	168839	168815/168839	1
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.04	phantom	60036	168839	168761/168839	168827/168839
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.05	phantom	60036	168839	167936/168839	168827/168839
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.06	phantom	60036	168839	14520/15349	168272/168839
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.08	phantom	60036	168839	818/15349	79302/168839
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.10	phantom	60036	168839	0	0
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.02	phantom	60036	168839	168832/168839	1
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.04	phantom	60036	168839	168811/168839	1
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.05	phantom	60036	168839	168788/168839	1
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.06	phantom	60036	168839	168756/168839	168802/168839
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.08	phantom	60036	168839	168134/168839	168724/168839
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.10	phantom	60036	168839	14396/15349	166350/168839
+flat_cpl	no_sn	T30		per_background_baseline	U	0.04	phantom	60036	168839	168761/168839	168761/168839
+smooth_bin	no_sn	T30		marginal_intersection	U	0.04	phantom		246466	245309/246466	22403/22406
+smooth_bin	no_sn	T30		marginal_intersection	U	0.06	phantom		246466	116027/123233	242973/246466
+smooth_bin	no_sn	T30		marginal_intersection	U	0.08	phantom		246466	26773/246466	195819/246466
+smooth_bin	no_sn	T30		marginal_intersection	C1	0.04	phantom		246466	123180/123233	123232/123233
+smooth_bin	no_sn	T30		marginal_intersection	C1	0.08	phantom		246466	11066/11203	122486/123233
+smooth_bin	no_sn	T30		marginal_intersection	C1	0.10	phantom		246466	233793/246466	242201/246466
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.02	all	60039	168848	168815/168848	168839/168848
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.04	all	60039	168848	168761/168848	168827/168848
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.05	all	60039	168848	10496/10553	168827/168848
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.06	all	60039	168848	19965/21106	10517/10553
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.08	all	60039	168848	4499/84424	39651/84424
+flat_cpl	no_sn	T30		common_profile_sweep	U	0.10	all	60039	168848	0	0
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.02	all	60039	168848	10552/10553	168839/168848
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.04	all	60039	168848	168811/168848	168839/168848
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.05	all	60039	168848	42197/42212	168839/168848
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.06	all	60039	168848	42189/42212	84401/84424
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.08	all	60039	168848	84067/84424	42181/42212
+flat_cpl	no_sn	T30		common_profile_sweep	C1	0.10	all	60039	168848	649/692	83175/84424
+flat_cpl	no_sn	T30		per_background_baseline	U	0.04	all	60039	168848	168761/168848	168761/168848
+smooth_bin	no_sn	T30		marginal_intersection	U	0.04	all	84317	246474	245309/246474	246433/246474
+smooth_bin	no_sn	T30		marginal_intersection	U	0.06	all	84317	246474	116027/123237	26997/27386
+smooth_bin	no_sn	T30		marginal_intersection	U	0.08	all	84317	246474	26773/246474	65273/82158
+smooth_bin	no_sn	T30		marginal_intersection	C1	0.04	all	84317	246474	41060/41079	123232/123237
+smooth_bin	no_sn	T30		marginal_intersection	C1	0.08	all	84317	246474	121726/123237	122486/123237
+smooth_bin	no_sn	T30		marginal_intersection	C1	0.10	all	84317	246474	25977/27386	242201/246474
+flexknot	bao		2	nominal_row_union	U	0.04	phantom	24370		4678388960352753/5000000000000000	1
+flexknot	bao		2	nominal_row_union	U	0.04	all	27154		1772492359607841/2000000000000000	9471702623643087/10000000000000000
+flexknot	bao		2	nominal_row_union	U	0.06	phantom	24370		8670398610730827/10000000000000000	143661549414981/156250000000000
+flexknot	bao		2	nominal_row_union	U	0.06	all	27154		1642468745385811/2000000000000000	8708604636867241/10000000000000000
+flexknot	bao		2	nominal_row_union	U	0.08	phantom	24370		1027452976521007/2500000000000000	1202129286430869/2000000000000000
+flexknot	bao		2	nominal_row_union	U	0.08	all	27154		121646613167299/312500000000000	2846552779061363/5000000000000000
+flexknot	bao		2	nominal_row_union	C1	0.04	phantom	24370		9611308445440771/10000000000000000	1
+flexknot	bao		2	nominal_row_union	C1	0.04	all	27154		9103545541932431/10000000000000000	9471702623643087/10000000000000000
+flexknot	bao		2	nominal_row_union	C1	0.08	phantom	24370		1144147692641777/1250000000000000	9276622091353807/10000000000000000
+flexknot	bao		2	nominal_row_union	C1	0.08	all	27154		4334810680892121/5000000000000000	8786540580122127/10000000000000000
+flexknot	bao		2	nominal_row_union	C1	0.10	phantom	24370		1075051211474047/1250000000000000	2200203620276397/2500000000000000
+flexknot	bao		2	nominal_row_union	C1	0.10	all	27154		1018256538026941/1250000000000000	8335869761088387/10000000000000000
+flexknot	bao		3	nominal_row_union	U	0.04	phantom	25754		2288310245371773/2500000000000000	9982584074429313/10000000000000000
+flexknot	bao		3	nominal_row_union	U	0.04	all	27530		8643230025294817/10000000000000000	1885272562508661/2000000000000000
+flexknot	bao		3	nominal_row_union	U	0.06	phantom	25754		2006084449847971/2500000000000000	1142343355888491/1250000000000000
+flexknot	bao		3	nominal_row_union	U	0.06	all	27530		473576774206867/625000000000000	8629543491999121/10000000000000000
+flexknot	bao		3	nominal_row_union	U	0.08	phantom	25754		2768589563747259/10000000000000000	1482333899916787/2500000000000000
+flexknot	bao		3	nominal_row_union	U	0.08	all	27530		1307163030750363/5000000000000000	5598957963495721/10000000000000000
+flexknot	bao		3	nominal_row_union	C1	0.04	phantom	25754		4705666026677103/5000000000000000	9982584074429313/10000000000000000
+flexknot	bao		3	nominal_row_union	C1	0.04	all	27530		4443470238907383/5000000000000000	1885272562508661/2000000000000000
+flexknot	bao		3	nominal_row_union	C1	0.08	phantom	25754		8902621712386909/10000000000000000	928173104053841/1000000000000000
+flexknot	bao		3	nominal_row_union	C1	0.08	all	27530		8406575052921063/10000000000000000	1752912145076263/2000000000000000
+flexknot	bao		3	nominal_row_union	C1	0.10	phantom	25754		8038667482008091/10000000000000000	1736266214585403/2000000000000000
+flexknot	bao		3	nominal_row_union	C1	0.10	all	27530		3795379815978867/5000000000000000	1639522908679217/2000000000000000
+flexknot	bao_pantheonplus		2	nominal_row_union	U	0.04	phantom	21574		7730934233503439/10000000000000000	1
+flexknot	bao_pantheonplus		2	nominal_row_union	U	0.04	all	26665		5318099516754769/10000000000000000	3439493440332087/5000000000000000
+flexknot	bao_pantheonplus		2	nominal_row_union	U	0.06	phantom	21574		6935081668346079/10000000000000000	3904335915753613/5000000000000000
+flexknot	bao_pantheonplus		2	nominal_row_union	U	0.06	all	26665		596329197661091/1250000000000000	5371575108435009/10000000000000000
+flexknot	bao_pantheonplus		2	nominal_row_union	U	0.08	phantom	21574		3661414271880027/10000000000000000	4689898483032533/10000000000000000
+flexknot	bao_pantheonplus		2	nominal_row_union	U	0.08	all	26665		2518682074093927/10000000000000000	3226175013642761/10000000000000000
+flexknot	bao_pantheonplus		2	nominal_row_union	C1	0.04	phantom	21574		2004690300481003/2500000000000000	1
+flexknot	bao_pantheonplus		2	nominal_row_union	C1	0.04	all	26665		1103219062144283/2000000000000000	3439493440332087/5000000000000000
+flexknot	bao_pantheonplus		2	nominal_row_union	C1	0.08	phantom	21574		7158437289509821/10000000000000000	7447795543306637/10000000000000000
+flexknot	bao_pantheonplus		2	nominal_row_union	C1	0.08	all	26665		2462139810029763/5000000000000000	2561664391613773/5000000000000000
+flexknot	bao_pantheonplus		2	nominal_row_union	C1	0.10	phantom	21574		6179493131342977/10000000000000000	6411350146882877/10000000000000000
+flexknot	bao_pantheonplus		2	nominal_row_union	C1	0.10	all	26665		4250865217966271/10000000000000000	4410359354775163/10000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	U	0.04	phantom	23402		735132264997889/1000000000000000	4994899582196317/5000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	U	0.04	all	27279		5173688570835499/10000000000000000	7030586497507167/10000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	U	0.06	phantom	23402		3284583355318147/5000000000000000	7652187394741389/10000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	U	0.06	all	27279		2311612776976237/5000000000000000	1346357531531373/2500000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	U	0.08	phantom	23402		395699411515111/1250000000000000	4843015544898047/10000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	U	0.08	all	27279		1113935883550393/5000000000000000	3408400823366069/10000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	C1	0.04	phantom	23402		769757774226379/1000000000000000	4994899582196317/5000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	C1	0.04	all	27279		1083474957758309/2000000000000000	7030586497507167/10000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	C1	0.08	phantom	23402		6899365996528377/10000000000000000	3712776342537083/5000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	C1	0.08	all	27279		4855612071706911/10000000000000000	5225929929631831/10000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	C1	0.10	phantom	23402		1179726845521431/2000000000000000	6580279551815597/10000000000000000
+flexknot	bao_pantheonplus		3	nominal_row_union	C1	0.10	all	27279		2075660254620837/5000000000000000	4631046511096701/10000000000000000
+flexknot	bao_desy5		2	nominal_row_union	U	0.04	phantom	24765		8678399369485473/10000000000000000	1
+flexknot	bao_desy5		2	nominal_row_union	U	0.04	all	28546		7529762749410909/10000000000000000	4338220925788839/5000000000000000
+flexknot	bao_desy5		2	nominal_row_union	U	0.06	phantom	24765		3622696121984517/5000000000000000	8346951237877457/10000000000000000
+flexknot	bao_desy5		2	nominal_row_union	U	0.06	all	28546		6286422449666923/10000000000000000	7242183705339807/10000000000000000
+flexknot	bao_desy5		2	nominal_row_union	U	0.08	phantom	24765		31722511259343/125000000000000	479687721447161/1250000000000000
+flexknot	bao_desy5		2	nominal_row_union	U	0.08	all	28546		2201908194621661/10000000000000000	1664793048820833/5000000000000000
+flexknot	bao_desy5		2	nominal_row_union	C1	0.04	phantom	24765		9406203614377899/10000000000000000	1
+flexknot	bao_desy5		2	nominal_row_union	C1	0.04	all	28546		4080618935212481/5000000000000000	4338220925788839/5000000000000000
+flexknot	bao_desy5		2	nominal_row_union	C1	0.08	phantom	24765		2019771517759689/2500000000000000	2110199560174437/2500000000000000
+flexknot	bao_desy5		2	nominal_row_union	C1	0.08	all	28546		1752443012731473/2500000000000000	7323609511631317/10000000000000000
+flexknot	bao_desy5		2	nominal_row_union	C1	0.10	phantom	24765		3362670806965903/5000000000000000	7186343109148043/10000000000000000
+flexknot	bao_desy5		2	nominal_row_union	C1	0.10	all	28546		45587527691621/78125000000000	6235188811200893/10000000000000000
+flexknot	bao_desy5		3	nominal_row_union	U	0.04	phantom	25336		837044417622781/1000000000000000	9966775119083557/10000000000000000
+flexknot	bao_desy5		3	nominal_row_union	U	0.04	all	29275		3607765616318093/5000000000000000	134243878756477/156250000000000
+flexknot	bao_desy5		3	nominal_row_union	U	0.06	phantom	25336		1321786724295049/2000000000000000	2085852397534607/2500000000000000
+flexknot	bao_desy5		3	nominal_row_union	U	0.06	all	29275		5697065287838097/10000000000000000	1798056686624083/2500000000000000
+flexknot	bao_desy5		3	nominal_row_union	U	0.08	phantom	25336		418675946154549/2500000000000000	3940058803568141/10000000000000000
+flexknot	bao_desy5		3	nominal_row_union	U	0.08	all	29275		721818174096723/5000000000000000	3396428762563119/10000000000000000
+flexknot	bao_desy5		3	nominal_row_union	C1	0.04	phantom	25336		2272077430267617/2500000000000000	9966775119083557/10000000000000000
+flexknot	bao_desy5		3	nominal_row_union	C1	0.04	all	29275		3917174600512519/5000000000000000	134243878756477/156250000000000
+flexknot	bao_desy5		3	nominal_row_union	C1	0.08	phantom	25336		970673930035717/1250000000000000	8364626468096793/10000000000000000
+flexknot	bao_desy5		3	nominal_row_union	C1	0.08	all	29275		3346980356798599/5000000000000000	1442103244683179/2000000000000000
+flexknot	bao_desy5		3	nominal_row_union	C1	0.10	phantom	25336		6158206655282661/10000000000000000	1786571542965833/2500000000000000
+flexknot	bao_desy5		3	nominal_row_union	C1	0.10	all	29275		2654263711859843/5000000000000000	6160276561771863/10000000000000000

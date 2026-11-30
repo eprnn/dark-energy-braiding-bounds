@@ -1,0 +1,81 @@
+{
+  "columns": [
+    "weight",
+    "w",
+    "wa"
+  ],
+  "chains": [
+    {
+      "chain": 1,
+      "size": 14457000,
+      "sha256": "8c783ebf283a205b7f569ce36a6694a32646ced5e28fd3b4683742733f6165e0",
+      "rows": 15249
+    },
+    {
+      "chain": 2,
+      "size": 14562228,
+      "sha256": "cd4f2ff3a66aa92aceecd47c8452520c2de09d887f231fc0df033cd68597a886",
+      "rows": 15360
+    },
+    {
+      "chain": 3,
+      "size": 14544216,
+      "sha256": "f7f8dbf28ff23d371e0b987b938d321adb920f1a09e97f746b3c0bb2d6247a01",
+      "rows": 15341
+    },
+    {
+      "chain": 4,
+      "size": 14427612,
+      "sha256": "4a3607867d34890832f431c4d61947e5572a72ff1a407141f4b8cb8d3d7ec769",
+      "rows": 15218
+    }
+  ],
+  "endpoint_counts": {
+    "z2": {
+      "rows": 61157,
+      "weight": 170346
+    },
+    "z4": {
+      "rows": 61161,
+      "weight": 170362
+    }
+  },
+  "newly_phantom_above_z2": {
+    "rows": 4,
+    "weight": 16
+  },
+  "newly_phantom_members": [
+    {
+      "chain": 1,
+      "ordinal": 7,
+      "weight": 1,
+      "one_plus_w_at_0": "4130221/25000000",
+      "z2_endpoint_numerator": "3870861/50000000",
+      "z4_endpoint_numerator": "-1621/156250"
+    },
+    {
+      "chain": 1,
+      "ordinal": 11,
+      "weight": 7,
+      "one_plus_w_at_0": "15934813/100000000",
+      "z2_endpoint_numerator": "453651/100000000",
+      "z4_endpoint_numerator": "-15027511/100000000"
+    },
+    {
+      "chain": 2,
+      "ordinal": 11246,
+      "weight": 1,
+      "one_plus_w_at_0": "5653039/100000000",
+      "z2_endpoint_numerator": "6316863/250000000",
+      "z4_endpoint_numerator": "-2997743/500000000"
+    },
+    {
+      "chain": 4,
+      "ordinal": 10732,
+      "weight": 7,
+      "one_plus_w_at_0": "603341/6250000",
+      "z2_endpoint_numerator": "237639/25000000",
+      "z4_endpoint_numerator": "-969043/12500000"
+    }
+  ]
+}

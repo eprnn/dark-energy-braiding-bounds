@@ -1,0 +1,12 @@
+Isolated replay with the staged package, the three pinned v1.0.1 files
+and local copies of the four official publisher files.
+
+Python 3.14.10, NumPy 2.5.5, python-flint 0.9.0, one numerical thread.
+Full replay: 84.062 s wall, 81.589 s user, 0.336 s system.
+
+PASS four official chain byte hashes and exact archived packed row contents
+PASS outward z<=2 phase results, exact archived grades, and v1 original T0/T30 counts
+PASS 7264 strict whole-hull receipts, source-paired grades, transfers and added-phase report
+PASS synthetic old/new seam, strict barriers, witnesses, and conflicting-sign rejection
+PASS verifier rejected a changed v1 input manifest and a truncated publisher chain
+PASS scope scan of text, NPZ member names and all receipt records

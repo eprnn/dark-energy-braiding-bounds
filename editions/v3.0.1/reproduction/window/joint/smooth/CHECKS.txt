@@ -1,0 +1,3 @@
+PASS frozen row files and exact arithmetic
+PASS full official-chain and YAML byte checks
+PASS both invocations produced identical exact JSON

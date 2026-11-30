@@ -1,6 +1,12 @@
-# How much kinetic braiding does phantom dark energy require?
+# How much kinetic braiding does phantom dark energy require? Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories
 
-**30 November 2026 edition (v3.0.0).** [Read the revised PDF](editions/v3.0.0/paper.pdf) or [reproduce it from source](editions/v3.0.0/README.md). The earlier edition and its checks are described below.
+<!-- manuscript-edition:start -->
+**Edition v3.0.1.** The first-page AI disclosure notice now aligns with the abstract. The scientific content is unchanged.
+
+[Current PDF](paper.pdf) · [Editable source](editions/v3.0.1/paper.tex) · [Reproduction guide](editions/v3.0.1/README.md)
+
+[GitHub release](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1) · [alphaXiv](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv4) · [Earlier edition](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.0)
+<!-- manuscript-edition:end -->
 
 **Erno Pirinen · 28 November 2026 · Preprint and reproduction materials**
 

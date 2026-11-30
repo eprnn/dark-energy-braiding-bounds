@@ -1,0 +1,520 @@
+{
+  "protocol_sha256": "8d945c27803b7661bdf1061778dbb88ab97a2d68a73284fc9c696e2120fd8221",
+  "input_sha256": "0dfb7d7b05a3050582e61ab622fa9c483df173c9e6fd9a76193841872d98a255",
+  "archive_sha256": "96022e4aeba2794cdf5a48a63e782f7b4661af1ea6373d62fa85fe0f3eb39896",
+  "original_membership_sha256": "b887992cdbc8a3b1e000259b24bc904530c9486fb8c7670c74a26f473f69e33f",
+  "ratios": [
+    "3/50",
+    "2/25",
+    "1/10",
+    "3/25",
+    "7/50",
+    "4/25",
+    "9/50",
+    "1/5",
+    "11/50"
+  ],
+  "classes": [
+    "U",
+    "C1"
+  ],
+  "left_endpoints": [
+    "1/3",
+    "1/5"
+  ],
+  "dataset": "DES Y5 T0",
+  "original_cohort_rows": 61157,
+  "original_cohort_weight": 170346,
+  "new_phantom_separate": {
+    "newly_phantom_lower_rows": 4,
+    "newly_phantom_lower_weight": 16,
+    "newly_phantom_unresolved_rows": 0,
+    "newly_phantom_unresolved_weight": 0,
+    "originally_nonphantom_rows": 11,
+    "originally_nonphantom_weight": 35
+  },
+  "runtime": {
+    "wall_seconds": 1445.5453480570577,
+    "cpu_seconds": 625.993264852,
+    "peak_rss_kib": 85660,
+    "stages": {
+      "U": {
+        "wall_limit": "2026-11-28T18:21:00+00:00",
+        "cpu_used": 250.01266820700002,
+        "cpu_budget": 250,
+        "attempts": {
+          "1/3": [
+            1347,
+            1347,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/5": [
+            35,
+            87,
+            1348,
+            1347,
+            1347,
+            1347,
+            0,
+            0,
+            0
+          ]
+        },
+        "accepted_boxes": {
+          "1/3": [
+            83,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "1/5": [
+            0,
+            0,
+            203,
+            33,
+            48,
+            474,
+            0,
+            0,
+            0
+          ]
+        },
+        "queues_still_open": 6179
+      },
+      "C1": {
+        "wall_limit": "2026-11-28T18:21:00+00:00",
+        "cpu_used": 360.02647249200004,
+        "cpu_budget": 360,
+        "attempts": {
+          "1/3": [
+            303,
+            1067,
+            1068,
+            1068,
+            1043,
+            678,
+            343,
+            302,
+            286
+          ],
+          "1/5": [
+            31,
+            81,
+            227,
+            686,
+            1068,
+            1068,
+            1068,
+            1068,
+            1037
+          ]
+        },
+        "accepted_boxes": {
+          "1/3": [
+            105,
+            242,
+            89,
+            98,
+            270,
+            239,
+            52,
+            30,
+            19
+          ],
+          "1/5": [
+            10,
+            38,
+            103,
+            278,
+            307,
+            213,
+            72,
+            95,
+            253
+          ]
+        },
+        "queues_still_open": 6153
+      }
+    }
+  },
+  "recovered_complete_U_records": 1592,
+  "recovery_input_sha256": "bc66150b072e5bb879c97e5bab189abff1f8d623307b37efe11378c0086557b4",
+  "conflict_rows": 0,
+  "cells": {
+    "U": {
+      "3/50": {
+        "paired_certain": 887,
+        "paired_possible": 19043,
+        "z2": {
+          "excluded": 151303,
+          "compatible": 938,
+          "unresolved": 18105,
+          "direct_positive_same_grid": 850,
+          "direct_exclusion_same_grid": 7694
+        },
+        "z4": {
+          "excluded": 170295,
+          "compatible": 0,
+          "unresolved": 51,
+          "direct_positive_same_grid": 0,
+          "direct_exclusion_same_grid": 26395,
+          "inherited_exclusion": 151303,
+          "exclusion_beyond_inheritance": 18992
+        }
+      },
+      "2/25": {
+        "paired_certain": 66493,
+        "paired_possible": 165048,
+        "z2": {
+          "excluded": 5242,
+          "compatible": 66680,
+          "unresolved": 98424,
+          "direct_positive_same_grid": 2847,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 170158,
+          "compatible": 56,
+          "unresolved": 132,
+          "direct_positive_same_grid": 56,
+          "direct_exclusion_same_grid": 133620,
+          "inherited_exclusion": 5242,
+          "exclusion_beyond_inheritance": 164916
+        }
+      },
+      "1/10": {
+        "paired_certain": 165965,
+        "paired_possible": 170134,
+        "z2": {
+          "excluded": 0,
+          "compatible": 170320,
+          "unresolved": 26,
+          "direct_positive_same_grid": 6809,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 165991,
+          "compatible": 212,
+          "unresolved": 4143,
+          "direct_positive_same_grid": 156,
+          "direct_exclusion_same_grid": 165991,
+          "inherited_exclusion": 0,
+          "exclusion_beyond_inheritance": 165991
+        }
+      },
+      "3/25": {
+        "paired_certain": 48407,
+        "paired_possible": 169834,
+        "z2": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 3411,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 48407,
+          "compatible": 512,
+          "unresolved": 121427,
+          "direct_positive_same_grid": 258,
+          "direct_exclusion_same_grid": 48407,
+          "inherited_exclusion": 0,
+          "exclusion_beyond_inheritance": 48407
+        }
+      },
+      "7/50": {
+        "paired_certain": 0,
+        "paired_possible": 124603,
+        "z2": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 1278,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 0,
+          "compatible": 45743,
+          "unresolved": 124603,
+          "direct_positive_same_grid": 45443,
+          "direct_exclusion_same_grid": 0,
+          "inherited_exclusion": 0,
+          "exclusion_beyond_inheritance": 0
+        }
+      },
+      "4/25": {
+        "paired_certain": 0,
+        "paired_possible": 1613,
+        "z2": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 424,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 0,
+          "compatible": 168733,
+          "unresolved": 1613,
+          "direct_positive_same_grid": 147380,
+          "direct_exclusion_same_grid": 0,
+          "inherited_exclusion": 0,
+          "exclusion_beyond_inheritance": 0
+        }
+      },
+      "9/50": {
+        "paired_certain": 0,
+        "paired_possible": 0,
+        "z2": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 0,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 43196,
+          "direct_exclusion_same_grid": 0,
+          "inherited_exclusion": 0,
+          "exclusion_beyond_inheritance": 0
+        }
+      },
+      "1/5": {
+        "paired_certain": 0,
+        "paired_possible": 0,
+        "z2": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 0,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 22572,
+          "direct_exclusion_same_grid": 0,
+          "inherited_exclusion": 0,
+          "exclusion_beyond_inheritance": 0
+        }
+      },
+      "11/50": {
+        "paired_certain": 0,
+        "paired_possible": 0,
+        "z2": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 0,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 827,
+          "direct_exclusion_same_grid": 0,
+          "inherited_exclusion": 0,
+          "exclusion_beyond_inheritance": 0
+        }
+      }
+    },
+    "C1": {
+      "3/50": {
+        "paired_certain": 163,
+        "paired_possible": 342,
+        "z2": {
+          "excluded": 170004,
+          "compatible": 181,
+          "unresolved": 161,
+          "direct_positive_same_grid": 181,
+          "direct_exclusion_same_grid": 246
+        },
+        "z4": {
+          "excluded": 170328,
+          "compatible": 0,
+          "unresolved": 18,
+          "direct_positive_same_grid": 0,
+          "direct_exclusion_same_grid": 33,
+          "inherited_exclusion": 170004,
+          "exclusion_beyond_inheritance": 324
+        }
+      },
+      "2/25": {
+        "paired_certain": 915,
+        "paired_possible": 3670,
+        "z2": {
+          "excluded": 166658,
+          "compatible": 941,
+          "unresolved": 2747,
+          "direct_positive_same_grid": 760,
+          "direct_exclusion_same_grid": 3496
+        },
+        "z4": {
+          "excluded": 170320,
+          "compatible": 18,
+          "unresolved": 8,
+          "direct_positive_same_grid": 18,
+          "direct_exclusion_same_grid": 162,
+          "inherited_exclusion": 166658,
+          "exclusion_beyond_inheritance": 3662
+        }
+      },
+      "1/10": {
+        "paired_certain": 8178,
+        "paired_possible": 36212,
+        "z2": {
+          "excluded": 134083,
+          "compatible": 8250,
+          "unresolved": 28013,
+          "direct_positive_same_grid": 252,
+          "direct_exclusion_same_grid": 5518
+        },
+        "z4": {
+          "excluded": 170274,
+          "compatible": 51,
+          "unresolved": 21,
+          "direct_positive_same_grid": 33,
+          "direct_exclusion_same_grid": 4283,
+          "inherited_exclusion": 134083,
+          "exclusion_beyond_inheritance": 36191
+        }
+      },
+      "3/25": {
+        "paired_certain": 38855,
+        "paired_possible": 162530,
+        "z2": {
+          "excluded": 7668,
+          "compatible": 39187,
+          "unresolved": 123491,
+          "direct_positive_same_grid": 31016,
+          "direct_exclusion_same_grid": 7654
+        },
+        "z4": {
+          "excluded": 169986,
+          "compatible": 148,
+          "unresolved": 212,
+          "direct_positive_same_grid": 97,
+          "direct_exclusion_same_grid": 100345,
+          "inherited_exclusion": 7668,
+          "exclusion_beyond_inheritance": 162318
+        }
+      },
+      "7/50": {
+        "paired_certain": 139581,
+        "paired_possible": 170130,
+        "z2": {
+          "excluded": 14,
+          "compatible": 144587,
+          "unresolved": 25745,
+          "direct_positive_same_grid": 120789,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 165340,
+          "compatible": 202,
+          "unresolved": 4804,
+          "direct_positive_same_grid": 54,
+          "direct_exclusion_same_grid": 165340,
+          "inherited_exclusion": 14,
+          "exclusion_beyond_inheritance": 165326
+        }
+      },
+      "4/25": {
+        "paired_certain": 123531,
+        "paired_possible": 170130,
+        "z2": {
+          "excluded": 14,
+          "compatible": 170299,
+          "unresolved": 33,
+          "direct_positive_same_grid": 50064,
+          "direct_exclusion_same_grid": 14
+        },
+        "z4": {
+          "excluded": 123545,
+          "compatible": 202,
+          "unresolved": 46599,
+          "direct_positive_same_grid": 0,
+          "direct_exclusion_same_grid": 123531,
+          "inherited_exclusion": 14,
+          "exclusion_beyond_inheritance": 123531
+        }
+      },
+      "9/50": {
+        "paired_certain": 28007,
+        "paired_possible": 167819,
+        "z2": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 10478,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 28007,
+          "compatible": 2527,
+          "unresolved": 139812,
+          "direct_positive_same_grid": 2325,
+          "direct_exclusion_same_grid": 28007,
+          "inherited_exclusion": 0,
+          "exclusion_beyond_inheritance": 28007
+        }
+      },
+      "1/5": {
+        "paired_certain": 0,
+        "paired_possible": 129594,
+        "z2": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 8166,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 0,
+          "compatible": 40752,
+          "unresolved": 129594,
+          "direct_positive_same_grid": 40569,
+          "direct_exclusion_same_grid": 0,
+          "inherited_exclusion": 0,
+          "exclusion_beyond_inheritance": 0
+        }
+      },
+      "11/50": {
+        "paired_certain": 0,
+        "paired_possible": 51064,
+        "z2": {
+          "excluded": 0,
+          "compatible": 170346,
+          "unresolved": 0,
+          "direct_positive_same_grid": 4075,
+          "direct_exclusion_same_grid": 0
+        },
+        "z4": {
+          "excluded": 0,
+          "compatible": 119282,
+          "unresolved": 51064,
+          "direct_positive_same_grid": 98507,
+          "direct_exclusion_same_grid": 0,
+          "inherited_exclusion": 0,
+          "exclusion_beyond_inheritance": 0
+        }
+      }
+    }
+  }
+}
