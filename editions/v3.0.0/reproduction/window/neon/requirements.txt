@@ -1,0 +1,2 @@
+numpy>=1.26,<3
+python-flint>=0.6,<1

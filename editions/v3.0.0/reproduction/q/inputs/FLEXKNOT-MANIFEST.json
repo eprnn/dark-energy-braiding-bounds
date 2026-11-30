@@ -1,0 +1,630 @@
+{
+  "source": "https://zenodo.org/records/15681379/files/zenodo.zip?download=1",
+  "archive_bytes": 1485793298,
+  "archive_md5_published": "2626dee042b3184721a13e175e955f9c",
+  "central_directory_offset": 1485623104,
+  "record_version": "v2",
+  "record_date": "2025-06-17",
+  "ranges": [
+    [
+      "1485793276-1485793297",
+      22
+    ],
+    [
+      "1485793256-1485793275",
+      20
+    ],
+    [
+      "1485623104-1485793275",
+      170172
+    ],
+    [
+      "1485793276-1485793297",
+      22
+    ],
+    [
+      "1485793256-1485793275",
+      20
+    ],
+    [
+      "1485623104-1485793275",
+      170172
+    ],
+    [
+      "1145925205-1145925234",
+      30
+    ],
+    [
+      "1145925235-1145925269",
+      35
+    ],
+    [
+      "1145925298-1145925351",
+      54
+    ],
+    [
+      "1173174277-1173174306",
+      30
+    ],
+    [
+      "1173174307-1173174341",
+      35
+    ],
+    [
+      "1173174370-1173174401",
+      32
+    ],
+    [
+      "1190727829-1190727858",
+      30
+    ],
+    [
+      "1190727859-1190727897",
+      39
+    ],
+    [
+      "1190727926-1191983925",
+      1256000
+    ],
+    [
+      "1199078344-1199078373",
+      30
+    ],
+    [
+      "1199078374-1199078412",
+      39
+    ],
+    [
+      "1199078441-1200872570",
+      1794130
+    ],
+    [
+      "1210784890-1210784919",
+      30
+    ],
+    [
+      "1210784920-1210784954",
+      35
+    ],
+    [
+      "1210784983-1210785049",
+      67
+    ],
+    [
+      "1210785050-1210785079",
+      30
+    ],
+    [
+      "1210785080-1210785109",
+      30
+    ],
+    [
+      "1210785138-1210785702",
+      565
+    ],
+    [
+      "1221479808-1221479837",
+      30
+    ],
+    [
+      "1221479838-1221479872",
+      35
+    ],
+    [
+      "1221479901-1221479932",
+      32
+    ],
+    [
+      "1223345263-1223345292",
+      30
+    ],
+    [
+      "1223345293-1223345322",
+      30
+    ],
+    [
+      "1223345351-1223345841",
+      491
+    ],
+    [
+      "1224994366-1224994395",
+      30
+    ],
+    [
+      "1224994396-1224994439",
+      44
+    ],
+    [
+      "1224994468-1225060416",
+      65949
+    ],
+    [
+      "1225272734-1225272763",
+      30
+    ],
+    [
+      "1225272764-1225272807",
+      44
+    ],
+    [
+      "1225272836-1225318913",
+      46078
+    ],
+    [
+      "1485793276-1485793297",
+      22
+    ],
+    [
+      "1485793256-1485793275",
+      20
+    ],
+    [
+      "1485623104-1485793275",
+      170172
+    ],
+    [
+      "3257-3286",
+      30
+    ],
+    [
+      "3287-3351",
+      65
+    ],
+    [
+      "3380-1767947",
+      1764568
+    ],
+    [
+      "19027885-19027914",
+      30
+    ],
+    [
+      "19027915-19027979",
+      65
+    ],
+    [
+      "19028008-20249291",
+      1221284
+    ],
+    [
+      "33586703-33586732",
+      30
+    ],
+    [
+      "33586733-33586793",
+      61
+    ],
+    [
+      "33586822-33586853",
+      32
+    ],
+    [
+      "35800437-35800466",
+      30
+    ],
+    [
+      "35800467-35800527",
+      61
+    ],
+    [
+      "35800556-35800609",
+      54
+    ],
+    [
+      "57261533-57261562",
+      30
+    ],
+    [
+      "57261563-57261632",
+      70
+    ],
+    [
+      "57261661-57325856",
+      64196
+    ],
+    [
+      "66972743-66972772",
+      30
+    ],
+    [
+      "66972773-66972842",
+      70
+    ],
+    [
+      "66972871-67017566",
+      44696
+    ],
+    [
+      "87092559-87092588",
+      30
+    ],
+    [
+      "87092589-87092644",
+      56
+    ],
+    [
+      "87092673-87093165",
+      493
+    ],
+    [
+      "93917227-93917256",
+      30
+    ],
+    [
+      "93917257-93917317",
+      61
+    ],
+    [
+      "93917346-93917377",
+      32
+    ],
+    [
+      "109467135-109467164",
+      30
+    ],
+    [
+      "109467165-109467225",
+      61
+    ],
+    [
+      "109467254-109467320",
+      67
+    ],
+    [
+      "109642595-109642624",
+      30
+    ],
+    [
+      "109642625-109642680",
+      56
+    ],
+    [
+      "109642709-109643398",
+      690
+    ],
+    [
+      "1485793276-1485793297",
+      22
+    ],
+    [
+      "1485793256-1485793275",
+      20
+    ],
+    [
+      "1485623104-1485793275",
+      170172
+    ],
+    [
+      "213016257-213016286",
+      30
+    ],
+    [
+      "213016287-213016342",
+      56
+    ],
+    [
+      "213016371-213060728",
+      44358
+    ],
+    [
+      "221801917-221801946",
+      30
+    ],
+    [
+      "221801947-221802002",
+      56
+    ],
+    [
+      "221802031-221866615",
+      64585
+    ],
+    [
+      "232492832-232492861",
+      30
+    ],
+    [
+      "232492862-232492912",
+      51
+    ],
+    [
+      "232492941-234385858",
+      1892918
+    ],
+    [
+      "234895855-234895884",
+      30
+    ],
+    [
+      "234895885-234895935",
+      51
+    ],
+    [
+      "234895964-236200001",
+      1304038
+    ],
+    [
+      "236698841-236698870",
+      30
+    ],
+    [
+      "236698871-236698917",
+      47
+    ],
+    [
+      "236698946-236698977",
+      32
+    ],
+    [
+      "244286874-244286903",
+      30
+    ],
+    [
+      "244286904-244286950",
+      47
+    ],
+    [
+      "244286979-244287045",
+      67
+    ],
+    [
+      "336300985-336301014",
+      30
+    ],
+    [
+      "336301015-336301061",
+      47
+    ],
+    [
+      "336301090-336301121",
+      32
+    ],
+    [
+      "336304300-336304329",
+      30
+    ],
+    [
+      "336304330-336304376",
+      47
+    ],
+    [
+      "336304405-336304458",
+      54
+    ],
+    [
+      "336308116-336308145",
+      30
+    ],
+    [
+      "336308146-336308187",
+      42
+    ],
+    [
+      "336308216-336308749",
+      534
+    ],
+    [
+      "336313205-336313234",
+      30
+    ],
+    [
+      "336313235-336313276",
+      42
+    ],
+    [
+      "336313305-336313862",
+      558
+    ]
+  ],
+  "files": [
+    {
+      "path": "chains/desidr2/desidr2_2.paramnames",
+      "bytes": 68,
+      "compressed_bytes": 54,
+      "crc32": "05e3a7f3",
+      "sha256": "352250129d5b8c3cd23513e0fcbda4a8c91d4967a0b4707382a8b8cfe3e84777"
+    },
+    {
+      "path": "chains/desidr2/desidr2_2.prior_info",
+      "bytes": 48,
+      "compressed_bytes": 32,
+      "crc32": "d3c03027",
+      "sha256": "c58ea0aa7ebbbaa67e972e461c6edca6db6a16d0952600f0197111cdce602967"
+    },
+    {
+      "path": "chains/desidr2/desidr2_2_dead-birth.txt",
+      "bytes": 3937330,
+      "compressed_bytes": 1256000,
+      "crc32": "5443d1a6",
+      "sha256": "8ebff1a03e282022eed20b9922840a9aa5559f4177d12dbdd2ad9b52188a2947"
+    },
+    {
+      "path": "chains/desidr2/desidr2_3_dead-birth.txt",
+      "bytes": 5313290,
+      "compressed_bytes": 1794130,
+      "crc32": "4c6e25a2",
+      "sha256": "d9842857d34cba1d9184b802ce76c9c53a20ac7ee6d4e85a8ff5b9af61f4d6e6"
+    },
+    {
+      "path": "chains/desidr2/desidr2_3.paramnames",
+      "bytes": 90,
+      "compressed_bytes": 67,
+      "crc32": "4e175261",
+      "sha256": "f6b64ce71cbc944ac067f3c645d4db6e36db793d7f9437643389327f751d0a77"
+    },
+    {
+      "path": "chains/desidr2/desidr2_3.stats",
+      "bytes": 1176,
+      "compressed_bytes": 565,
+      "crc32": "587c4aa5",
+      "sha256": "76a7a67c09d7b84f6eb2f72d978ce803db68120076511cfd54b6d179a6cd55a4"
+    },
+    {
+      "path": "chains/desidr2/desidr2_3.prior_info",
+      "bytes": 48,
+      "compressed_bytes": 32,
+      "crc32": "d3c03027",
+      "sha256": "c58ea0aa7ebbbaa67e972e461c6edca6db6a16d0952600f0197111cdce602967"
+    },
+    {
+      "path": "chains/desidr2/desidr2_2.stats",
+      "bytes": 993,
+      "compressed_bytes": 491,
+      "crc32": "6bac3e4b",
+      "sha256": "4d6b4dee4dd76aa243f557d207ad5c1cf1719358b45f1c9b001bc2e2df33557d"
+    },
+    {
+      "path": "chains/desidr2/desidr2_3_phys_live-birth.txt",
+      "bytes": 193000,
+      "compressed_bytes": 65949,
+      "crc32": "d08d3ac2",
+      "sha256": "6abe4769d7b45e8e35f0b4478c317e5b309c365766e147c9f30de5453c8d58e0"
+    },
+    {
+      "path": "chains/desidr2/desidr2_2_phys_live-birth.txt",
+      "bytes": 145000,
+      "compressed_bytes": 46078,
+      "crc32": "57435238",
+      "sha256": "9a9442e7e4772e0d754e85b9285e2916d02dd86b89888ef516b31bf70697cdaa"
+    },
+    {
+      "path": "chains/desidr2_pantheonplus/desidr2_pantheonplus_3_dead-birth.txt",
+      "bytes": 5264847,
+      "compressed_bytes": 1764568,
+      "crc32": "7c3fe44b",
+      "sha256": "b7d3b8c040f7bef5d8d5765489a180d155f3c9789684a65c88419351feb00d3a"
+    },
+    {
+      "path": "chains/desidr2_pantheonplus/desidr2_pantheonplus_2_dead-birth.txt",
+      "bytes": 3866425,
+      "compressed_bytes": 1221284,
+      "crc32": "1ac21f79",
+      "sha256": "9e3bdbf5c80ff9efbb86b889287fc8e37a3127693814176e161eb2322bbc6dd2"
+    },
+    {
+      "path": "chains/desidr2_pantheonplus/desidr2_pantheonplus_2.prior_info",
+      "bytes": 48,
+      "compressed_bytes": 32,
+      "crc32": "d3c03027",
+      "sha256": "c58ea0aa7ebbbaa67e972e461c6edca6db6a16d0952600f0197111cdce602967"
+    },
+    {
+      "path": "chains/desidr2_pantheonplus/desidr2_pantheonplus_2.paramnames",
+      "bytes": 68,
+      "compressed_bytes": 54,
+      "crc32": "05e3a7f3",
+      "sha256": "352250129d5b8c3cd23513e0fcbda4a8c91d4967a0b4707382a8b8cfe3e84777"
+    },
+    {
+      "path": "chains/desidr2_pantheonplus/desidr2_pantheonplus_3_phys_live-birth.txt",
+      "bytes": 193000,
+      "compressed_bytes": 64196,
+      "crc32": "e7a1c7fc",
+      "sha256": "9ca0bf58bcc18d2e85ba4d292806ad936110a7f4019b0418c307440e6535c47b"
+    },
+    {
+      "path": "chains/desidr2_pantheonplus/desidr2_pantheonplus_2_phys_live-birth.txt",
+      "bytes": 145000,
+      "compressed_bytes": 44696,
+      "crc32": "99eecc1b",
+      "sha256": "f42fe7a64bd0917c6f51f99ccef989b6545e2f65cae4d32dc26fdd2c33a8e392"
+    },
+    {
+      "path": "chains/desidr2_pantheonplus/desidr2_pantheonplus_2.stats",
+      "bytes": 993,
+      "compressed_bytes": 493,
+      "crc32": "a54ab8ad",
+      "sha256": "352f258a3c946b8d0834438e324efcb1053a22e853d522baf6f843ee3635bec4"
+    },
+    {
+      "path": "chains/desidr2_pantheonplus/desidr2_pantheonplus_3.prior_info",
+      "bytes": 48,
+      "compressed_bytes": 32,
+      "crc32": "d3c03027",
+      "sha256": "c58ea0aa7ebbbaa67e972e461c6edca6db6a16d0952600f0197111cdce602967"
+    },
+    {
+      "path": "chains/desidr2_pantheonplus/desidr2_pantheonplus_3.paramnames",
+      "bytes": 90,
+      "compressed_bytes": 67,
+      "crc32": "4e175261",
+      "sha256": "f6b64ce71cbc944ac067f3c645d4db6e36db793d7f9437643389327f751d0a77"
+    },
+    {
+      "path": "chains/desidr2_pantheonplus/desidr2_pantheonplus_3.stats",
+      "bytes": 1590,
+      "compressed_bytes": 690,
+      "crc32": "cfbe8b73",
+      "sha256": "41bf12a8e44a5cf97b3e279b8051b01a25d1a311f87a8cafcc6bc52b04b5a91d"
+    },
+    {
+      "path": "chains/desidr2_des5y/desidr2_des5y_2_phys_live-birth.txt",
+      "bytes": 145000,
+      "compressed_bytes": 44358,
+      "crc32": "642cefcb",
+      "sha256": "e8574e06ccfc5d58593e8e2e9bfb5abe9e02ccf26294da312519ec5fd0e10882"
+    },
+    {
+      "path": "chains/desidr2_des5y/desidr2_des5y_3_phys_live-birth.txt",
+      "bytes": 193000,
+      "compressed_bytes": 64585,
+      "crc32": "41dafc83",
+      "sha256": "54fdb9fbb40051748c0294b3bda7fcf38f1384e2b8ba4c19b6be0ae5ede52356"
+    },
+    {
+      "path": "chains/desidr2_des5y/desidr2_des5y_3_dead-birth.txt",
+      "bytes": 5650075,
+      "compressed_bytes": 1892918,
+      "crc32": "05b9a096",
+      "sha256": "fb58f2842e115e1d754e62bf095eaac6057efe6f30f9dc7a8d96f6e5b6a97db4"
+    },
+    {
+      "path": "chains/desidr2_des5y/desidr2_des5y_2_dead-birth.txt",
+      "bytes": 4139170,
+      "compressed_bytes": 1304038,
+      "crc32": "567e4a23",
+      "sha256": "94a7761de3c8df04397bc785f2d47738a193c754408cc75bc4d3eaf59f81b8e6"
+    },
+    {
+      "path": "chains/desidr2_des5y/desidr2_des5y_3.prior_info",
+      "bytes": 48,
+      "compressed_bytes": 32,
+      "crc32": "d3c03027",
+      "sha256": "c58ea0aa7ebbbaa67e972e461c6edca6db6a16d0952600f0197111cdce602967"
+    },
+    {
+      "path": "chains/desidr2_des5y/desidr2_des5y_3.paramnames",
+      "bytes": 90,
+      "compressed_bytes": 67,
+      "crc32": "4e175261",
+      "sha256": "f6b64ce71cbc944ac067f3c645d4db6e36db793d7f9437643389327f751d0a77"
+    },
+    {
+      "path": "chains/desidr2_des5y/desidr2_des5y_2.prior_info",
+      "bytes": 48,
+      "compressed_bytes": 32,
+      "crc32": "d3c03027",
+      "sha256": "c58ea0aa7ebbbaa67e972e461c6edca6db6a16d0952600f0197111cdce602967"
+    },
+    {
+      "path": "chains/desidr2_des5y/desidr2_des5y_2.paramnames",
+      "bytes": 68,
+      "compressed_bytes": 54,
+      "crc32": "05e3a7f3",
+      "sha256": "352250129d5b8c3cd23513e0fcbda4a8c91d4967a0b4707382a8b8cfe3e84777"
+    },
+    {
+      "path": "chains/desidr2_des5y/desidr2_des5y_2.stats",
+      "bytes": 1131,
+      "compressed_bytes": 534,
+      "crc32": "241a6a9b",
+      "sha256": "cf7adfb56095bc9f4e3795fd69cda9f95b9f7ce32ccc891c1227c212fdc1f256"
+    },
+    {
+      "path": "chains/desidr2_des5y/desidr2_des5y_3.stats",
+      "bytes": 1176,
+      "compressed_bytes": 558,
+      "crc32": "3da03efb",
+      "sha256": "0628e52e20735c585c89ddf17d37e23df11fbf41241ab2fc4e9633d84211d0ee"
+    }
+  ]
+}

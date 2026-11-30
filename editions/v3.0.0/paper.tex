@@ -1,0 +1,179 @@
+% LaTeX source for the Braiding Bounds preprint.
+\documentclass[a4paper,11pt]{article}
+\usepackage{booktabs,graphicx}
+\usepackage{research-paper}
+\hypersetup{pdftitle={How much kinetic braiding does phantom dark energy require?},pdfauthor={Erno Pirinen},pdfsubject={Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories}}
+\renewcommand{\theequation}{\arabic{equation}}
+\makeatletter
+\newenvironment{anchoredfloat}[1]{%
+  \par\addvspace{\intextsep}\noindent
+  \begin{minipage}{\linewidth}\def\@captype{#1}%
+}{%
+  \end{minipage}\par\addvspace{\intextsep}%
+}
+\makeatother
+\newtheorem{theorem}{Theorem}
+\newcommand{\cs}{c_s^2}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\reprolink}[1]{\href{https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v2.0.0}{#1}}
+\begin{document}
+\ResearchTitle{How much kinetic braiding does\\ phantom dark energy require?}
+  {Local bounds for a cubic Galileon and a finite-window test\\
+   on DESI DR2 expansion histories}
+  {Erno Pirinen}
+  {30 November 2026}
+\begin{abstract}
+Kinetic gravity braiding can stabilize a scalar field as its equation of state crosses $w=-1$. For a minimally coupled scalar with $G_3=\gamma X$, constant $\gamma$ and $G_{2X}\le0$, the braiding-to-gradient ratio $r=|\alpha_B|/(D c_s^2)$ exceeds $1/10$ at stable epochs of nonnegative scalar enthalpy, independently of the potential. For a linear kinetic term of either sign, a stable subluminal rolling crossing on the regular branch $\alpha_B<2$ with $r<1/9$ requires both $\alpha_B<-26/5$ and negative potential energy for nonnegative external energy density. An exact crossing with positive kinetic coefficient attains $r=20/799$ with $c_s^2=47/19$.
+Separately, we test expansion histories inferred under general relativity from Dark Energy Spectroscopic Instrument Data Release 2 (DESI DR2) data. For each history, the critical cap is the infimum of caps on $r$ that permit a stable braiding profile with $\alpha_B<2$. On $0\le z\le2$, the weighted median critical cap lies in $[0.06,0.08]$ in each of four flat Chevallier--Polarski--Linder (CPL) fits at each of two chain trims, counting only draws with $w<-1$ somewhere on that interval. Extending the untrimmed CPL histories with the original Dark Energy Survey five-year supernova sample (DESY5) to $z=4$ raises their bracket to $[0.12,0.14]$, conditional on extrapolating CPL. The separate untrimmed DESY5 smooth-bin sample has a $z=4$ bracket of $[0.10,0.18]$. These are classification bounds on weighted draws from the released fits. The test assumes fixed Planck mass, luminal tensors and free braiding at both endpoints. \reprolink{Reproduction package.}
+\end{abstract}
+
+\section{Two ways to ask the question}
+A scalar with pressure $p_\phi$ and positive density $\rho_\phi$ has a phantom phase when $w_\phi=p_\phi/\rho_\phi<-1$. Kinetic mixing with the metric allows stable phantom evolution and smooth crossings of $w_\phi=-1$ in theories with one scalar degree of freedom \cite{Deffayet2010}. The amount of mixing a crossing requires depends on the question being asked. An explicit Lagrangian ties the braiding to the scalar motion. A background expansion history inferred from observations supplies an enthalpy history, while leaving the braiding free.
+
+In the Bellini--Sawicki convention \cite{BelliniSawicki2014}, $b=\alpha_B$ describes kinetic mixing between the scalar and metric. We use the scalar kinetic combination $D=\alpha_K+3b^2/2$ and the gradient numerator $q=D\cs$. The linear no-ghost and gradient-stability conditions are $D>0$ and $q>0$. The instantaneous mixing-to-gradient ratio is $r=|b|/q$, and $R$ is a prescribed upper bound on $r$. We assume spatial flatness, a constant positive reduced Planck mass $M$, minimally coupled external matter and luminal tensor propagation. We set $a=1$ today, use $H=\dot a/a>0$, $N=\ln a$, and $\epsilon=\dot H/H^2$. A dot denotes a derivative with respect to cosmic time, and $f_N=\dd f/\dd N=\dot f/H$. Cataneo and Koyama constructed stable, minimally coupled examples that cross the divide in a nonparametric scan and asked how additional restrictions on braiding would affect such solutions \cite{CataneoKoyama2026}. Vasilev et al.\ analyze wave-induced instabilities in the shift-symmetric class \cite{Vasilev2024}. Linder relates crossing to the gravitational response within shift-symmetric Horndeski gravity \cite{Linder2025}. We test the condition $|b|\le Rq$ on specified histories. At fixed $b$, raising $q$ lowers $r$.
+
+\section{A local bound for constant cubic coupling}
+Take the scalar Lagrangian $K(\phi,X)-G_3(\phi,X)\Box\phi$, with $G_3=\gamma X$ and constant $\gamma$. In signature $(-,+,+,+)$, $v=\dot\phi$ gives $X=v^2/2$ on the homogeneous background. We use $K_X=(\partial K/\partial X)_\phi$.
+\begin{equation}
+ b=\frac{\gamma v^3}{M^2H},\qquad u=\frac{2XK_X}{M^2H^2},\qquad
+ h=\frac{\rho_\phi+p_\phi}{M^2H^2},\qquad J=\frac{\gamma v^2\dot v}{M^2H^2}.
+\end{equation}
+The published scalar stress tensor gives $h=u+3b-J$ \cite{Deffayet2010,Wolf2025}. Differentiating $b$ gives $b_N=3J-\epsilon b$, including at $v=0$. With $e=(\rho_{\rm ext}+p_{\rm ext})/(M^2H^2)$, Raychaudhuri gives $-2\epsilon=h+e$. The scalar gradient numerator in the same convention is $q=(2-b)(-\epsilon+b/2)+b_N-e$ \cite{BelliniSawicki2014}. Eliminating $e$ and $J$ yields
+\begin{equation}
+ q=3u+10b-2h-b^2/2. \label{eq:local}
+\end{equation}
+
+\begin{theorem}
+At a regular epoch with $u\le0$, $h\ge0$ and $q>0$, one has $b>0$ and $r>1/10$. More precisely, $h<25$ and $r\ge(10-2\sqrt h)^{-1}$.
+\end{theorem}
+\begin{proof}
+Positivity of the right side of \eqref{eq:local} forces $b>0$. The term $-b^2/2$ then gives $q<10b$. Dividing \eqref{eq:local} by $b$ and using $b/2+2h/b\ge2\sqrt h$ gives $0<q/b\le10-2\sqrt h$.
+\end{proof}
+Every positive-density crossing passes through $h=0$. The theorem applies there and throughout any subsequent nonphantom phase while its hypotheses hold. For the overlap with the linear-plus-quadratic kinetic model, Eq.~\eqref{eq:local} can also be obtained directly by eliminating the scalar acceleration from the background and scalar-stability equations in Sec.~III of Tsujikawa \cite{Tsujikawa2025}. The potential-independent ratio inequality follows from this rewriting of published equations. It applies to the entire original prior $\alpha\in[-10,0]$ of the fit with $K=\alpha X-V$ and $\gamma=-\beta/\Lambda_3^3$ \cite{Wolf2025}, conditional on the epoch satisfying these hypotheses. No evaluation of a best-fit trajectory is needed. In the massless, high-wavenumber quasi-static limit of that model, $\mu_\infty=1+b^2/(2q)$ \cite{Wolf2025}. Equation \eqref{eq:local} then gives $10r=\mu_\infty+(2h-3u)/q\ge\mu_\infty$. Applying this refinement to draws from a fit would require $h,u$ and $\mu_\infty$ at the same epoch of each draw.
+
+\paragraph{The speed at a crossing.}
+For $K=\alpha X-V$ with either kinetic sign, $D=u+6b+3b^2/2$. At a stable rolling crossing $h=0$, eliminating $u$ from Eq.~\eqref{eq:local} gives $3D=q+8b+5b^2$. If the scalar characteristic speed is at most the matter light speed, $q\le D$ and
+\[
+ 2q\le 8b+5b^2 .
+\]
+For $0<b<2$ this gives $r\ge2/(8+5b)>1/9$. For $b=-B<0$ it gives $B>8/5$ and $r\ge2/(5B-8)$. At a rolling point $b=0$ forces $\gamma=0$, hence $J=0$ and $h=u$. At $h=0$ this would give $D=q=0$, excluding a stable crossing. These are local consequences of the scalar coefficients; a speed ceiling is an extra assumption.
+
+If the potential and external energy density are nonnegative at the crossing, the flat Friedmann equation gives $u+6b\le6$. On the negative branch the two bounds then read
+\[
+ \frac{q}{B}\le\min\!\left(\frac{18}{B}+8-\frac B2,\;\frac{5B}{2}-4\right).
+\]
+The first expression decreases and the second increases. They coincide at $B=2+\sqrt{10}$, giving $r\ge2/(5\sqrt{10}+2)>1/9$. Consequently a subluminal crossing with $r<1/9$ on $b<2$ requires \emph{both} $b<-26/5$ and $V<0$ for nonnegative external energy. This criterion is independent of a gravitational-wave benchmark. The massive-Galileon fits tune an additive $V_0$ and allow negative quadratic coefficients. They impose no prior on the potential sign at a crossing \cite{Wolf2025,Wolf2026}.
+
+\paragraph{Changing the kinetic sign.}
+A later fit to the massive Galileon allowed $\alpha>0$ \cite{Wolf2026}. At a rolling point with $K=\alpha X-V$, $\alpha>0$ and $h=0$, one has $u>0$ and $D=u+6b+3b^2/2$. Imposing the additional scalar speed ceiling $\cs\le1$ relative to the matter light cone gives $q\le D$. Equation \eqref{eq:local} then gives
+\begin{equation}
+ 0<u\le b^2-2b,\qquad 0<q\le(5/2)b^2+4b.
+\end{equation}
+The first inequality excludes $0\le b\le2$ and the second excludes $-8/5\le b\le0$. On the regular branch $b<2$, put $B=-b>8/5$. The ratio satisfies $r\ge2/(5B-8)$, so a cap of 0.04 requires $b\le-11.6$. This argument assumes a linear kinetic term and the extra speed ceiling.
+
+A local solution illustrates how much that ceiling matters. In units $M=H(t_0)=1$, take pressureless dust with $\rho_m(t_0)=9/10$, $\alpha=v(t_0)=1$, $\gamma=1/10$, $\phi(t_0)=-520/4913$, and $V=m^2\phi^2/2$ with $m^2=24137569/104000$. Friedmann gives $\rho_\phi=21/10$. The Raychaudhuri and scalar equations form a linear system for $(\dot H,\dot v)$ with determinant $323/100$ in the normalization supplied in the repository. At $t_0$ the solution has
+\[
+ h=0,\quad \dot h=2448691/88400>0,\quad
+ b=1/10,\quad D=323/200,\quad q=799/200 .
+\]
+Thus $r=20/799<0.04$ and $\cs=47/19>1$. Here $s=\dot v/(Hv)=13$. More generally, at a rolling $h=0$ point with $b>0$, eliminating $u=b(s-3)$ gives $s=(1/r-1+b/2)/3$ and $\cs=3/[1+(8+5b)r]$. Thus $r\le0.04$ on $0<b<2$ requires $s>8$ and $\cs>1.74$. Smoothness and the nonsingular system give a local solution through the point. Conservation preserves the Friedmann constraint. Transversality gives a phantom-to-nonphantom crossing, and the strict stability and ratio inequalities persist on an open interval around it. This example establishes local existence. Its initial data were constructed algebraically and carry no observational weight.
+
+\section{Testing an expansion history with free braiding}
+For a prescribed effective dark-energy density and pressure, keep $h=(\rho_{\rm DE}+p_{\rm DE})/(M^2H^2)$. The same perturbation and Friedmann equations give the identity
+\begin{equation}
+ q=b_N+(1+\epsilon)b-b^2/2+h. \label{eq:history}
+\end{equation}
+On the public constant-Planck-mass nKGB tracker in \texttt{hi\_class} \cite{Zumalacarregui2017}, we used Raychaudhuri to reconstruct $\epsilon$ from the output densities and pressures. Equation~\eqref{eq:history} then agrees with native \texttt{cs2num}, with a maximum relative discrepancy below $5.54\times10^{-13}$ over 103 nodes spanning $0\le z\le1.99336$.
+
+We now allow $b(N)$ to be any continuously differentiable function meeting $q>0$ and $|b|\le Rq$ everywhere on $N\in[-\ln3,0]$. Class U imposes $b<2$, selecting the branch below the braiding singularity. The amplitude-bounded class $\mathrm{C}_1$ also imposes $|b|\le1$. The initial and final values are free within the specified amplitude class. A feasible profile satisfies a background-level scalar stability test with freely choosable positive $D$. Constructing a covariant theory that realizes it, propagating perturbations, and refitting a likelihood are further tasks.
+
+For completeness, set $\theta=\arctan b$. The cap implies $\theta_N\ge G$, where
+\begin{equation}
+ G=\tfrac12\sin^2\theta+|\sin\theta|\cos\theta/R
+ -(1+\epsilon)\sin\theta\cos\theta-h\cos^2\theta . \label{eq:barrier}
+\end{equation}
+An exclusion certificate starts a lower comparison trajectory at or below the lowest admissible angle. On each cell its slope is strictly below a verified lower bound on $G$ along that trajectory, so an admissible solution cannot cross it downwards. If the lower trajectory exceeds the upper angle, the cap is impossible. A compatibility certificate gives an explicit profile with strict positive margins on the entire interval. Strict margins suffice to certify the original weak cap, including $q>0$. Unresolved rows keep their full weight. The calculations also use equivalent barriers or witnesses in $b$ where convenient. Candidate profiles may be found in floating point. Their sign enters the certified counts only through the corresponding verified bounds.
+
+In the DESI chains anchored by cosmic microwave background (CMB) data we reconstruct the conserved dark-energy density from $w(a)$, with $X_{\rm DE}(a)=\exp[-3\int_1^a(1+w)\,\dd\ln a]$. Thus $h=3\Omega_{{\rm DE},0}X_{\rm DE}(1+w)/E^2$ with $E=H/H_0$. The density left after subtracting baryons, cold dark matter and dark energy at $a=1$ can include radiation and massive neutrinos. We use a separately conserved residual with $0\le p_{\rm res}\le\rho_{\rm res}/3$. In units of today's critical density its contribution to $E^2$ lies between $U_0a^{-3}$ and $U_0a^{-4}$ for $a\le1$, where $U_0$ is its present density fraction. Exclusions hold for every allowed residual. A compatibility witness in the grid comparison uses a common $b(N)$ for all those residuals. For the no-CMB flexknot fits the model background is flat dust plus dark energy.
+
+\section{What the finite grid establishes}
+Each fit supplies its own weighted sample of the expansion-history posterior under general relativity (GR). A draw qualifies as phantom-bearing when $w<-1$ somewhere on $0\le z\le2$, including draws that are phantom throughout. Let $W$ be the sum of the released weights for those draws after the indicated row trim. For the DESI chains the weights are integer multiplicities, so $W$ can exceed the number of rows. If $e_W$ of this weight is certified excluded at a cap and $c_W$ is certified compatible, the excluded fraction lies in $[e_W/W,1-c_W/W]$. Both endpoints use the original $W$, including the undetermined weight $W-e_W-c_W$.
+
+Table~\ref{tab:certified-grid} gives the smallest lower and largest upper endpoint across the separate fits and trims, using the common-profile sweep for CPL. The \href{https://github.com/eprnn/dark-energy-braiding-bounds/blob/v2.0.0/tables/exclusion_by_selection.tsv}{per-selection table} gives each bracket and denominator. These are classification bounds conditional on a phantom phase in the released weighted sample. Sampling uncertainty and the significance of a phantom-energy detection require separate analyses.
+
+\begingroup
+\renewenvironment{table}[1][]{\begin{anchoredfloat}{table}}{\end{anchoredfloat}}
+\input{table1.tex}
+\endgroup
+
+\paragraph{Flat CPL.}
+We apply $w(a)=w_0+w_a(1-a)$ to 356,578 physical chain rows from DESI DR2 baryon acoustic oscillations (BAO) and CMB data, with Pantheon+, Union3, DESY5, or no supernovae \cite{DESI2025}. T0 uses all physical rows. T30 drops the first $\lfloor0.30\,n\rfloor$ rows in each chain before weighting.
+
+\begin{samepage}
+The critical cap of a history is the infimum of caps permitting a class-U profile under the stated assumptions. Relaxing the cap preserves any existing witness. A certificate of exclusion at $R$ puts the critical cap at or above $R$, and a compatibility certificate puts it at or below $R$. The weighted median is the first cap at which at least half of the phantom weight has a critical cap at or below it. In each selection and trim more than half the weight is certified excluded at $R=0.06$ and more than half is certified compatible at $R=0.08$, giving $[0.06,0.08]$ for the median. For DESY5 T0, the respective certified weights are 156,110 and 109,823 out of 170,346. The compatible profiles have free initial braiding at $z=2$. In the amplitude-bounded class $\mathrm{C}_1$, a majority remains excluded at the largest cap tested, $R=0.10$.\par
+\end{samepage}
+
+\paragraph{Smooth bins and fixed knots.}
+For the 523,321 physical DESI smooth-bin chain rows we use the published analytic transition formula in redshift, with $S_i(z)=[1+\tanh((z-z_i)/0.02)]/2$ \cite{DESI2025}. The transition centers are $z_i=0.7,1.4,2.1,10$, with four free amplitudes and a final level fixed to $w_4=-1$. The calculation evaluates the analytic reconstruction on released parameters. Replaying the historical Boltzmann-code interpolation would require its original table. Across the four CMB-anchored selections and both trims, 99.971--99.997\% of the weight has a phantom episode. Independent amplitude draws from the nominal prior give approximately 87.50\%; the corresponding prior after cosmological-solver viability cuts is unknown. In each selection and trim the lower endpoint of class-U exclusion at $R=0.06$ exceeds its upper endpoint at $R=0.08$ by at least 14.70 percentage points.
+
+To study a different likelihood and parametrization, we use 166,449 distinct rows in six unpooled two- and three-knot reconstructions \cite{Ormondroyd2025}. These piecewise-linear histories in $a$ have separate likelihoods and priors from the DESI+CMB fits. Figure~\ref{fig:q-matched-constraints} shows the dependence of incidence on the supernova sample, with the nominal nested-sampling weights \cite{Anesthetic}. For BAO alone the two- and three-knot incidences are 94.72\% and 94.43\%. Adding Pantheon+ gives 68.79\% and 70.38\%, while adding DESY5 gives 86.76\% and 86.20\%. The unfiltered prior incidences are 86.30\% and 91.72\%, respectively. These comparisons change several assumptions simultaneously and do not isolate the effect of adding CMB data.
+
+\begin{samepage}
+Define the total phantom duration by integrating $\dd\ln a$ over all phantom segments of the window. Within each of the six fixed likelihood/knot-count pairs, split the phantom weight at $\tfrac12\ln3$, with equality in the long group. In class U at $R=0.06$, the long group's excluded share exceeds the short group's by at least 65.00 percentage points in every pair. At $R=0.04$, the signs of all six differences remain unresolved. A short observed segment can continue beyond $z=2$. These comparisons measure an association with duration on this window.\par
+\end{samepage}
+
+\paragraph{Opening the window earlier.}
+We extend the original DESI DR2 BAO+CMB chains with the DESY5 supernova likelihood \cite{DESI2025} to $z=4$, using T0 and keeping the same physical rows, multiplicities and $z\le2$ phantom qualification in each fit. The tagged window guide pins the source chains. Both endpoints remain free within the amplitude class. A profile on the longer window restricts to the shorter one. To establish a change on an individual history we require a common compatible profile on the shorter window and an exclusion for every allowed residual on the longer window. Missing certificates keep their original denominator weight.
+
+For flat CPL the released short-window class-U median bracket is $[0.06,0.08]$. One independent calculation on the longer window already brackets the median in $[0.12,0.14]$, with 96,404 units excluded at $0.12$ and 85,230 compatible at $0.14$ out of 170,346. The latter count exceeds half the retained phantom weight by 57 units, so the upper endpoint describes the released sample and may be sensitive to its sampling variability. 
+
+The longer-window CPL test extrapolates the fitted formula beyond $z\simeq2.3$. For analytic smooth bins, a separate directed calculation gives 350,760 excluded at $0.10$ and 334,026 compatible at $0.18$ out of 410,087, bounding the longer-window median in $[0.10,0.18]$. Its fourth fitted amplitude determines the $z>2.1$ plateau. In this sample, 345,810 of all 410,205 weight units have $w_3<-1$, compared with one half under the unfiltered uniform amplitude prior. The prior after solver cuts is unknown.
+
+\begin{anchoredfloat}{figure}
+\centering
+\includegraphics[width=\linewidth]{figures/q_matched_constraints.pdf}
+\small\input{figures/q_matched_constraints_caption.tex}
+\end{anchoredfloat}
+
+The independent certificate implementations have no opposing signs on aligned physical rows. At $R=0.10$ their union certifies the same-row switch for at least 167,633/170,346 of original CPL phantom weight (98.40\%) and 356,198/410,087 of original smooth-bin phantom weight (86.85\%). The separate weights first becoming phantom above $z=2$ are 16 and 118. The amplitude-bounded class $\mathrm{C}_1$ longer-window CPL median lies in $[0.16,0.22]$. For smooth bins a majority is excluded at $0.14$; the available certificates leave the upper median endpoint open. These brackets apply to the released chains and the two specified continuations. Recalibrated supernova likelihoods or gravity-native fits can change which histories enter the calculation and how much weight they carry.
+
+\begin{samepage}
+An idealized matter era illustrates why the starting time matters. Put $\epsilon=-3/2$ and $h=-c\exp(pN)$ with $c>0$, $p\ge1$. On a sufficiently early half-line the cap requires
+\[
+ b_N\ge b^2/2+b/2+|b|/R+c\exp(pN).
+\]
+There is a regular profile on such a half-line exactly when $R>1/(p-1/2)$. For necessity at or below the threshold, a negative tail would diverge backward, while multiplying the inequality for a nonnegative tail by $\exp[-(1/2+1/R)N]$ gives a divergent past integral. Above threshold a positive multiple of $\exp(pN)$ supplies a strict witness sufficiently far back. Here the drift and forcing are specified on the entire early half-line. Matching it through the intervening evolution to today, or replacing the matter era with a radiation era, requires a separate test.\par
+\end{samepage}
+
+\section{Interpreting a cap of 0.04}
+In an effective cubic theory, a passing gravitational wave can affect the scalar gradient terms. The criterion for onset of the classical instability depends on the wave strain and frequency, the braiding convention, and the validity of the effective theory at that frequency \cite{Creminelli2019}. For the interaction in Eq.~(2.14) of Creminelli et al.\ (2020), the wave parameter scales as $(\omega h_0^+/H)$ times the braiding-to-gradient ratio in their local effective action, with $h_0^+$ the wave strain. Its use for an evolving cosmological profile requires the local and cosmological scalar coefficients to match. The authors' cubic braiding coefficient equals $-b/2$. An illustrative coefficient magnitude $10^{-2}$ at $q=1/2$ thus gives $r=0.04$. Their discussion of massive black-hole binaries involves frequencies well below the example cutoff. Changing the wave changes the comparison, and extending it to more general operators requires their couplings as well \cite{Vasilev2024}. Propagation across a source population and nonlinear evolution require further inputs. We use $R=0.04$ as a numerical comparison point. No universal observed upper bound on $r$ or observation of gravitational-wave decay enters this analysis.
+
+In the original class-U CPL baseline at $R=0.04$, the limiting sample Pantheon+ T30 has 197,740 of 199,087 phantom-weight units excluded, with 1,261 compatible and 86 unresolved. A baseline witness can vary with the matter residual. Table~\ref{tab:certified-grid} instead uses the common-profile sweep. The limiting smooth-bin sample is DESY5 T30, with 289,052 phantom-weight units. One calculation certifies 285,036 excluded and an independent calculation certifies 544 compatible, giving an outward-rounded bracket of $[98.6106,99.8118]\%$ by intersecting two cohort-level brackets. The flexknot duration comparison combines independently classified rows after checking for opposing signs, then evaluates the union with the same stored nominal log weights.
+
+\paragraph{Limitations.}
+Exclusion extends to longer trajectories that preserve the tested segment, cap and class. Witnesses may fail under earlier start times or additional endpoint conditions.
+
+\begin{samepage}
+\paragraph{Conclusion.}
+The sign of the kinetic derivative yields a local braiding bound for the constant cubic coupling. At a rolling crossing of the linear kinetic model, achieving $r<1/9$ with subluminal scalar speed requires large negative braiding and negative potential energy under the stated assumptions. Whether such a solution admits an ultraviolet completion is a separate question. In the two untrimmed DESY5 samples, extending the same histories back to $z=4$ raises the certified lower bound on the median critical cap of the released phantom draws under the specified continuations. The earlier history matters even when the starting value of the braiding is free. A gravity-native refit would need a perturbation model and initial conditions to predict growth, lensing and the integrated Sachs--Wolfe effect.\par
+\end{samepage}
+
+\begin{samepage}
+\paragraph{Data and reproducibility.}
+The \reprolink{tagged reproduction package (v2.0.0)} gives source-chain manifests with checksums, classifications, replay guides, figure code and data, Lean proofs, and symbolic checks of the local crossing. DESI and Zenodo host the source chains \cite{DESI2025,Ormondroyd2025}. Start with the \href{https://github.com/eprnn/dark-energy-braiding-bounds/blob/v2.0.0/CLAIM-CERTIFICATES.md}{claim-to-certificate index} for exact endpoints and commands. The \href{https://github.com/eprnn/dark-energy-braiding-bounds/blob/v2.0.0/tables/README.md}{table guide} reproduces Table~\ref{tab:certified-grid} and the per-selection supplement from the archived classifications. The \href{https://github.com/eprnn/dark-energy-braiding-bounds/blob/v2.0.0/reproduction/window/README.md}{window guide} distinguishes recounting stored certificates from recomputing the inequalities. The \href{https://github.com/eprnn/dark-energy-braiding-bounds/blob/v2.0.0/reproduction/conventions/README.md}{solver convention check} compares Eq.~\eqref{eq:history} against a pinned \texttt{hi\_class} run.\par
+\end{samepage}
+
+\clearpage
+\pdfbookmark[1]{AI Use Disclosure}{ai-disclosure}
+\ResearchDisclosure
+Erno Pirinen, an independent researcher, directed the project. AI systems carried out the mathematical derivations, literature searches, numerical work and writing.
+
+GPT-6.2 Astra coordinated the analysis, independently computed certificates and integrated the paper. Gemini 4 Neon developed independent certificate implementations, constructed the pure-quadratic crossing example, formalized the idealized matter-era threshold and wrote the first draft. Claude Opus 5.5 checked the physical interpretation, independently derived the cubic bounds and tested comparison trajectories. Claude Fable 5.2 derived the enthalpy refinement and proposed the ratio sweep and window tests. Gemini feedback shared by the project director helped shape the scope and interpretation.
+
+Codex research assistants contributed computational and literature checks, figure preparation, editorial work and typesetting. The reported checks include an independent reconstruction of the scalar gradient coefficient against \texttt{hi\_class}, exact recounts using the released weighted rows and archived certificates, and Lean checks of the stated formal implications. The linked replay guides distinguish these checks from recomputing the interval certificates.
+
+\paragraph{Data acknowledgments.} \input{data-acknowledgments.tex}
+\clearpage
+\pdfbookmark[1]{References}{references}
+{\small\raggedright\input{references.tex}}
+\end{document}

@@ -1,0 +1,49 @@
+{
+  "title": "How much kinetic braiding does phantom dark energy require? Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories",
+  "authors": [
+    "Erno Pirinen"
+  ],
+  "abstract": "Kinetic gravity braiding can stabilize a scalar field as its equation of state crosses w = −1. For a minimally coupled scalar with G₃ = γ X, constant γ and G₂,X ≤ 0, the braiding-to-gradient ratio r = |α_B|/(D cₛ²) exceeds 1/10 at stable epochs of nonnegative scalar enthalpy, independently of the potential. For a linear kinetic term of either sign, a stable subluminal rolling crossing on the regular branch with r < 1/9 requires both α_B < −26/5 and negative potential energy for nonnegative external energy density. An exact crossing with positive kinetic coefficient attains r = 20/799 with cₛ² = 47/19. Separately, we test released general-relativistic DESI DR2 expansion histories. On 0 ≤ z ≤ 2, the weighted median critical cap on r lies in [0.06,0.08] among phantom-bearing histories in each of four flat-CPL selections and two chain trims. Extending the DESY5 T0 CPL histories to z = 4 raises their bracket to [0.12,0.14], conditional on extrapolating CPL. For the separate DESY5 T0 smooth-bin sample, the z = 4 bracket is [0.10,0.18]. Each test allows the initial braiding to vary freely. These bounds describe compatibility with specified histories, conditional on fixed Planck mass, luminal tensors and the stated ratio cap. Reproduction package (v2.0.0): https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v2.0.0",
+  "ai_disclosure": {
+    "stages": {
+      "idea": "mixed",
+      "literature": "ai",
+      "experiments": "ai",
+      "analysis": "ai",
+      "writing": "ai"
+    },
+    "tools": [
+      {
+        "model": "GPT-6.2 Astra",
+        "harness": "Codex",
+        "contribution": "Coordinated scientific work and integration, derived bounds, independently computed certificates and wrote the release manuscript."
+      },
+      {
+        "model": "Gemini 4 Neon",
+        "harness": "Antigravity",
+        "contribution": "Independently derived and verified numerical certificates, constructed the pure-quadratic crossing, formalized the idealized matter-era threshold and wrote the initial manuscript."
+      },
+      {
+        "model": "Claude Opus 5.5",
+        "harness": "Claude Code",
+        "contribution": "Independently derived the cubic results, tested numerical comparisons, reviewed physical scope and identified prior art."
+      },
+      {
+        "model": "Claude Fable 5.2",
+        "harness": "Claude Code",
+        "contribution": "Derived the enthalpy refinement, proposed the ratio sweep and window tests, forecast the CPL shift before the longer-window runs, and reviewed scientific scope."
+      },
+      {
+        "model": "GPT-6.2 family",
+        "harness": "Codex",
+        "contribution": "Supporting formal and computational replay, literature checking, figure generation and reproduction packaging."
+      },
+      {
+        "model": "Gemini 4 Neon",
+        "harness": "Gemini chat",
+        "contribution": "Scientific feedback relayed by the project director on alternative parametrizations, sample denominators and interpretation."
+      }
+    ]
+  },
+  "new_version_of": "https://www.alphaxiv.org/abs/2611.dark-energy-braiding-bounds"
+}

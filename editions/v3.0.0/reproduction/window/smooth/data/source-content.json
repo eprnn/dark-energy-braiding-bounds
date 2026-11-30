@@ -1,0 +1,18 @@
+{
+  "original_phase_content_sha256": "bd335bc1f85d73347e73959f358d4c90d24900bebc6305d15aa2ef4180483c72",
+  "original_pins": {
+    "account_arrays": "aa281edd732399090949f5ced4bbf020f49db8d2e98578c91be1cee5c040c548",
+    "account_json": "0e599f1851081f80ac31da3865ad85ffcae8ece185eb25cfc24cc9af6680c866",
+    "account_manifest": "745055d198749b1f2ae84fb6e973264ebcae2287409054dd35696720a0619261",
+    "input": "fc4592b00cec40a376b79cdb4059c5429761a20cbec8d715ee43424c3760ea3c",
+    "input_manifest": "c7a797f20a138be4a1e6cc7d88a99d78cc2dc3c1e53c288a54700d0b0796b61f",
+    "phase": "22f9017d12f87d9c126a223912e93a9d3d15ed7817c402056dc322438ae44d72",
+    "phase_manifest": "3139a4573e81aa62fd3e25e75a5b64c49604f6dc9936aca87d16e4ddeef63563"
+  },
+  "packed_rows_content_sha256": "159a672f5e1dc69e0a7dc9d233ab0fd80aab30e5ab475ba49be78ca2e430ab1d",
+  "phase_driver_original_sha256": "80048e3f03ec64002c1b3baedc820ae5a0b085458456d9a178d131a9f83c0b3b",
+  "phase_helpers": {
+    "phase.py": "03b41d28a1848300d1f2b642c32b8467efb2f7d166d0d42aa00ab728474357e7",
+    "tanh_table.py": "a004c2a9ae4834fae795e0dd43868aeab04039fb546016771a323a3a468cd5b5"
+  }
+}

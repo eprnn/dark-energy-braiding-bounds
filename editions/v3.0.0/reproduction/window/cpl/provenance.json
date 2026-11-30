@@ -1,0 +1,40 @@
+{
+  "earlier_window_seal_sha256": "d3b85e8dca4eb344872896d4a450339525a04f261af3f3c13e2ae6a1c2615fd1",
+  "frozen_source_roster_sha256": "45e6e97a4e22083b56542713059bec48e97a67274824f215802023f16ec464ef",
+  "frozen_output_roster_sha256": "23c9daec44d6dcf0bb434a831e544ac02af56fc83c68ffbacf3e992cf903089c",
+  "protocol_sha256": "8d945c27803b7661bdf1061778dbb88ab97a2d68a73284fc9c696e2120fd8221",
+  "frozen_exact_coordinate_input_sha256": "0dfb7d7b05a3050582e61ab622fa9c483df173c9e6fd9a76193841872d98a255",
+  "frozen_primary_z2_ledger_sha256": "96022e4aeba2794cdf5a48a63e782f7b4661af1ea6373d62fa85fe0f3eb39896",
+  "frozen_phase_appendix_sha256": "3d91de9b80e6f7933853092d168ad50c5344d54ef301b41292bc0d7165545068",
+  "regenerated_input_int64le_sha256": {
+    "chain": "a978a8780b9a9f8fbb6a79ed4923b432d67b86fb65d4e35c29367e3931f50ccc",
+    "ordinal": "44d86980f57639211dc39908e1aa65ae1a6ea1c14ac04962577f51f259b07b22",
+    "weight": "48477e779dfb1dbaeca97b5007d19d00ed40cfa9d66f91a54c63b74b7e68d463",
+    "ph": "18c797e32b9cb8c5b3d54b0318ce47b1b2c5966f955f4f220c74c7a42cba0f5c",
+    "cross": "18c797e32b9cb8c5b3d54b0318ce47b1b2c5966f955f4f220c74c7a42cba0f5c",
+    "valid": "87fae4a831be355afb5fff6fb3667b199e358e0bb8ca05c451f4806fc156344a",
+    "coords": "d36fb26c75b12288a21b63a74cbc55c40abc1382ff63865b046ae4ad47e12fe3"
+  },
+  "prior_projection": {
+    "sha256": "22b1374bc2dd9e128cbbb8fcedf5e89563d47dc6c11ef1e565b954345ffb320f",
+    "v1_relative_path": "reproduction/cpl/status/desy5.npz",
+    "v1_sha256": "7c4838871d22f16320d42df896e74b3e345d9eae58d84c7590570d9c9ce6d855",
+    "v1_status_field": "primary_sweep"
+  },
+  "v1_download_manifest_sha256": "e239a63b70ed4fb6a92c42210fdf18fc033f9b29cf3a9c505790ee07d4de822a",
+  "download_manifest_sha256": "0ac835e68b7bee701d17dccf8f92650323cc0fa190fdb5237d0c686b4ffdf81f",
+  "unchanged_evaluators": {
+    "checker.py": "e4c0ed931725e89988f66f025e0914109a21d4b06f9384d61f2c7e2c27f631c4",
+    "ratio_barrier.py": "412148a6c8f5332fe5b8edb68fd1685bab6ae4d3509c44f06be57d68f2657d7f",
+    "primal.py": "21471bf2cc1251911fc2ccf2e081189795e0cc34d44c948d90edd3acb749bb22",
+    "wing_fixed.py": "b95b91598fdd6f61fb97c517b62da51b7f165acd169d60c3a59b711c549ed0d7",
+    "report.py": "7ba16a2bc12e26900b05b1c7bb257071978bee005b2a5cdc7dc898421294a313"
+  },
+  "portable_entry_points_derived_from": {
+    "original.py": "134e170981196a9b846a6bc904ff414e33435e8f189310493538e6a707188ca6",
+    "run.py": "d13ffcd59c9af5c366bd7becb0d8223979523c7733b36bcc879e3447ea55cfd3",
+    "regression.py": "1fafdea73c284152452677cac7ba3f28f1a2a525f9743302a5db4d9cf41b4b07",
+    "audit_ledger.py": "53ab616223b80d76873e966a20d863f044816de54d7d5141d0ec7ddc5b676178",
+    "phase_appendix.py": "a16a5c20bc332c42f0869d48543b473853380bdc172f4ce5b2e4ba7763edc1df"
+  }
+}

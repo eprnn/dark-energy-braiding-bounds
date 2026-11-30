@@ -1,5 +1,7 @@
 # How much kinetic braiding does phantom dark energy require?
 
+**30 November 2026 edition (v3.0.0).** [Read the revised PDF](editions/v3.0.0/paper.pdf) or [reproduce it from source](editions/v3.0.0/README.md). The earlier edition and its checks are described below.
+
 **Erno Pirinen · 28 November 2026 · Preprint and reproduction materials**
 
 A scalar field can cross the phantom divide with the help of kinetic braiding. For a constant cubic Galileon coupling, nonpositive kinetic derivative and nonnegative scalar enthalpy, we show that the instantaneous braiding-to-gradient ratio must exceed one tenth under linear stability. A positive-kinetic example attains a ratio below 0.04 during a local crossing with superluminal scalar speed. [Read the paper (PDF)](paper.pdf)
