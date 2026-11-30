@@ -7,6 +7,7 @@ authors:
 version: "3.0.1"
 date-released: "2026-11-30"
 url: "https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1"
+doi: "10.5281/zenodo.24695981"
 preferred-citation:
   type: unpublished
   title: "How much kinetic braiding does phantom dark energy require? Local bounds for a cubic Galileon and a finite-window test on DESI DR2 expansion histories"
@@ -16,3 +17,4 @@ preferred-citation:
   version: "3.0.1"
   year: 2026
   url: "https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1"
+  doi: "10.5281/zenodo.24695981"

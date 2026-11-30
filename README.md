@@ -5,7 +5,7 @@
 
 [Current PDF](paper.pdf) · [Editable source](editions/v3.0.1/paper.tex) · [Reproduction guide](editions/v3.0.1/README.md)
 
-[GitHub release](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1) · [alphaXiv](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv4) · [Earlier edition](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.0)
+[GitHub release](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.1) · [alphaXiv](https://www.alphaxiv.org/abs/2611.dark-energy-braiding-boundsv4) · [Earlier edition](https://github.com/eprnn/dark-energy-braiding-bounds/releases/tag/v3.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.24695981)
 <!-- manuscript-edition:end -->
 
 **Erno Pirinen · 28 November 2026 · Preprint and reproduction materials**
